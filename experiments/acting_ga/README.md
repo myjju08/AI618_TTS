@@ -1,6 +1,35 @@
 # Qwen3-TTS 감정 연기 지시 유전 탐색
 
-**확장 실험:** [MELD 감정별 100문장·20세대 결과, 재실행 코드와 그래프](GA100.md).
+**100문장 확장 실험:** [MELD 감정별 100문장 결과와 0~10세대 그래프](GA100.md). 탐색 자체는 20세대까지 수행했습니다. 아래의 8문장 GA10과는 탐색 문장 수와 결과 파일이 다릅니다.
+
+## 100문장 탐색 코드 안내
+
+목표는 Qwen3-TTS의 `instruct`에 넣을 감정별 연기 지시문을 자동으로 고르는 것입니다. 모델 가중치는 바꾸지 않습니다. `anger`, `happiness`, `sadness`를 각각 독립적으로 20세대까지 탐색했습니다. 공개 그래프는 요청에 따라 **0~10세대만 표시**합니다. 이는 완료된 실행의 앞부분을 사후에 보여주는 것이며, 10세대만 실행한 독립 실험은 아닙니다.
+
+| 파일 | 하는 일 |
+| --- | --- |
+| [`ga_search.py`](ga_search.py) | 감정별 초기 지시문 6개, 3개 문구 슬롯, 토너먼트 선발, 교차·변이 규칙과 MELD 문장 확인을 정의합니다. |
+| [`ga100.py`](ga100.py) | 후보마다 탐색용 100문장 점수를 평균 내고, 20세대 동안 감정별 자식 4개씩 만듭니다. 개발용 12문장으로 최종 지시문을 선정합니다. |
+| [`audio_evaluator.py`](audio_evaluator.py) | 새 음성을 만들 때 Qwen3-TTS로 합성하고 emotion2vec, Whisper, 발화 속도로 점수를 계산합니다. |
+| [`plot_ga100.py`](plot_ga100.py) | 20세대 결과 JSON에서 0~10세대 누적 최고 탐색 점수를 읽어 감정별·합본 그래프와 CSV를 만듭니다. |
+| [`data/ga100_split_manifest.json`](data/ga100_split_manifest.json) | 사용한 MELD 문장 ID·감정·텍스트 해시를 고정합니다. 문장 원문은 담지 않습니다. |
+| [`data/ga100_replay_scores.jsonl.gz`](data/ga100_replay_scores.jsonl.gz) | 기록된 발화별 평가 점수입니다. GPU 없이 동일한 후보 탐색을 재생할 때 사용합니다. |
+
+실행 흐름은 `ga100.py` → `ga_search.initial/child` → `CompressedReplayScores` 또는 `LiveEvaluator` → 결과 JSON → `plot_ga100.py`입니다. 후보 지시문은 **감정 표현 / 전달 방식 / 명료도**의 세 문구를 조합합니다. 세 후보 토너먼트로 부모 둘을 고르고, 두 부모의 문구와 새 명료도 문구를 합친 다음 한 슬롯을 변이합니다. 중복 문장은 다시 뽑습니다. 난수 시드는 탐색 `20261129`, 음성 생성 `2027`입니다.
+
+각 발화의 탐색 점수는 `목표 감정 확률 − 1.5×max(0, WER−0.05) − max(0, WPM−230)/120 − max(0, 100−WPM)/100`입니다. 후보 점수는 100문장 평균입니다. 개발용 12문장에서는 상위 후보 4개와 기존 `strong`을 비교해, 기존보다 적합도 `+0.05` 이상·감정 확률 증가·WER 악화 `+0.03` 이내를 모두 만족하는 후보만 채택합니다. 탐색 점수는 자동 평가 지표이며 사람의 청취 선호를 직접 측정하지 않습니다.
+
+저장소 루트에서 아래 명령으로 기록 점수 위의 탐색과 그래프를 재현할 수 있습니다. 그래프 명령에는 Matplotlib이 필요합니다.
+
+```bash
+python -m experiments.acting_ga.ga100 --backend replay --output-dir outputs/ga100_replay
+python -m experiments.acting_ga.plot_ga100 \
+  --input-dir outputs/ga100_replay --output-dir outputs/ga100_charts
+```
+
+첫 명령의 결과는 `ga_result_{emotion}.json` 세 개입니다. 각 JSON의 `population`에는 후보의 문구, 부모, 탐색·개발 점수가 있고, `winner`에는 **20세대 실행 후** 선정된 지시문의 이름이 있습니다. 두 번째 명령은 `ga100_g10_*` 그래프 4개와 CSV 1개를 만듭니다. `--max-generation 10`이 기본값이며 다른 범위를 볼 때 지정할 수 있습니다. 새 음성으로 평가하려면 [100문장 실험의 실행 안내](GA100.md#새-음성으로-재실행)를 따르세요. 기록 점수 재생은 음성을 다시 만들거나 평가모델을 실행하지 않습니다.
+
+## 이전 8문장 GA10 실험
 
 Qwen3-TTS 1.7B CustomVoice의 `instruct` 문장을 유전 알고리즘으로 탐색한 **GA10 실험(2026-11-29)**입니다. `Scenario TTS` 앱과 별도로 실행됩니다. 모델을 학습하거나 LoRA를 적용하지 않았고, 문장별 음성을 여러 번 만들어 프롬프트를 평가했습니다.
 

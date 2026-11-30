@@ -11,13 +11,15 @@ EMOTIONS = ("anger", "happiness", "sadness")
 COLORS = {"anger": "#C34D44", "happiness": "#D69B22", "sadness": "#5474B8"}
 
 
-def curve(result):
+def curve(result, max_generation=10):
     population = result["population"]
     if len(population) < 6:
         raise ValueError("Expected six initial prompts")
+    if not 1 <= max_generation <= result["generations"]:
+        raise ValueError("max_generation must be within the completed search")
     best = max(item["screen"]["fitness"] for item in population[:6])
     scores = [best]
-    for generation in range(1, result["generations"] + 1):
+    for generation in range(1, max_generation + 1):
         children = [item for item in population[6:]
                     if re.fullmatch(rf"g{generation}_c\d+", item["name"])]
         if not children:
@@ -52,11 +54,12 @@ def draw(path, curves, shown):
         ax.annotate(f"{scores[-1]:.3f}", (generations[-1], scores[-1]),
                     xytext=(-5, 9), textcoords="offset points", ha="right",
                     color=COLORS[emotion], weight="bold")
-    ax.set_title("100-sentence search: cumulative best fitness")
+    last_generation = len(curves[shown[0]]) - 1
+    ax.set_title(f"100-sentence search: cumulative best through generation {last_generation}")
     ax.set_xlabel("Generation (0 = six initial prompts)")
     ax.set_ylabel("Best screening fitness so far")
-    ax.set_xlim(0, 20)
-    ax.set_xticks(range(0, 21, 2))
+    ax.set_xlim(0, last_generation)
+    ax.set_xticks(range(0, last_generation + 1, max(1, (last_generation + 4) // 5)))
     values = [score for emotion in shown for score in curves[emotion]]
     ax.set_ylim(min(values) - .025, max(values) + .025)
     ax.grid(alpha=.25)
@@ -71,14 +74,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-dir", type=Path, default=ROOT / "results" / "ga100")
     parser.add_argument("--output-dir", type=Path, default=Path("outputs/ga100_charts"))
+    parser.add_argument("--max-generation", type=int, default=10)
     args = parser.parse_args()
     curves = {emotion: curve(json.loads((args.input_dir /
-              f"ga_result_{emotion}.json").read_text())) for emotion in EMOTIONS}
+              f"ga_result_{emotion}.json").read_text()), args.max_generation)
+              for emotion in EMOTIONS}
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    write_csv(args.output_dir / "ga20_cumulative_best.csv", curves)
+    last_generation = len(curves[EMOTIONS[0]]) - 1
+    if any(len(scores) - 1 != last_generation for scores in curves.values()):
+        raise ValueError("All emotion results must have the same number of generations")
+    prefix = f"ga100_g{last_generation}"
+    write_csv(args.output_dir / f"{prefix}_cumulative_best.csv", curves)
     for emotion in EMOTIONS:
-        draw(args.output_dir / f"ga20_{emotion}_cumulative_best.png", curves, (emotion,))
-    draw(args.output_dir / "ga20_cumulative_best.png", curves, EMOTIONS)
+        draw(args.output_dir / f"{prefix}_{emotion}_cumulative_best.png", curves, (emotion,))
+    draw(args.output_dir / f"{prefix}_cumulative_best.png", curves, EMOTIONS)
     print(args.output_dir)
 
 
