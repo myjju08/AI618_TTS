@@ -1,0 +1,7 @@
+# Install a CUDA-compatible torch + torchaudio pair first (see README.md).
+qwen-tts==0.1.1
+funasr==1.4.29
+modelscope
+transformers==4.57.3
+soundfile>=0.14,<1
+numpy>=1.26,<3

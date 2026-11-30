@@ -1,0 +1,93 @@
+{
+  "n": 36,
+  "strong": {
+    "acting_score": 0.4890482740141532,
+    "emotion2vec_target_prob": 0.6565171414698564,
+    "rav_target_prob": 0.3895859627971529,
+    "superb_target_prob": 0.42104171777545063,
+    "wer": 0.08298888888888889,
+    "speaker_cosine": 0.8299083163340887,
+    "wpm": 149.66416666666666,
+    "by_emotion": {
+      "anger": {
+        "acting_score": 0.5019901691158531,
+        "emotion2vec_target_prob": 0.38864522259642725,
+        "rav_target_prob": 0.48538460217726725,
+        "superb_target_prob": 0.6319406825738648,
+        "wer": 0.08184166666666666,
+        "speaker_cosine": 0.8611347327629725,
+        "wpm": 172.49916666666664
+      },
+      "happiness": {
+        "acting_score": 0.5554523092804527,
+        "emotion2vec_target_prob": 0.9102442388733228,
+        "rav_target_prob": 0.21842289388102168,
+        "superb_target_prob": 0.537689795087014,
+        "wer": 0.05786666666666667,
+        "speaker_cosine": 0.8376294523477554,
+        "wpm": 147.63333333333335
+      },
+      "sadness": {
+        "acting_score": 0.40970234364615393,
+        "emotion2vec_target_prob": 0.6706619629398191,
+        "rav_target_prob": 0.46495039233316976,
+        "superb_target_prob": 0.09349467566547294,
+        "wer": 0.10925833333333333,
+        "speaker_cosine": 0.790960763891538,
+        "wpm": 128.85999999999999
+      }
+    }
+  },
+  "genetic": {
+    "acting_score": 0.4890482740141532,
+    "emotion2vec_target_prob": 0.6565171414698564,
+    "rav_target_prob": 0.3895859627971529,
+    "superb_target_prob": 0.42104171777545063,
+    "wer": 0.08298888888888889,
+    "speaker_cosine": 0.8299083163340887,
+    "wpm": 149.66416666666666,
+    "by_emotion": {
+      "anger": {
+        "acting_score": 0.5019901691158531,
+        "emotion2vec_target_prob": 0.38864522259642725,
+        "rav_target_prob": 0.48538460217726725,
+        "superb_target_prob": 0.6319406825738648,
+        "wer": 0.08184166666666666,
+        "speaker_cosine": 0.8611347327629725,
+        "wpm": 172.49916666666664
+      },
+      "happiness": {
+        "acting_score": 0.5554523092804527,
+        "emotion2vec_target_prob": 0.9102442388733228,
+        "rav_target_prob": 0.21842289388102168,
+        "superb_target_prob": 0.537689795087014,
+        "wer": 0.05786666666666667,
+        "speaker_cosine": 0.8376294523477554,
+        "wpm": 147.63333333333335
+      },
+      "sadness": {
+        "acting_score": 0.40970234364615393,
+        "emotion2vec_target_prob": 0.6706619629398191,
+        "rav_target_prob": 0.46495039233316976,
+        "superb_target_prob": 0.09349467566547294,
+        "wer": 0.10925833333333333,
+        "speaker_cosine": 0.790960763891538,
+        "wpm": 128.85999999999999
+      }
+    }
+  },
+  "delta": {
+    "acting_score": 0.0,
+    "emotion2vec_target_prob": 0.0,
+    "rav_target_prob": 0.0,
+    "superb_target_prob": 0.0,
+    "wer": 0.0,
+    "speaker_cosine": 0.0,
+    "wpm": 0.0
+  },
+  "acting_delta_ci95": [
+    0.0,
+    0.0
+  ],
+  "qualified": false
+}
