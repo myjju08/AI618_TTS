@@ -1,0 +1,157 @@
+{
+  "dataset": "MELD",
+  "source_split": "train",
+  "status": "frozen_before_search; not evaluated because the dev gate failed",
+  "cases": [
+    {
+      "id": "train_374_4",
+      "emotion": "anger",
+      "text_sha256": "a6234dbecbb7abef676ff60cbbdeac4c4021df32f086321edbbb70ba134f5121"
+    },
+    {
+      "id": "train_801_8",
+      "emotion": "anger",
+      "text_sha256": "ad1b14335cdec1bf481abaea69a2d3452de0b80a14d0dc3d013c76bd85255fa1"
+    },
+    {
+      "id": "train_202_16",
+      "emotion": "anger",
+      "text_sha256": "203cb47c2b1bd62b40362a8208516e60851de3b3bbbb30ca87d1c3fca51acce1"
+    },
+    {
+      "id": "train_947_4",
+      "emotion": "anger",
+      "text_sha256": "aed6925dc0992811b8d0d4b906e2fece9afc06c32b4723c144a9e06083b01b57"
+    },
+    {
+      "id": "train_275_16",
+      "emotion": "anger",
+      "text_sha256": "cf57012bad8f94793a1bf8444268cc2d4d30a5d80955e7ff70372d6acfc631cb"
+    },
+    {
+      "id": "train_454_2",
+      "emotion": "anger",
+      "text_sha256": "4e90544f5a62b0a6ba05029eed1976c18c1a8f8e7cfa24376636571c619ae3c8"
+    },
+    {
+      "id": "train_1013_3",
+      "emotion": "anger",
+      "text_sha256": "eb93d1e82320cb6c2e78c843c6f97bf7440a91e926339df1a00cd40407934975"
+    },
+    {
+      "id": "train_496_12",
+      "emotion": "anger",
+      "text_sha256": "c330e3d60dc651fc218dc1520362719badec243287cd0f521bbd1fb41cb7b793"
+    },
+    {
+      "id": "train_175_5",
+      "emotion": "anger",
+      "text_sha256": "6a7f331d6096a9f7b0d4d93e4ee25a08a332508448c5ef8f319f62bdc6f7e928"
+    },
+    {
+      "id": "train_512_10",
+      "emotion": "anger",
+      "text_sha256": "a9662862ef399277a503c9c61d6a902c1345c27845d37f75eb77710c3671151b"
+    },
+    {
+      "id": "train_336_16",
+      "emotion": "happiness",
+      "text_sha256": "4707f2831fa7cab85bdfc1d1e31aad15f202fcca93c3ed5c183cf151ed7c7f82"
+    },
+    {
+      "id": "train_697_2",
+      "emotion": "happiness",
+      "text_sha256": "b3a9254426fa23bca614be9142602e3f58b0c22cc402b0589973bd0e0f46d06d"
+    },
+    {
+      "id": "train_752_10",
+      "emotion": "happiness",
+      "text_sha256": "ba363127304b05c7f2b73a550d24e887c62ef8eea01250c613cf0bd0bcddfcce"
+    },
+    {
+      "id": "train_350_3",
+      "emotion": "happiness",
+      "text_sha256": "d03eaa2c34f2710866f653a008829b070e7d748c8259dbd859386c455551ec6c"
+    },
+    {
+      "id": "train_845_3",
+      "emotion": "happiness",
+      "text_sha256": "2730209a01fb479fc674cbac7fdf49b90d2201f62eca6d93a95f90a42365c154"
+    },
+    {
+      "id": "train_314_9",
+      "emotion": "happiness",
+      "text_sha256": "624dd87e2827ca81e185f4fc653275d5fc7210b6ed6ec402820d9c9dd23363bd"
+    },
+    {
+      "id": "train_712_9",
+      "emotion": "happiness",
+      "text_sha256": "daf5583a5b93aee1ea2ee4a261be5f2698e738ad84af059cfb28e91914f1e92e"
+    },
+    {
+      "id": "train_523_23",
+      "emotion": "happiness",
+      "text_sha256": "03f488b97c8d1d6dd8487a756274cceb6df1a5dd59b589b12e56116bc3f785a8"
+    },
+    {
+      "id": "train_748_0",
+      "emotion": "happiness",
+      "text_sha256": "b3cdb7efd341c707b7ebe1063b61ff27567557641cab8f1db0b47cf801b2d4f7"
+    },
+    {
+      "id": "train_183_12",
+      "emotion": "happiness",
+      "text_sha256": "b241ecb3401cb0cc3d9fbcb091ae42178da45e6dc42c97c5ac4a373061e7e66f"
+    },
+    {
+      "id": "train_660_6",
+      "emotion": "sadness",
+      "text_sha256": "8233822c202b1cc48bc6c34f512c4a4fcc77d3a4146a9301584f6a22119cecb6"
+    },
+    {
+      "id": "train_231_10",
+      "emotion": "sadness",
+      "text_sha256": "b5f05184b8d6ee64697daf2bd3af7dd12d21ac4c43080a16aa4b167b683a79a0"
+    },
+    {
+      "id": "train_896_1",
+      "emotion": "sadness",
+      "text_sha256": "f2f621645ffb7108e65822510505acb0e8a66c09fed80e6792aa1c52ead67a6a"
+    },
+    {
+      "id": "train_260_5",
+      "emotion": "sadness",
+      "text_sha256": "6444b6a962348a961e3a005edf497bbe57f6de388bc9da9d97cd642a1ea5aa1c"
+    },
+    {
+      "id": "train_94_7",
+      "emotion": "sadness",
+      "text_sha256": "d9d5bde233bdebc0a419696382b75fe7b038722c37dd82afccc024c1825d16ae"
+    },
+    {
+      "id": "train_664_3",
+      "emotion": "sadness",
+      "text_sha256": "806d22d0492f6201421f9e72af041d3ef00ca74091c7fe8f3a76642dece85faa"
+    },
+    {
+      "id": "train_614_19",
+      "emotion": "sadness",
+      "text_sha256": "0027e62747adab63a327593dde0aee1dd32b2575658cf521966b28cb55818e8d"
+    },
+    {
+      "id": "train_446_18",
+      "emotion": "sadness",
+      "text_sha256": "2277756f89243e4bf9665b2d31f01153ec0873df76847613342d57dbca7e4af0"
+    },
+    {
+      "id": "train_740_0",
+      "emotion": "sadness",
+      "text_sha256": "fa90700135e88ecc3209d8b37610db498930c8c3ebd448a452bab8340f2ef061"
+    },
+    {
+      "id": "train_954_4",
+      "emotion": "sadness",
+      "text_sha256": "05e8c3210e4f8c954a035c45e6c3c2065c1ba9d7a82e9100479343eecb67630c"
+    }
+  ]
+}
