@@ -1,0 +1,1999 @@
+{
+  "dataset": "MELD",
+  "source": "https://github.com/declare-lab/MELD",
+  "sha256_over": "UTF-8 text after replacing curly apostrophes and collapsing whitespace",
+  "splits": {
+    "train": [
+      {
+        "id": "train_637_6",
+        "emotion": "anger",
+        "text_sha256": "da5a00fcc745d672db3763241110de672d61c12deab5b5699f4550109e984ff7"
+      },
+      {
+        "id": "train_39_3",
+        "emotion": "anger",
+        "text_sha256": "4a28e377664535cfa8b291bc2072aa852fe6f382f7f9be659074d0851ccf1cdb"
+      },
+      {
+        "id": "train_913_0",
+        "emotion": "anger",
+        "text_sha256": "6d0f2f09c28717b61710f13def11efb417d75c2a95f598ddea539b69d96d3f28"
+      },
+      {
+        "id": "train_466_11",
+        "emotion": "anger",
+        "text_sha256": "d28d813bead9059f0edc9bdd26e9102a358892cecd1dd0f4db0e184c366d51a2"
+      },
+      {
+        "id": "train_265_2",
+        "emotion": "anger",
+        "text_sha256": "2c72b42101c1caa62ef55968d81a93fa72d154e0a7548a38356537e9d87ee297"
+      },
+      {
+        "id": "train_538_0",
+        "emotion": "anger",
+        "text_sha256": "bc3cd8a8feb9d33d9a8db00b0f997d1e70df23579771793c9c564cb091a1feff"
+      },
+      {
+        "id": "train_638_8",
+        "emotion": "happiness",
+        "text_sha256": "36c96d099e884386f368ff34ac7cfa47cf1ccf3a295a3c529ed09e710f843b86"
+      },
+      {
+        "id": "train_623_17",
+        "emotion": "happiness",
+        "text_sha256": "acdcf16f879a51895ce01d653e09bf541b446a844d0bd417c2b5fa0826bbf754"
+      },
+      {
+        "id": "train_501_2",
+        "emotion": "happiness",
+        "text_sha256": "7b917d15ad08818706dcc3f91a3c7a37b72cef37fadad23345bb4b6486aa940e"
+      },
+      {
+        "id": "train_20_1",
+        "emotion": "happiness",
+        "text_sha256": "fad40c409208f0d2dec9d6fa869799cf84317e5f960c9dd58f9061efd6bfb8ca"
+      },
+      {
+        "id": "train_222_12",
+        "emotion": "happiness",
+        "text_sha256": "a701da2a02b3a5c03b32b93c89edaa232d71cf08b99081086ce225933368828d"
+      },
+      {
+        "id": "train_902_16",
+        "emotion": "happiness",
+        "text_sha256": "bc468a63336f3df5cae89443a411d5500c00eaff5975627c72428f5ea5eb7684"
+      },
+      {
+        "id": "train_192_0",
+        "emotion": "sadness",
+        "text_sha256": "9fdc42e67986e96cc220be08f7814dbf4181d5d73ed4dc8afad7e72bca174274"
+      },
+      {
+        "id": "train_700_6",
+        "emotion": "sadness",
+        "text_sha256": "582a0bfd0c4fc19bd1365b40c5c4ea79be349fd4b6e8dc9779ed2fd0cc4dff45"
+      },
+      {
+        "id": "train_977_10",
+        "emotion": "sadness",
+        "text_sha256": "5668fb7c863cdce5b22f514961467f084eae7c7ce1cf636d404e7fc7503b8a97"
+      },
+      {
+        "id": "train_659_6",
+        "emotion": "sadness",
+        "text_sha256": "ddb29f30e41fb88ac2a7cf489972b4e5c0972ca547d56f41d0eb62c0311239d3"
+      },
+      {
+        "id": "train_686_6",
+        "emotion": "sadness",
+        "text_sha256": "848b334a1cec5bec27c65f700ed3496a5f37dd79d7948e66211d51e791ab0a2d"
+      },
+      {
+        "id": "train_434_0",
+        "emotion": "sadness",
+        "text_sha256": "3c176f2839375ce41e05f51430361f7c49e188d818d21dd2158725104ef33bb3"
+      },
+      {
+        "id": "train_1025_7",
+        "emotion": "anger",
+        "text_sha256": "85051cd93784ab37d5ef111357e968b53f6d9f717a17fa21b64a60aafe13dd9d"
+      },
+      {
+        "id": "train_907_5",
+        "emotion": "anger",
+        "text_sha256": "f931ce5812a319f5ab08a18c1a2b815c305bcf2f7343228f60db48b6ec09d45f"
+      },
+      {
+        "id": "train_876_0",
+        "emotion": "anger",
+        "text_sha256": "3d7eb0964d2e5580d27e1bbcc7344716e3b1d6b441541e961f0732d7f64dab25"
+      },
+      {
+        "id": "train_207_18",
+        "emotion": "anger",
+        "text_sha256": "333313f9a345a77a134d8be24b8224b1e32c53978c91571270c07805524e9522"
+      },
+      {
+        "id": "train_595_3",
+        "emotion": "anger",
+        "text_sha256": "66e2a35cb442b54cefd6a14a254e68eb64e48314c0fa31e2a4304abe838725cc"
+      },
+      {
+        "id": "train_854_2",
+        "emotion": "anger",
+        "text_sha256": "149ffaf75294c73db7e8cc814db868138345579b053ee9e30b5ee7ff6bef2f0b"
+      },
+      {
+        "id": "train_351_0",
+        "emotion": "anger",
+        "text_sha256": "c341b9d7cb6ed153127e8e94ad751a433ebcc7597faad4c1c827cbcb5d3d0b49"
+      },
+      {
+        "id": "train_693_5",
+        "emotion": "anger",
+        "text_sha256": "ac7df4b74fa99e209ce55a15672e563fb71c8744f26634af517b4b010efc710f"
+      },
+      {
+        "id": "train_918_9",
+        "emotion": "anger",
+        "text_sha256": "b25d5cee9b56f358776d28c9fe60f284c2ade58ffaefac2ccbb0c4235087f397"
+      },
+      {
+        "id": "train_961_3",
+        "emotion": "anger",
+        "text_sha256": "20b270a87156cc5b15033f25187a07f91395beb884f5b790ae6e5936062af077"
+      },
+      {
+        "id": "train_54_23",
+        "emotion": "anger",
+        "text_sha256": "9ca1fef95ca4fc6eea797bd0aa35b449617c63ca2a2cecf7130a07a0e5131a38"
+      },
+      {
+        "id": "train_38_0",
+        "emotion": "anger",
+        "text_sha256": "b5bbbbab5409ec1398f3018ab69f39c74d26cb23558d21aa3809ae3231ec87c4"
+      },
+      {
+        "id": "train_864_4",
+        "emotion": "anger",
+        "text_sha256": "92c705b9b6e6c95a06f1fe7bbce3a357e2e63d3627ae1a5c85b0b4114e5c341b"
+      },
+      {
+        "id": "train_342_6",
+        "emotion": "anger",
+        "text_sha256": "8a19b2f4d7ecfe7598f3a2980d2a78c8ed4cf00cb05a7439c5ad32002c564724"
+      },
+      {
+        "id": "train_833_2",
+        "emotion": "anger",
+        "text_sha256": "5f281c264ed69947e21066dc0a189d0c2d958ecdadfeabaab591cbb11d4aa4be"
+      },
+      {
+        "id": "train_463_1",
+        "emotion": "anger",
+        "text_sha256": "7b33bb93317549dde7f29c8763e03e444c88a4e5c3f54b2ea367ddac8caa5f4b"
+      },
+      {
+        "id": "train_955_1",
+        "emotion": "anger",
+        "text_sha256": "1136afb7a4896231dbb5a3369fb96b5f8185990f57414e954f1adde56d93cc7c"
+      },
+      {
+        "id": "train_328_4",
+        "emotion": "anger",
+        "text_sha256": "e0d73e0be0eaf9a0632dae275ba0c9539ed272a07a81db870acb5e672540202f"
+      },
+      {
+        "id": "train_652_5",
+        "emotion": "happiness",
+        "text_sha256": "ddb85b8e04d049f9ac46a8c7e6c9721d00f76cbaf5878d6d5d6e48b7e4b4bc1f"
+      },
+      {
+        "id": "train_601_4",
+        "emotion": "happiness",
+        "text_sha256": "9ed33e8da89c1f92fa11ebf8bd328fdc7c65bfeec11f2fc2c3ef799f577ce47b"
+      },
+      {
+        "id": "train_910_13",
+        "emotion": "happiness",
+        "text_sha256": "91d3b0fa988a10cf261c5278ae27d9433a10f5ed94a7410193cf3f40c1257017"
+      },
+      {
+        "id": "train_423_9",
+        "emotion": "happiness",
+        "text_sha256": "bbd88c2a6f0bdceadbc8d3294d54353504d58d1db3040b94c3a037689d85a7be"
+      },
+      {
+        "id": "train_629_6",
+        "emotion": "happiness",
+        "text_sha256": "25c6a47c70daf24c1a1f45b1582b44ad1560523807b39373cd11dc5bd82c3a1d"
+      },
+      {
+        "id": "train_499_17",
+        "emotion": "happiness",
+        "text_sha256": "ea2c98f61fb4cfb34a0d975a481c002daafec6a05c3fe20572cc93ec67325b17"
+      },
+      {
+        "id": "train_782_3",
+        "emotion": "happiness",
+        "text_sha256": "602b96046ffc616ed38bb6c42ab7a13f4fbb32e05c20c1d13dee4e9c76b79658"
+      },
+      {
+        "id": "train_514_0",
+        "emotion": "happiness",
+        "text_sha256": "70f0e88175cb02f2b39f0fb4bd26c16b13177ee62ef9b78d0b0b4c376d6a83b8"
+      },
+      {
+        "id": "train_949_3",
+        "emotion": "happiness",
+        "text_sha256": "a35d9b7a8321b5de0e331869991210344aec1c62bd4a33cf5fe75d0b27e82362"
+      },
+      {
+        "id": "train_224_5",
+        "emotion": "happiness",
+        "text_sha256": "a28e9bdd717ac02e8bcafe6c90152d8ebdd8837a4aae6f3567345644a7de41e1"
+      },
+      {
+        "id": "train_690_3",
+        "emotion": "happiness",
+        "text_sha256": "d905e71bb79fcc3af76b405040d4b550a7e767af4c38dda2cf74026beabf8255"
+      },
+      {
+        "id": "train_330_2",
+        "emotion": "happiness",
+        "text_sha256": "567e19b4afc55e512214f3dc8e5a1413fc8478f2c33565c998796ee84d07b8e3"
+      },
+      {
+        "id": "train_393_5",
+        "emotion": "happiness",
+        "text_sha256": "2243e0c862fd8daf7f78e2496078a06c25e6f202c26075f471922c38bd788e4a"
+      },
+      {
+        "id": "train_777_10",
+        "emotion": "happiness",
+        "text_sha256": "09a44026af62569b3b1b09252cc913131366238d945f5c6c72c95634b5df6f20"
+      },
+      {
+        "id": "train_986_16",
+        "emotion": "happiness",
+        "text_sha256": "ea16143e6e22c4d3a5dc55aa46752d4137d0f6a4277e44fe33a6cfd9d717f555"
+      },
+      {
+        "id": "train_658_2",
+        "emotion": "happiness",
+        "text_sha256": "28a04daaeabdc7f1fd23ca5ee58abd288d308f927134567e1e67612754774450"
+      },
+      {
+        "id": "train_679_3",
+        "emotion": "happiness",
+        "text_sha256": "7cab8aaecd427e3545d52de37df6697dcbd08c301b9f77f5ff41c2b603948da2"
+      },
+      {
+        "id": "train_1009_17",
+        "emotion": "happiness",
+        "text_sha256": "3a5988d2411ba01ce9c677fc467685f8cfa2e6f285c39f006e2ada54f5ec56a0"
+      },
+      {
+        "id": "train_506_7",
+        "emotion": "sadness",
+        "text_sha256": "8e0c81eee9a0bba30f26eac2a3dde342dd8740ecf8a500af53a30468d3380e4d"
+      },
+      {
+        "id": "train_985_3",
+        "emotion": "sadness",
+        "text_sha256": "a78dfaeed5d093d771e4a36bd90250661a4c05fef63f75f4d7c889f2e04ef44d"
+      },
+      {
+        "id": "train_923_12",
+        "emotion": "sadness",
+        "text_sha256": "1a8417e570195ec3dd049284f05312230195d941b7447067649726b70c4793ca"
+      },
+      {
+        "id": "train_980_3",
+        "emotion": "sadness",
+        "text_sha256": "d498f078a796be26114475cbe9f0b809a4e4e80494c774c28b87d4156c881921"
+      },
+      {
+        "id": "train_945_1",
+        "emotion": "sadness",
+        "text_sha256": "e47fa25493acbf0fc4c9c9a92249de57e3381e2baaac28e01c50e69202f6e489"
+      },
+      {
+        "id": "train_524_2",
+        "emotion": "sadness",
+        "text_sha256": "c123197e8cbbf4ba265df6cfd32198c1cb4dde486b9173a42e3d9ee3505cb342"
+      },
+      {
+        "id": "train_654_0",
+        "emotion": "sadness",
+        "text_sha256": "0625a4786aba78a706ab73baf887b38bca13538b026846a2adcc23ce53061147"
+      },
+      {
+        "id": "train_1027_2",
+        "emotion": "sadness",
+        "text_sha256": "95b3111947f4eaf19e9956f48977f81b39466f0d56954f9295feabb22ab266df"
+      },
+      {
+        "id": "train_41_0",
+        "emotion": "sadness",
+        "text_sha256": "8da0ecaec3504981ea4d591a2163093155187356606ca5ce74a6b186c8f3d963"
+      },
+      {
+        "id": "train_464_18",
+        "emotion": "sadness",
+        "text_sha256": "bdffb77f1d4e9293f9792d8d5ccefb34593d874eb3d9f6a646f5815cdc9912bc"
+      },
+      {
+        "id": "train_360_1",
+        "emotion": "sadness",
+        "text_sha256": "2c1f81acb2e81584b96b3c548ba2d3c0a6a37a12a5cf761c42aa1c02b7386fbf"
+      },
+      {
+        "id": "train_1007_5",
+        "emotion": "sadness",
+        "text_sha256": "492a9021f726de8dba6c266563367ea59b335a371e254d93ea57a9d098122df4"
+      },
+      {
+        "id": "train_220_3",
+        "emotion": "sadness",
+        "text_sha256": "c7666c8c8c8a8b602b8c80ba76c253f95d967a3532f574f4cb5a6e42b3bfad90"
+      },
+      {
+        "id": "train_842_4",
+        "emotion": "sadness",
+        "text_sha256": "7a1685b5120c9ac80fed4a39f8d3f8cfc2504a0f21f49564dee14b8a2b51a2a5"
+      },
+      {
+        "id": "train_132_6",
+        "emotion": "sadness",
+        "text_sha256": "2a26660bc63d387b91d89f2e90d814bd4daf8df186888063b34692628680244f"
+      },
+      {
+        "id": "train_698_7",
+        "emotion": "sadness",
+        "text_sha256": "8e7b67ffdd00780e62f3308c88e12eff28154fd6876c86e2d294908b91e04662"
+      },
+      {
+        "id": "train_67_6",
+        "emotion": "sadness",
+        "text_sha256": "6b743cd8ef0cc476609481e83821084c28e61f813e6bc382040bc3f183c15ffa"
+      },
+      {
+        "id": "train_146_11",
+        "emotion": "sadness",
+        "text_sha256": "943deac86289357584222a66912d929f3a7a4d181ece57111793c373fd573b6f"
+      },
+      {
+        "id": "train_785_1",
+        "emotion": "anger",
+        "text_sha256": "6d0c0aa731030ab1fede2bd136a0c5c1400939cb8336cbcf9d09527fc4503dea"
+      },
+      {
+        "id": "train_936_16",
+        "emotion": "anger",
+        "text_sha256": "b9139d0c58aa448814cb5e5bc5506733cda306cac0061a555cc3015bab1538f5"
+      },
+      {
+        "id": "train_770_1",
+        "emotion": "anger",
+        "text_sha256": "d380d3de4d4f07451e8e0ac531ede8cf9362351594009a2d642187e352303ea1"
+      },
+      {
+        "id": "train_930_15",
+        "emotion": "anger",
+        "text_sha256": "91f08926e164f583e60f680cb1799b6495865524ac5bccda48807a8087f6202e"
+      },
+      {
+        "id": "train_649_23",
+        "emotion": "anger",
+        "text_sha256": "297bb45ee6670a398b9203ba29e36442cba3c74091756dac33e225a226c1f0c8"
+      },
+      {
+        "id": "train_670_7",
+        "emotion": "anger",
+        "text_sha256": "f26bd68c67d2c964bcdf2f25da28fab82eae8fdda7ff6a3498d6274bca18df2a"
+      },
+      {
+        "id": "train_728_2",
+        "emotion": "anger",
+        "text_sha256": "cbf589494cf7987d67f39c3bbf32aa689c4e4309025b0548e9ec335f4e33cb6c"
+      },
+      {
+        "id": "train_817_7",
+        "emotion": "anger",
+        "text_sha256": "63fb0006dcabda7dfda5abdc04d0dd8ec5a80fabf56dadab8f8941b5dba58d19"
+      },
+      {
+        "id": "train_248_5",
+        "emotion": "anger",
+        "text_sha256": "10a10feec19d93e9c0d35ce65b9c2e38ffc84cd2a782c95ef8f021041fa4b257"
+      },
+      {
+        "id": "train_530_12",
+        "emotion": "anger",
+        "text_sha256": "f1a21e9b321e208348085a8f5eb9350b70f7cf4535f8cbe49ebfd8be9a67b73c"
+      },
+      {
+        "id": "train_996_19",
+        "emotion": "anger",
+        "text_sha256": "4e29bbf694f23184c53b67495f2fb18730a5180ba9ec3b2212ad67f5bce691d4"
+      },
+      {
+        "id": "train_839_11",
+        "emotion": "anger",
+        "text_sha256": "8e6523c2fc239b9cc3e3c414d769f32b9cafc5e2c822756ab44c4bc43813213d"
+      },
+      {
+        "id": "train_727_6",
+        "emotion": "anger",
+        "text_sha256": "0e3361b3286195d7d44b07e493b8807e13ba2af26861604de89425697dace4b0"
+      },
+      {
+        "id": "train_182_3",
+        "emotion": "anger",
+        "text_sha256": "41a52ac888885fbffca7903b64382a9c92ef54a4276178abe309f752f6b1e956"
+      },
+      {
+        "id": "train_696_5",
+        "emotion": "anger",
+        "text_sha256": "1b03aca51b16dbdd888ecf9a341dbe54551690d9feeb55af532e0293e8670dc2"
+      },
+      {
+        "id": "train_720_11",
+        "emotion": "anger",
+        "text_sha256": "3ee856e6c608dba7207eda7bb25af18ed39956e11e380a8c0638cfd6377ea452"
+      },
+      {
+        "id": "train_184_16",
+        "emotion": "anger",
+        "text_sha256": "37c632e1721ecbe07f2cee348322f01118b38ee9ebebe5a89fab59f7bb3bc1b4"
+      },
+      {
+        "id": "train_254_2",
+        "emotion": "anger",
+        "text_sha256": "ba5e65329102e81d13b22917083f32402d19ed8a7b17af675085a8f3a155d07a"
+      },
+      {
+        "id": "train_150_2",
+        "emotion": "anger",
+        "text_sha256": "3b2c205aace9e466559e95553501d159561ff558147086dfc675b90686f1af2a"
+      },
+      {
+        "id": "train_312_2",
+        "emotion": "anger",
+        "text_sha256": "e8fb5270a3b6d915e1e330fc92e55560e58b6550792e4b30e2f14b2c4c35d309"
+      },
+      {
+        "id": "train_973_5",
+        "emotion": "anger",
+        "text_sha256": "7028ff43194e708a333237f8a4241981c932d2b51a4cf9a33cad32a35ece7b1c"
+      },
+      {
+        "id": "train_495_2",
+        "emotion": "anger",
+        "text_sha256": "cce16bce5a0b9841e636bf8458c79322f3ae842e6883f39b1b5c488e370dc3d0"
+      },
+      {
+        "id": "train_329_9",
+        "emotion": "anger",
+        "text_sha256": "36414e1de4733f68382e7a3eb866277630f2e4508938a9df48eb1eab253108ce"
+      },
+      {
+        "id": "train_317_14",
+        "emotion": "anger",
+        "text_sha256": "7184420495fe34517d9d97e1513a96c2323c593f337459516d1cafbcd14199c4"
+      },
+      {
+        "id": "train_599_10",
+        "emotion": "anger",
+        "text_sha256": "ddc7800b182c2310baa250fe813c3e8dd124c3930010f78482dc37da40fee1e5"
+      },
+      {
+        "id": "train_498_7",
+        "emotion": "anger",
+        "text_sha256": "2c7bada6fc062db838816fb1a4632b3816c73053a3ae90e34bf85c9884c2fa32"
+      },
+      {
+        "id": "train_279_4",
+        "emotion": "anger",
+        "text_sha256": "b18847aab5f87be80e565c6a7d769a08df9838290bb00fc0f151093b34343b39"
+      },
+      {
+        "id": "train_78_1",
+        "emotion": "anger",
+        "text_sha256": "52ac20f1540507ec6f5ebddd2e824467cb291afe35888a721416583108f69dee"
+      },
+      {
+        "id": "train_12_11",
+        "emotion": "anger",
+        "text_sha256": "b1606ab5add317bf807d8aea2446822f29ede493092da09afbf97e05bd498e22"
+      },
+      {
+        "id": "train_704_2",
+        "emotion": "anger",
+        "text_sha256": "40e4169b76110ea0ebc4478d718e87f89d6f6fb9c930b813f858f07f29c72468"
+      },
+      {
+        "id": "train_963_0",
+        "emotion": "anger",
+        "text_sha256": "64144fea63068a92c61caec052a1b16e7d64a6eee5749a1fe67a40061db46a2a"
+      },
+      {
+        "id": "train_676_14",
+        "emotion": "anger",
+        "text_sha256": "b87f1222142e71bb4373baa65be394ce630411a56dc7a7db7710d44fac301f8d"
+      },
+      {
+        "id": "train_572_8",
+        "emotion": "anger",
+        "text_sha256": "3189708549076c65c4a019aebc34e3cbdba8f92cfab6c07a837b76d4f7ece619"
+      },
+      {
+        "id": "train_84_2",
+        "emotion": "anger",
+        "text_sha256": "b1bd6023cd7d4c06e1cd742185b74f3468c41ad1c4ffedb75c06479a9239583f"
+      },
+      {
+        "id": "train_786_1",
+        "emotion": "anger",
+        "text_sha256": "e99de37649f1ff6a4ec31c39859ae05d8b7d3aa626dcf26b1df78d6724dfb3c1"
+      },
+      {
+        "id": "train_295_7",
+        "emotion": "anger",
+        "text_sha256": "395b8af2191eeb3b2926afcc32ed0cfe2c3dd8ff594fec6b1253e55dbac0f494"
+      },
+      {
+        "id": "train_300_9",
+        "emotion": "anger",
+        "text_sha256": "96dcae0855adc6199e23956a8e8c75920dd02d36e637c989f8aaeda8df90e450"
+      },
+      {
+        "id": "train_518_1",
+        "emotion": "anger",
+        "text_sha256": "44aac2c6507f42e49fdd88592f865f5eba4ae057fcc2c1ccbc0bd3b9d30f6931"
+      },
+      {
+        "id": "train_867_7",
+        "emotion": "anger",
+        "text_sha256": "faafbb0fafe53e67c63eec92f81e2fd48130c42f04fa6652df92c5c9841cebfb"
+      },
+      {
+        "id": "train_126_5",
+        "emotion": "anger",
+        "text_sha256": "f702ef70851d60db40ba73c7f24845d31f1f1e2e58a21027c9d9b0fcd014eaa3"
+      },
+      {
+        "id": "train_809_14",
+        "emotion": "anger",
+        "text_sha256": "67790e9ed38ad39cab305eb12f5c5fa945f2511cacca20a34e1bea103aedeed8"
+      },
+      {
+        "id": "train_6_11",
+        "emotion": "anger",
+        "text_sha256": "ace1ba8d124f484c8e610b74e8c311ae73f5bfafe477516afc203e523ba9ba8d"
+      },
+      {
+        "id": "train_803_0",
+        "emotion": "anger",
+        "text_sha256": "e31d1885be0ee1c0a7b074d4d7a4c1fdea4f6eb9062d32b86a18d68594eca72e"
+      },
+      {
+        "id": "train_195_14",
+        "emotion": "anger",
+        "text_sha256": "aa74b49bf90571aa7675e3b42513861c9271b0056970267ae6e8d27dbbb96a4c"
+      },
+      {
+        "id": "train_596_19",
+        "emotion": "anger",
+        "text_sha256": "81b96a798e4d8f0394cfaa5433bc754c7a7edb306765d7656b60c9b2d53c4e7a"
+      },
+      {
+        "id": "train_513_3",
+        "emotion": "anger",
+        "text_sha256": "75f7615ab53968dce899699989f9f4eeb1644ba3e9a6e9c91670b7dbc617f977"
+      },
+      {
+        "id": "train_315_4",
+        "emotion": "anger",
+        "text_sha256": "6403428aac1e2a404e57bf12d667cb2232b1a420b657982aed43e7a7991f217e"
+      },
+      {
+        "id": "train_51_4",
+        "emotion": "anger",
+        "text_sha256": "189a0e520465d270aba30c775d7a2c65e832513c2cf7c6b9e858e50c406253d7"
+      },
+      {
+        "id": "train_671_15",
+        "emotion": "anger",
+        "text_sha256": "b52d9b1a03246c4ba2088015895bce5c02cb4aa61ade503b910a0c9b3b34284a"
+      },
+      {
+        "id": "train_388_14",
+        "emotion": "anger",
+        "text_sha256": "788ce7cb09bf5cb06bbb76a67bfba69be3181d791e8c302ee39cf8d9180f7aea"
+      },
+      {
+        "id": "train_761_0",
+        "emotion": "anger",
+        "text_sha256": "ec0a9c79f61a187a86352654e5e5a3ba8849323ea611d75d9ef48d86d2e4d519"
+      },
+      {
+        "id": "train_626_4",
+        "emotion": "anger",
+        "text_sha256": "86de45411afb6e3edc9c842d6f33b505110b8baffb354623f11043d855abab6a"
+      },
+      {
+        "id": "train_527_0",
+        "emotion": "anger",
+        "text_sha256": "8dd16f8ea3842fcd0f209bcf9f9a921817e2e360b0adae822e301b8eba7c478c"
+      },
+      {
+        "id": "train_598_2",
+        "emotion": "anger",
+        "text_sha256": "4a5e063b8fadaf49018bd9f6fec20cc54bf3b9bbb973dc9b6a62fb1e215b0ee0"
+      },
+      {
+        "id": "train_997_3",
+        "emotion": "anger",
+        "text_sha256": "221ea56661b9cd530dad7360c076671c2b77a5386920eb9f2e9d736c247fb4de"
+      },
+      {
+        "id": "train_200_1",
+        "emotion": "anger",
+        "text_sha256": "a4cc86873bb9f7be32e4ce99b8e06936b8d09016760aeada2da1c7a3ab43e334"
+      },
+      {
+        "id": "train_188_4",
+        "emotion": "anger",
+        "text_sha256": "91833f59ab62bcef63fc505c9dadafcb74f270384ecd2bc0f000a61cd347afeb"
+      },
+      {
+        "id": "train_661_8",
+        "emotion": "anger",
+        "text_sha256": "f0e053abc4c947b2cba1060da78fc5c5775c04e48b0d6a856d31e03fcfca4263"
+      },
+      {
+        "id": "train_64_11",
+        "emotion": "anger",
+        "text_sha256": "4f1061a38398ff84e1ef07cd631c77c5ffa2efb5223287a153c511a5921f156d"
+      },
+      {
+        "id": "train_304_9",
+        "emotion": "anger",
+        "text_sha256": "c73806a7ba96432f018d28949c02d02d4d3cf80b31411a837031069effe7fd66"
+      },
+      {
+        "id": "train_648_3",
+        "emotion": "anger",
+        "text_sha256": "24e2fc7fa75e647135b8fe851bb45084953571ab3bd5482465cd933fae318e6c"
+      },
+      {
+        "id": "train_138_1",
+        "emotion": "anger",
+        "text_sha256": "e141a602a687afee8c78697eacddb2e7ee6733c80bab50e6643962c3a173d000"
+      },
+      {
+        "id": "train_412_14",
+        "emotion": "anger",
+        "text_sha256": "3cfbe8ebbb0756a07efe87a23675645e90a90882f164b719333f983a4b319446"
+      },
+      {
+        "id": "train_29_7",
+        "emotion": "anger",
+        "text_sha256": "9e4b462f1025fcb7b63775b7cc21c80773fcd2cf33caf9bfa9094dfb469a50fe"
+      },
+      {
+        "id": "train_153_10",
+        "emotion": "anger",
+        "text_sha256": "613d85e5fec78e691c024f4edb027d4a41275c003d6ff989219ebdc39cdd1a01"
+      },
+      {
+        "id": "train_607_2",
+        "emotion": "anger",
+        "text_sha256": "b3a387246ccca94237f9d49e5d85bf66d7f8a9b5bc7c0b3281764e39a049aa40"
+      },
+      {
+        "id": "train_865_3",
+        "emotion": "anger",
+        "text_sha256": "929a06cbc26e82c6090d1f0bd626b1ee564cbaca62413b2b028e9387358d8502"
+      },
+      {
+        "id": "train_613_10",
+        "emotion": "anger",
+        "text_sha256": "379ae2589b3178efc22c81e55f3c1b954232a1789f9efb806250352308dcb003"
+      },
+      {
+        "id": "train_558_6",
+        "emotion": "anger",
+        "text_sha256": "a2cf8ae91633afcc0c9dc1fb7b76563f0d6016d124dcf112d8dd072a9b2f904b"
+      },
+      {
+        "id": "train_241_5",
+        "emotion": "anger",
+        "text_sha256": "ce556449baeba7043a6bc148369aebc6db4abd8b67e36eb6ccedfa6b585e47eb"
+      },
+      {
+        "id": "train_1016_16",
+        "emotion": "anger",
+        "text_sha256": "3d2b6a8f3e2bcb0f2242ece040c78f0f321ce00385cc5d2e3703b7e1ca662a87"
+      },
+      {
+        "id": "train_853_9",
+        "emotion": "anger",
+        "text_sha256": "d1d5b7dbb46ec8114bdd475240c3cd7808929f02d4b74033f55bed16dfdd5bfe"
+      },
+      {
+        "id": "train_497_1",
+        "emotion": "anger",
+        "text_sha256": "ff2a4b84fde6d0d92105b148537a4651e2b775c2e982ac69fef5fc7ddb8bfa78"
+      },
+      {
+        "id": "train_944_1",
+        "emotion": "anger",
+        "text_sha256": "be38f9936239d46f2d71744433122dbd73b6ffecc74f826f8b6f0e9675f8b282"
+      },
+      {
+        "id": "train_154_7",
+        "emotion": "anger",
+        "text_sha256": "234bb556b6fa499ffcbc86ed91030d9e09ab6f3f75737f095a2369039eb4f1f4"
+      },
+      {
+        "id": "train_1023_6",
+        "emotion": "anger",
+        "text_sha256": "daeb6336b2885e1d15f4fb3a2c6129b10b3eba3700936ad9c3227423faaffb1c"
+      },
+      {
+        "id": "train_4_9",
+        "emotion": "happiness",
+        "text_sha256": "bcb72698a61ffa877809ff02fadb9c4267d251c322ff7524732b00f0021132f9"
+      },
+      {
+        "id": "train_959_4",
+        "emotion": "happiness",
+        "text_sha256": "d89c384b85ca1e40e58386bfc2b4bb874fd34203cd1a0eaa922cbec1368c39e3"
+      },
+      {
+        "id": "train_205_6",
+        "emotion": "happiness",
+        "text_sha256": "d33a444c407dc87c58bed448beeb102f503d473d9fea2f45916dacbf52d596a6"
+      },
+      {
+        "id": "train_933_0",
+        "emotion": "happiness",
+        "text_sha256": "8686e74ab629d00ee34386743960a4405cbee629797a6154a2a4c06ad51071f0"
+      },
+      {
+        "id": "train_694_0",
+        "emotion": "happiness",
+        "text_sha256": "eaab2a2629594e83808c00946d2522ab7d0e80f5f146a7b16220aff0c031a70d"
+      },
+      {
+        "id": "train_80_1",
+        "emotion": "happiness",
+        "text_sha256": "d89089e7884334a0e1a58eb424a22e9fa4fd20bf54438a29a2a7ab425ba0fc97"
+      },
+      {
+        "id": "train_560_4",
+        "emotion": "happiness",
+        "text_sha256": "e4cede389ca313a12b190f4af796d1802afad73d724f431f32a12bc1c99acdb7"
+      },
+      {
+        "id": "train_46_0",
+        "emotion": "happiness",
+        "text_sha256": "742e53357baa0c4bec306cca4413c658e35b32cae492c9bb17cc8473b747512c"
+      },
+      {
+        "id": "train_1026_0",
+        "emotion": "happiness",
+        "text_sha256": "6cdcae04c1bd011a5e6d532986271eff095f7e7fcce9f622232d1235f29dabdb"
+      },
+      {
+        "id": "train_503_12",
+        "emotion": "happiness",
+        "text_sha256": "db18eb7f940e9ca131f41ae2ad63f4eff63c62b6be6db0e133a25b8b69546012"
+      },
+      {
+        "id": "train_603_2",
+        "emotion": "happiness",
+        "text_sha256": "1fb79e94888b0e485688c9de5c4155e727c84cd43564ec9cdfc5b321d8957070"
+      },
+      {
+        "id": "train_448_7",
+        "emotion": "happiness",
+        "text_sha256": "f09782860eb5a1d0d99a335a8194f309ad1536343cb5db3190668f609b88f9eb"
+      },
+      {
+        "id": "train_121_1",
+        "emotion": "happiness",
+        "text_sha256": "6f77c2dc7addfcd47b1525e10fd4f49ab8d7e775fa6be20cbf31e27a4722f41d"
+      },
+      {
+        "id": "train_99_3",
+        "emotion": "happiness",
+        "text_sha256": "3f6d13743ab1a25569d2dea2213c72aee4c64d21940c9cde09f095c74babb049"
+      },
+      {
+        "id": "train_656_0",
+        "emotion": "happiness",
+        "text_sha256": "19479cd769af8b233bafb3d40dba19c85e21838be76a07ab772c4ab1eb8b694c"
+      },
+      {
+        "id": "train_772_7",
+        "emotion": "happiness",
+        "text_sha256": "7c55c3ab34c6179695c4537fb7a614cdcd76d6c9c11523c50fb72ceb4c47cd9d"
+      },
+      {
+        "id": "train_435_8",
+        "emotion": "happiness",
+        "text_sha256": "e6767ca0035a732978a84bf94ac92111c1b863403abf7704fa35a0f41f223922"
+      },
+      {
+        "id": "train_645_1",
+        "emotion": "happiness",
+        "text_sha256": "f78a4b8c00bf726437597ed27d6ed3928d6a5a74003c7232ed94842d3f47e9f7"
+      },
+      {
+        "id": "train_739_11",
+        "emotion": "happiness",
+        "text_sha256": "61ad4fc11c4e4f9357755dc3ecf156b0f635557ceb9124a55427825a8764c0c4"
+      },
+      {
+        "id": "train_110_5",
+        "emotion": "happiness",
+        "text_sha256": "d545d6948b9807c6e0c9205b29e546ec3328003c9ec28941bf9f4a4fe6dbbec8"
+      },
+      {
+        "id": "train_382_0",
+        "emotion": "happiness",
+        "text_sha256": "afd80dd73fb639a56c790f6f199be71150150a33a890510deb3fb4695f6ea713"
+      },
+      {
+        "id": "train_308_1",
+        "emotion": "happiness",
+        "text_sha256": "3178a2d880f1d6f710d604b10695554dc705d3a913dd3d292181d9b8bc4cdb80"
+      },
+      {
+        "id": "train_468_4",
+        "emotion": "happiness",
+        "text_sha256": "c4b71f187b97adbcf767938bf336c5e1b72881449700ee59ae69650085506b72"
+      },
+      {
+        "id": "train_252_17",
+        "emotion": "happiness",
+        "text_sha256": "b3f99a39a0931eb91c65815215764710975a4430a333ca28f5fcc19a81524be9"
+      },
+      {
+        "id": "train_587_1",
+        "emotion": "happiness",
+        "text_sha256": "ff8daeb41915b7d4a96388f2ba4024f5dfd6d400a63a9a19711dbb7fc62b9da6"
+      },
+      {
+        "id": "train_272_7",
+        "emotion": "happiness",
+        "text_sha256": "0d78bd3b9ff0f396fce9019b069671cbcbbd4c26e8f22ed9177de4d8cb6d4de2"
+      },
+      {
+        "id": "train_137_6",
+        "emotion": "happiness",
+        "text_sha256": "ca371a57ab00eb8768f9716e35a6679e3b051b288bcf41b6d32e1ac7fa1bd31d"
+      },
+      {
+        "id": "train_991_11",
+        "emotion": "happiness",
+        "text_sha256": "8f32fd667c3809af5fe218891391e004e5cd93f1d20f3c0f9e29ac678f8c2cbb"
+      },
+      {
+        "id": "train_502_0",
+        "emotion": "happiness",
+        "text_sha256": "c9d3c361c3f3b62d1b3ed227e0da596b2573f4a7e5cf777e4dfde467026e077a"
+      },
+      {
+        "id": "train_565_4",
+        "emotion": "happiness",
+        "text_sha256": "52a41549330855810cdd1260908fa780a2dc34408ec5ba247c87aa02da42b0b9"
+      },
+      {
+        "id": "train_81_3",
+        "emotion": "happiness",
+        "text_sha256": "87986c622323a4e4f0c34d7f01040800e27443e2939a2be5272e36ba2b7b5688"
+      },
+      {
+        "id": "train_806_3",
+        "emotion": "happiness",
+        "text_sha256": "72d8618ea1825f02b569eccd986d6cbede40a328c2de1d7ae6f3d23d2a7b1c8c"
+      },
+      {
+        "id": "train_551_1",
+        "emotion": "happiness",
+        "text_sha256": "307fc238ecbcf42cb7b588f561a6fe32e0cf40b5fadde2cbdeadfb0021d1ee6b"
+      },
+      {
+        "id": "train_250_3",
+        "emotion": "happiness",
+        "text_sha256": "425b515cd33d5a51bdeb89323500768bb3cf27a642b10e8cbd913685b1068887"
+      },
+      {
+        "id": "train_811_8",
+        "emotion": "happiness",
+        "text_sha256": "7467833ea88e87d15b53e47b37c48b82bd6ccc278af87ec3e8223408f8f481c2"
+      },
+      {
+        "id": "train_233_0",
+        "emotion": "happiness",
+        "text_sha256": "cc01f4716634e75db13b57c63111ec64dd61ed81cbdf736399fb1be0605b1c74"
+      },
+      {
+        "id": "train_812_9",
+        "emotion": "happiness",
+        "text_sha256": "a46c832ce479043040aa1f0b0d241da1593fbd3e39b61c3b2959e8e1c435b186"
+      },
+      {
+        "id": "train_546_13",
+        "emotion": "happiness",
+        "text_sha256": "5d7bc140402410d063286bf6901f7496397aefc6c2c7cccede3fb76a9f3c6184"
+      },
+      {
+        "id": "train_459_2",
+        "emotion": "happiness",
+        "text_sha256": "5dd6c3ec8c6022d237084e9659b4d46afc53fdd7fe066bda83b4315e328ea4c5"
+      },
+      {
+        "id": "train_288_20",
+        "emotion": "happiness",
+        "text_sha256": "6ff9bc46eb8ed9eed498201311871898d9b71cc1b1ddcdbdb5bd79bda1279497"
+      },
+      {
+        "id": "train_389_6",
+        "emotion": "happiness",
+        "text_sha256": "4d2f76708eaf4201ba23337843d4ba33a768b643084981e061a25db34f7a0aa4"
+      },
+      {
+        "id": "train_30_1",
+        "emotion": "happiness",
+        "text_sha256": "d896138fd53b755697771753c92104e5e9101674ef8240c626f169850f139166"
+      },
+      {
+        "id": "train_517_4",
+        "emotion": "happiness",
+        "text_sha256": "5ccf3486804776077ab88ecbcd0640c6184b5a7146c32b3b1006a35616000db1"
+      },
+      {
+        "id": "train_892_14",
+        "emotion": "happiness",
+        "text_sha256": "87f55b0568d92eec709b4b46b015525b9dc2836b5caaf18e41cfdc50c547e9f7"
+      },
+      {
+        "id": "train_443_0",
+        "emotion": "happiness",
+        "text_sha256": "030989d1845ee4c8c741d24d5db6f6a3e7b0760fe535f57016c1aaaef8eea327"
+      },
+      {
+        "id": "train_28_5",
+        "emotion": "happiness",
+        "text_sha256": "32fd641ebe90d6eb7b1015c68234eba2e364b902bc25f156b5c432ea0fe2ea57"
+      },
+      {
+        "id": "train_791_18",
+        "emotion": "happiness",
+        "text_sha256": "1c0a1a9325baeff7df0a235a83fe72abd8f025d89b952d03108ade7d460e6f54"
+      },
+      {
+        "id": "train_208_9",
+        "emotion": "happiness",
+        "text_sha256": "59aa881b9c003777e39920f19ec90273a4413d677379b6b74b224a608e7b7d65"
+      },
+      {
+        "id": "train_849_6",
+        "emotion": "happiness",
+        "text_sha256": "03e735fe3f19043e7385d6e29397bdf2e62097a2ca21bbb06f9b6867cc6e7dcd"
+      },
+      {
+        "id": "train_689_7",
+        "emotion": "happiness",
+        "text_sha256": "10225b23c359eb989a581038857977fb27b93360038a72a015fc556ac004ba35"
+      },
+      {
+        "id": "train_271_2",
+        "emotion": "happiness",
+        "text_sha256": "4aece703494b39e8ffae0118bd23f9124d2545522d9741c15a6383fe5b1ff84c"
+      },
+      {
+        "id": "train_850_0",
+        "emotion": "happiness",
+        "text_sha256": "f0ea09ad4915f0c98ebd515113d5d969346cbf1bf44d03cb9ad5efc4d886076a"
+      },
+      {
+        "id": "train_372_8",
+        "emotion": "happiness",
+        "text_sha256": "4ab1f10000331a7308aed4fc5643a178b48d42ddaeeb9958aa277e981c7def5b"
+      },
+      {
+        "id": "train_159_5",
+        "emotion": "happiness",
+        "text_sha256": "e24159074b6d66b9af19d695c2852731b8cbb2b0782ba66d32512b3c68125c2e"
+      },
+      {
+        "id": "train_548_4",
+        "emotion": "happiness",
+        "text_sha256": "cf0c1500d06128d4a489eb3407c66e52e2b039cc1e0ffa65577b1f36c8a5e8dd"
+      },
+      {
+        "id": "train_950_9",
+        "emotion": "happiness",
+        "text_sha256": "ef6b34bc621bc94cc1130eea3e74567505707b8c7f8b051bc49e88ffb7cc6893"
+      },
+      {
+        "id": "train_245_7",
+        "emotion": "happiness",
+        "text_sha256": "6c971c0b2bee545395ee6a7d6f4416ea18ec3c5cdbb05c95bbca3d0ef1b77a6a"
+      },
+      {
+        "id": "train_534_2",
+        "emotion": "happiness",
+        "text_sha256": "9cdfee017e05e32895b38be2800ffc1986715501a9a60b37c507e32cadc592f8"
+      },
+      {
+        "id": "train_345_2",
+        "emotion": "happiness",
+        "text_sha256": "8db6c4743acb4e2af617978685d1d347e653941d001a2206f5596259012605db"
+      },
+      {
+        "id": "train_108_2",
+        "emotion": "happiness",
+        "text_sha256": "b6c99a3797419266ef13c603e09e90e73ec76cf81d194a53f77e576772a19b6b"
+      },
+      {
+        "id": "train_976_0",
+        "emotion": "happiness",
+        "text_sha256": "4f69e29f26acf6d672becc5dcc2b8225a3451b1c56843cdc4d7ff55fd939bb79"
+      },
+      {
+        "id": "train_618_0",
+        "emotion": "happiness",
+        "text_sha256": "5e3621d4d5cef16e59e04f962fba4044a334a594ce4747fd9157ed8d29b62023"
+      },
+      {
+        "id": "train_354_8",
+        "emotion": "happiness",
+        "text_sha256": "417c644e1a5c134026dd159d99deed25710f9cd8c4b679f95d0e097b83fd416c"
+      },
+      {
+        "id": "train_630_0",
+        "emotion": "happiness",
+        "text_sha256": "f9e73f2bb0bdaffdb58b8d45e8ec00cddb868b4146a8d108b3e2e2c8f009996b"
+      },
+      {
+        "id": "train_604_1",
+        "emotion": "happiness",
+        "text_sha256": "b0f59bd16d60efe78ad1edcc84e8a0fe36e746db926e02236008e132387e1460"
+      },
+      {
+        "id": "train_900_7",
+        "emotion": "happiness",
+        "text_sha256": "683088a6e9d8af118e76f54a8fcd6a60f09915098095c1477e4e37ca22d033a6"
+      },
+      {
+        "id": "train_18_3",
+        "emotion": "happiness",
+        "text_sha256": "09369e1aa5dea8ad8619ef6fc34360d62e87615431e78557570a44e0bb67eed3"
+      },
+      {
+        "id": "train_1008_2",
+        "emotion": "happiness",
+        "text_sha256": "499364c053bf0abde0c50be9e72cf336a3f0939b5614a137e8ed548a73b29958"
+      },
+      {
+        "id": "train_368_1",
+        "emotion": "happiness",
+        "text_sha256": "5eaea9b742ecc356d1b7a9d65dade968ddd96accf39eaaff5bb23a536abf18bc"
+      },
+      {
+        "id": "train_723_1",
+        "emotion": "happiness",
+        "text_sha256": "aefda4f6bdbc6235c272996b74b963235f301610dad84f7d1fe0ca3cb486bcf5"
+      },
+      {
+        "id": "train_307_1",
+        "emotion": "happiness",
+        "text_sha256": "23fd2a6fe29ac2853fa6f2dca33b33a2dda19e192ff4a364564bf9b1d96f5b7b"
+      },
+      {
+        "id": "train_1015_2",
+        "emotion": "happiness",
+        "text_sha256": "7e8bbb800e0ee20700030993d5a9c2438e3157c740375ba33a44906547049dd6"
+      },
+      {
+        "id": "train_992_3",
+        "emotion": "happiness",
+        "text_sha256": "c71de9d8ee0fb9efba7a0834ec96c979947f74bc1236cc9598a54bb0d9fc05ac"
+      },
+      {
+        "id": "train_1004_1",
+        "emotion": "happiness",
+        "text_sha256": "7b407f7a62061a3d333407aa10b72ef1459b6af72a201bb932c454c54c4fac08"
+      },
+      {
+        "id": "train_306_6",
+        "emotion": "happiness",
+        "text_sha256": "b3baa254baf67ac647d581a5dc3f4f60b3c380320de9683cbec7210627804f04"
+      },
+      {
+        "id": "train_909_0",
+        "emotion": "happiness",
+        "text_sha256": "70ef0bee97455a90faea6c408dbc89596e98092acfb54d94a2f87a4c92c4ce81"
+      },
+      {
+        "id": "train_511_0",
+        "emotion": "sadness",
+        "text_sha256": "9799100cabcc29f21f4e25dead46b2590b08dba235dbd83bb183e296ae074fb4"
+      },
+      {
+        "id": "train_872_0",
+        "emotion": "sadness",
+        "text_sha256": "4230e24b98af3cd3e77d4ca13ae658788386918b65c12e70b118d88e564efdda"
+      },
+      {
+        "id": "train_541_4",
+        "emotion": "sadness",
+        "text_sha256": "fc87bbddfb343393e1b09d9f09d7145f968d727aafa272c8d66a07eb8275af6f"
+      },
+      {
+        "id": "train_939_11",
+        "emotion": "sadness",
+        "text_sha256": "ac91b42c9d53c744302624b08a89b07192161b193cf60067a10aad2a1040f462"
+      },
+      {
+        "id": "train_119_4",
+        "emotion": "sadness",
+        "text_sha256": "5b3312d421cfcb0130d5d2eabcb9d1628a505dff6d540b5d8c1495d9e6c4bfc9"
+      },
+      {
+        "id": "train_358_18",
+        "emotion": "sadness",
+        "text_sha256": "de458e06d7269dd63a34fdb38e452a921af726db6cbb0f8d737b0f7ef61a80b6"
+      },
+      {
+        "id": "train_170_10",
+        "emotion": "sadness",
+        "text_sha256": "3b1521f1cfdbb2813051b11a4f6c224b8937e79e1f24d48d5d1ca727430978b9"
+      },
+      {
+        "id": "train_316_2",
+        "emotion": "sadness",
+        "text_sha256": "19f51363fcc1a54f129b6cf12c9df1adfcbbee40df1ec908df2a26dd66a0d5ca"
+      },
+      {
+        "id": "train_681_2",
+        "emotion": "sadness",
+        "text_sha256": "40d7fb4bc48ce4b36b8bf0a32c907e297f148ba88bf5e722db33aba90c10b201"
+      },
+      {
+        "id": "train_516_5",
+        "emotion": "sadness",
+        "text_sha256": "730cd038b44d056520f5fd2c8ae048e3ff90d42f84df165b9114c33e9a8667d4"
+      },
+      {
+        "id": "train_585_2",
+        "emotion": "sadness",
+        "text_sha256": "34e1db646991254006fa0e2bfbd39cd0a69b37968146501ec279adb79b61ccbb"
+      },
+      {
+        "id": "train_49_12",
+        "emotion": "sadness",
+        "text_sha256": "1ba02c8ad17eaa7de367db441c52b032af616400de3e6560f7a369c25702eb63"
+      },
+      {
+        "id": "train_426_1",
+        "emotion": "sadness",
+        "text_sha256": "d46db4592d1e3053fd916aea080c72eb9e7ea350fbc63b584568c32881647a83"
+      },
+      {
+        "id": "train_445_20",
+        "emotion": "sadness",
+        "text_sha256": "da705020f14644ae27d352a5cd0e3b005a40afe79d1f49f848ac8b03aa5a1117"
+      },
+      {
+        "id": "train_129_2",
+        "emotion": "sadness",
+        "text_sha256": "93cb61e346c0d076601e51e4dd16afcce4f20e588986ec5419d32ef3c8fc241d"
+      },
+      {
+        "id": "train_1017_0",
+        "emotion": "sadness",
+        "text_sha256": "2cf62315afcf304cdc77a22870df78d1c03189d9607dd653fb3ab8f3221d3477"
+      },
+      {
+        "id": "train_124_4",
+        "emotion": "sadness",
+        "text_sha256": "7961425b01d00de5952b2a9822c95a8eb4fd1b9c01f85bd899dac62a61d4dc9a"
+      },
+      {
+        "id": "train_964_10",
+        "emotion": "sadness",
+        "text_sha256": "23cfe3a4a6ab95b4e3b5cdaca9574f3e5eb3779bd117e82584f3e7dc1e4cc794"
+      },
+      {
+        "id": "train_983_3",
+        "emotion": "sadness",
+        "text_sha256": "d7646a458e510580360ff8b93a9d3375971ee6673e245297dbf4ce56497ba523"
+      },
+      {
+        "id": "train_521_2",
+        "emotion": "sadness",
+        "text_sha256": "f189510c7bdb6c213b287c1828b8f67b828a81877913e6f3f9e4cc13ce63fada"
+      },
+      {
+        "id": "train_237_8",
+        "emotion": "sadness",
+        "text_sha256": "7cdeeb80bd1667816cf719e7dd923f3afb7e6636dce7aad030cba70ed2480bea"
+      },
+      {
+        "id": "train_545_1",
+        "emotion": "sadness",
+        "text_sha256": "e9f44916d98b0611410cdbba3de906310cdc481eac29963f40efaa4344390351"
+      },
+      {
+        "id": "train_767_3",
+        "emotion": "sadness",
+        "text_sha256": "7f589c8d1220b28ed26db1216f538fc2798164d4222929efe417273ca8c7e949"
+      },
+      {
+        "id": "train_921_8",
+        "emotion": "sadness",
+        "text_sha256": "a8ad7121a39bfbf0e83456da0d60da374ab5372562d071ef71ba787a09ad5e5c"
+      },
+      {
+        "id": "train_449_3",
+        "emotion": "sadness",
+        "text_sha256": "e14755837497820e7534daf48d7f1ae6d5bb0a32db5c04dc306f7f4e3765ce95"
+      },
+      {
+        "id": "train_794_7",
+        "emotion": "sadness",
+        "text_sha256": "3d36af8b2f8bb36240e85cdace4b51b5a484a63367d569b52f0f9d13646accfc"
+      },
+      {
+        "id": "train_148_20",
+        "emotion": "sadness",
+        "text_sha256": "bec4178ef08a38d36203b522759da75503e9c0d248dce24535035255389f7547"
+      },
+      {
+        "id": "train_156_0",
+        "emotion": "sadness",
+        "text_sha256": "10f649a3d6b834a7aa1f6ee692a3c43896af9f3e585c4843b9772ef6e39fde98"
+      },
+      {
+        "id": "train_769_0",
+        "emotion": "sadness",
+        "text_sha256": "ad1544f3aa3050544e8b60cd61e0bcb03ffd0837e9e4c9b3fc4b88f804174fd5"
+      },
+      {
+        "id": "train_938_2",
+        "emotion": "sadness",
+        "text_sha256": "593bb0214764a32e6db0dc69172b192501aef1328e8d99fea382f3854cd3837b"
+      },
+      {
+        "id": "train_916_13",
+        "emotion": "sadness",
+        "text_sha256": "60dd9ebd832c0f102636747ba68c9e7a528b960a14f272b786312857531aac60"
+      },
+      {
+        "id": "train_334_2",
+        "emotion": "sadness",
+        "text_sha256": "36a0611471d939ddf91f207fa2cdec2ecb81c4e6748ed910d3f9c865f4b1d86f"
+      },
+      {
+        "id": "train_225_9",
+        "emotion": "sadness",
+        "text_sha256": "beab73ff03790127a3952d8c23bf161b7d148036424d045f2e5c7436c95a7476"
+      },
+      {
+        "id": "train_594_7",
+        "emotion": "sadness",
+        "text_sha256": "61ed0153ddc7a49c5bdc3f6cacab716a746aa02231973276923a08f97b4e0e4a"
+      },
+      {
+        "id": "train_733_10",
+        "emotion": "sadness",
+        "text_sha256": "03bf742fc921395a622b5274cf49fca0453de77fbf14bcf83866cb8e52550bfc"
+      },
+      {
+        "id": "train_428_8",
+        "emotion": "sadness",
+        "text_sha256": "21eb593092bfa7a9ac92a3a56b090f0ded8ce1c473842e42b4f4aa2174f83b72"
+      },
+      {
+        "id": "train_593_7",
+        "emotion": "sadness",
+        "text_sha256": "cf67e8eed06622e1cf594806166352c4b62535eaafc436207602a599d8e2ffea"
+      },
+      {
+        "id": "train_632_17",
+        "emotion": "sadness",
+        "text_sha256": "f68afa990c09a4af29e7cf438d4fe49b372b58efc35b948a7833ddd0f16069cf"
+      },
+      {
+        "id": "train_476_0",
+        "emotion": "sadness",
+        "text_sha256": "44985e7a71dd67e23c0e49eb15bdad1f3e91bca1c10b2cdfa2a86ee684da8829"
+      },
+      {
+        "id": "train_477_6",
+        "emotion": "sadness",
+        "text_sha256": "c8d9e49dc63e86f81d9c3297895e3666fd576d76445f1998b30ec89801f10317"
+      },
+      {
+        "id": "train_901_17",
+        "emotion": "sadness",
+        "text_sha256": "7de99b8dc4d0bc78b3ef87f07c42b8bd11edb825342babb119967a1e038eed7a"
+      },
+      {
+        "id": "train_218_4",
+        "emotion": "sadness",
+        "text_sha256": "5c62fc1a34f2e9a5005d40164d1cafe281b07c6052a8793f096ca137fb4a0c2c"
+      },
+      {
+        "id": "train_716_1",
+        "emotion": "sadness",
+        "text_sha256": "884c6dcb68db6dee867682f1238f263b1b2908a0528201d56fe83d8bf82a5e19"
+      },
+      {
+        "id": "train_972_7",
+        "emotion": "sadness",
+        "text_sha256": "cf8ddb627141ee48c4b77f8bc686baf55ec8df074273880553617489cce277a1"
+      },
+      {
+        "id": "train_219_8",
+        "emotion": "sadness",
+        "text_sha256": "8f9a57a694e926bbef1a0f0be0cf3631bb016df46cc481bf61fcd233f0c67803"
+      },
+      {
+        "id": "train_590_8",
+        "emotion": "sadness",
+        "text_sha256": "6775257e6d1f6cfa49059d88c5f36150705afa0e9925d9c6475940195361f5f2"
+      },
+      {
+        "id": "train_1006_2",
+        "emotion": "sadness",
+        "text_sha256": "df9a4d34eb6afb60eb2121b12879f7ab6b62725248e692e94642492000beaee6"
+      },
+      {
+        "id": "train_177_8",
+        "emotion": "sadness",
+        "text_sha256": "4e682b62e2845ef3f33518143ff258ca0328dccded6039dbca68b652e694264f"
+      },
+      {
+        "id": "train_841_10",
+        "emotion": "sadness",
+        "text_sha256": "259c8e764f8c80577bfb7097d28e7615486302d7d548942c71662429546d5b46"
+      },
+      {
+        "id": "train_199_0",
+        "emotion": "sadness",
+        "text_sha256": "2115a791a9fbbf120e31a31a07979e621d6b76fdeb052f3ad111982c232a463d"
+      },
+      {
+        "id": "train_540_5",
+        "emotion": "sadness",
+        "text_sha256": "d29cbbf4099c3358c725a04f4eb65645818ba385d26714f9c50628f0f1bdfd34"
+      },
+      {
+        "id": "train_1_1",
+        "emotion": "sadness",
+        "text_sha256": "1e037f4cf4b8d2cfc05ad6eac660141cac4d278aeaed5e8ac8395f12df6ddf23"
+      },
+      {
+        "id": "train_326_0",
+        "emotion": "sadness",
+        "text_sha256": "94845ac262804ece0b4b959a7089f8a2ef72d914b3f539a118135b644010ff26"
+      },
+      {
+        "id": "train_410_10",
+        "emotion": "sadness",
+        "text_sha256": "a2727eb481166c74232a0f065b5fb07b9575dab675302e7c673e1dac1b3b7a94"
+      },
+      {
+        "id": "train_818_6",
+        "emotion": "sadness",
+        "text_sha256": "5a6b1ab3024e284f224ad77dcefec81e47383c403d2bea1058ee5947c0a3e9ee"
+      },
+      {
+        "id": "train_988_6",
+        "emotion": "sadness",
+        "text_sha256": "2e8e5f2398098e8729ca82f4dfcf656b22c7ae6b288dd0c4bc88a592e660e4b4"
+      },
+      {
+        "id": "train_87_2",
+        "emotion": "sadness",
+        "text_sha256": "497c4660f11bd4ef9c9b3f05df976fc41dff2cac8441c489e0812b9f419b0f8c"
+      },
+      {
+        "id": "train_619_7",
+        "emotion": "sadness",
+        "text_sha256": "3e27b949d11c79bd552bb253c300ca5c96296bb700831627d1b37c4f45c587d7"
+      },
+      {
+        "id": "train_380_2",
+        "emotion": "sadness",
+        "text_sha256": "23b86a0c189f80bf7cf9afead49f2e1a8c06e58e8560af56288f2d9e393beeac"
+      },
+      {
+        "id": "train_702_1",
+        "emotion": "sadness",
+        "text_sha256": "df8ced4560eed464b8eafe500a516a03abad6e207bc02e87565d863c78bebec6"
+      },
+      {
+        "id": "train_347_9",
+        "emotion": "sadness",
+        "text_sha256": "2f8f1fd9d06351e1d75337095ed6e0d5fdbe8c279d8d3c42285ec74e1f7e7a52"
+      },
+      {
+        "id": "train_249_5",
+        "emotion": "sadness",
+        "text_sha256": "63af75ac2a068ba3e08979d766f07471342fd2320e74776e14ec28eb2da6a495"
+      },
+      {
+        "id": "train_45_0",
+        "emotion": "sadness",
+        "text_sha256": "e23a3ce2295e6b215b7c4b36666417062ff67379232a361711e191cf092d80b3"
+      },
+      {
+        "id": "train_63_7",
+        "emotion": "sadness",
+        "text_sha256": "d93b413b70a3270c8efdf903712382c810aaaa40fb3810c6234b33b401258f88"
+      },
+      {
+        "id": "train_407_1",
+        "emotion": "sadness",
+        "text_sha256": "8f20ce11c62ed6226cae9278d4025bfee09539ec5a90186c7616833bf6477632"
+      },
+      {
+        "id": "train_2_3",
+        "emotion": "sadness",
+        "text_sha256": "ddc7592e595175fe36dd78e79a20de883500eed2f6fd9522f53769942aed6dea"
+      },
+      {
+        "id": "train_441_7",
+        "emotion": "sadness",
+        "text_sha256": "a618270d26a982441a9779cca1b0641cfbe65b2680a1a0253896fae7bfa06963"
+      },
+      {
+        "id": "train_160_5",
+        "emotion": "sadness",
+        "text_sha256": "89edd36c701d885ffec4895c2b5d9f93412d712565cc8ffc216dc4b8fef8d3f3"
+      },
+      {
+        "id": "train_763_2",
+        "emotion": "sadness",
+        "text_sha256": "257e4ef3dcdb49b6d31686054534015f78d16408a2266fe6767cdf7655674639"
+      },
+      {
+        "id": "train_682_0",
+        "emotion": "sadness",
+        "text_sha256": "e9bae95f3d661c1bb7525b5b38e08bdc94e293de9dbf74946a7441ccd44ce80d"
+      },
+      {
+        "id": "train_1036_1",
+        "emotion": "sadness",
+        "text_sha256": "9ea00b5558aac7aed924f9fcbfe969c1baed5a9f7e251aaa63e5ee10938c8af3"
+      },
+      {
+        "id": "train_398_6",
+        "emotion": "sadness",
+        "text_sha256": "19dc333e08f1f39ab7c31f880ad02eb8fc14c6a017111a97b70d132288cefef1"
+      },
+      {
+        "id": "train_486_14",
+        "emotion": "sadness",
+        "text_sha256": "6c3121ef4b8c8da6d56f5f3d44d4875a46fb553dc8de79041f65eee307469108"
+      },
+      {
+        "id": "train_151_11",
+        "emotion": "sadness",
+        "text_sha256": "facf2cd18f5acc6c9f7a97cda2dd66e52698c12d0328b908abdc2efdf047de77"
+      },
+      {
+        "id": "train_387_0",
+        "emotion": "sadness",
+        "text_sha256": "5eff5e402a2399c1a9f336fa5df0f1f9130354e581c8bd43172890355f3bc696"
+      },
+      {
+        "id": "train_491_1",
+        "emotion": "sadness",
+        "text_sha256": "ed7c869ccd98f035a04624078c2e7a89b651794f52cee029092be9cac62ae7a1"
+      }
+    ],
+    "dev": [
+      {
+        "id": "dev_73_2",
+        "emotion": "anger",
+        "text_sha256": "08ff816807e2bf34c1078d37e4fa075d85ee4f27cc97c5f774f241bca03fcc4a"
+      },
+      {
+        "id": "dev_5_5",
+        "emotion": "anger",
+        "text_sha256": "7d31f2e103c6bdb46f8c4a455de426ea9fe5fe7ab0d78ae4e6920875685bf9c6"
+      },
+      {
+        "id": "dev_25_0",
+        "emotion": "anger",
+        "text_sha256": "f9b9dba9a26f64da2c5af6ad3149cac1c388e292b7167917ac5a6ffd398b3825"
+      },
+      {
+        "id": "dev_78_8",
+        "emotion": "anger",
+        "text_sha256": "574c8e4a1f3b9ea0b50f13836926652943ec99692e054fdcf931e7dffbe3839a"
+      },
+      {
+        "id": "dev_70_2",
+        "emotion": "happiness",
+        "text_sha256": "95a8c6f9ecccdbbd7e997c0217457fb3f90acb62852527b589db05b84bb0d389"
+      },
+      {
+        "id": "dev_13_4",
+        "emotion": "happiness",
+        "text_sha256": "0b9e3375e42b8782dd820cc6f7b89de3a11d81c5807890e45c795578dd255f05"
+      },
+      {
+        "id": "dev_110_8",
+        "emotion": "happiness",
+        "text_sha256": "9c44b8551a07f7182f6882cb3309da55f0063bcdf2e0a74ca6daf65f59c53b38"
+      },
+      {
+        "id": "dev_104_7",
+        "emotion": "happiness",
+        "text_sha256": "a8420b16954d5545ea996367b9d1e76eaf4fd71d7c30d84ed10a8e970739a2be"
+      },
+      {
+        "id": "dev_113_11",
+        "emotion": "sadness",
+        "text_sha256": "c5491df8c22b284f91ff224a1f9df03eb5e821ad26363609b00f427378f908ba"
+      },
+      {
+        "id": "dev_29_2",
+        "emotion": "sadness",
+        "text_sha256": "5619b771b65286d0a79ca056723bdaa345cde502e3b61e3a0fe25b860c2cf3bb"
+      },
+      {
+        "id": "dev_23_13",
+        "emotion": "sadness",
+        "text_sha256": "d9a6d705fe27863b15cb850c433339837c23dabe7ade060479b0887ba48bf2b9"
+      },
+      {
+        "id": "dev_93_6",
+        "emotion": "sadness",
+        "text_sha256": "e04444241bcf6892edaa886547548ef77aed12a3f095b5c1a4abdd2abf641f9e"
+      },
+      {
+        "id": "dev_50_2",
+        "emotion": "anger",
+        "text_sha256": "a8dcf073ae4a8ce920c424987ee5eee191257ae49a23e6b5c4c4d5ae54d0b87a"
+      },
+      {
+        "id": "dev_16_12",
+        "emotion": "anger",
+        "text_sha256": "454ab591b3fad3d008a30775c85d94c660c371ff92c28be3a1542eb3fe22b12d"
+      },
+      {
+        "id": "dev_10_5",
+        "emotion": "anger",
+        "text_sha256": "20d3a8140c3871245064ab59db94c64ff82c404282afbde1b6cd3570ad0224f6"
+      },
+      {
+        "id": "dev_30_14",
+        "emotion": "anger",
+        "text_sha256": "5663ef2805f730ec275f342c517c281bbb4ed69c72e28f363307149fe3b8b0ed"
+      },
+      {
+        "id": "dev_49_0",
+        "emotion": "anger",
+        "text_sha256": "da2d4aa322c99d7b371ed0ed8f8d9f59695be6933b703f53bd6c4a6d5923a13f"
+      },
+      {
+        "id": "dev_82_1",
+        "emotion": "anger",
+        "text_sha256": "188a6f7782ef5a8e9e5346702937fda69c1712c3c07026ce7d01d2004c64eaa2"
+      },
+      {
+        "id": "dev_92_11",
+        "emotion": "anger",
+        "text_sha256": "27dc2e21aa999f03b6082fb54d23bf4e0f98e11f5cbc8e6a76a8e9ccfaa83e41"
+      },
+      {
+        "id": "dev_14_4",
+        "emotion": "anger",
+        "text_sha256": "b965c627efec6555080edec56475c6141d4ecf904b1189ef26a6aedbfbd04762"
+      },
+      {
+        "id": "dev_80_7",
+        "emotion": "happiness",
+        "text_sha256": "422c3c0321f27c2ef191ac170cab0c8263b4d730c23a2b96d60181ca5c380deb"
+      },
+      {
+        "id": "dev_71_4",
+        "emotion": "happiness",
+        "text_sha256": "bda21aefcab28f3b010e2d7babc8aa8b8c1f0cf2b569180b8e320cb90135c8b4"
+      },
+      {
+        "id": "dev_6_0",
+        "emotion": "happiness",
+        "text_sha256": "9570907cdc07f808eee58f56a2915aaba009fe6c0f33f65b0ec5ac447c7e5e70"
+      },
+      {
+        "id": "dev_63_10",
+        "emotion": "happiness",
+        "text_sha256": "52e42bf839476e7c9cee3956e8f2e2da1688655e511440d22f2830acc1b23ea6"
+      },
+      {
+        "id": "dev_34_10",
+        "emotion": "happiness",
+        "text_sha256": "f7dd52ad0192bf133705984ed13e52a7ffc60b5648d7ad6f960de68281ca16cf"
+      },
+      {
+        "id": "dev_67_3",
+        "emotion": "happiness",
+        "text_sha256": "605da3a1f5aafdf04091e89d1427c0566ed111e9679fb6a6d3bd0f3afda49ebe"
+      },
+      {
+        "id": "dev_105_4",
+        "emotion": "happiness",
+        "text_sha256": "92d1f987a95c95a9d4f93a4f6cd2286ff2e4c89497cf4f2cf088b916d2efc458"
+      },
+      {
+        "id": "dev_48_1",
+        "emotion": "happiness",
+        "text_sha256": "c39274402e1fac9a9e360ce64f5036422f020e0aec4d89aab6fafa0934e1e13c"
+      },
+      {
+        "id": "dev_88_3",
+        "emotion": "sadness",
+        "text_sha256": "5ff300621ef742056306415d20535623457ede67692749b0b6ed076ad7d3b8b2"
+      },
+      {
+        "id": "dev_69_17",
+        "emotion": "sadness",
+        "text_sha256": "fee14467e111f54db98ceeae69d8a2ae4a8b18e60e4de0de0a62581a33880be5"
+      },
+      {
+        "id": "dev_28_5",
+        "emotion": "sadness",
+        "text_sha256": "ad7ffc6484b258885de95fe62bcb9a8344f1b49149bca41ef4377adce146ba60"
+      },
+      {
+        "id": "dev_9_1",
+        "emotion": "sadness",
+        "text_sha256": "601c1e96fc345c004da6fe84e2a2d584b304caabc99e089dc6b7f6332651e07f"
+      },
+      {
+        "id": "dev_33_0",
+        "emotion": "sadness",
+        "text_sha256": "5795d54c11b22f595def72d5ed35683668d2dee32ef727b2ab6e84265d78756e"
+      },
+      {
+        "id": "dev_26_7",
+        "emotion": "sadness",
+        "text_sha256": "ca4ecdcc96beb0e841d2de8665f45cf8698e358cddccf2fe0aac0d9682482273"
+      },
+      {
+        "id": "dev_56_9",
+        "emotion": "sadness",
+        "text_sha256": "8739459d70d9f417469da7c783db6074c6610beb47c62f1bb99ac88d9521dbc2"
+      },
+      {
+        "id": "dev_1_2",
+        "emotion": "sadness",
+        "text_sha256": "bf5c8d1826f408d39c358c3270d413f29e0f0207fb2fb256caa97dcf5f2cff0c"
+      }
+    ]
+  },
+  "screen_ids": {
+    "anger": [
+      "train_853_9",
+      "train_317_14",
+      "train_648_3",
+      "train_138_1",
+      "train_12_11",
+      "train_1023_6",
+      "train_6_11",
+      "train_1025_7",
+      "train_996_19",
+      "train_412_14",
+      "train_1016_16",
+      "train_817_7",
+      "train_770_1",
+      "train_351_0",
+      "train_955_1",
+      "train_944_1",
+      "train_39_3",
+      "train_727_6",
+      "train_195_14",
+      "train_637_6",
+      "train_154_7",
+      "train_182_3",
+      "train_254_2",
+      "train_786_1",
+      "train_833_2",
+      "train_150_2",
+      "train_973_5",
+      "train_388_14",
+      "train_51_4",
+      "train_315_4",
+      "train_693_5",
+      "train_558_6",
+      "train_626_4",
+      "train_720_11",
+      "train_304_9",
+      "train_265_2",
+      "train_599_10",
+      "train_29_7",
+      "train_241_5",
+      "train_854_2",
+      "train_649_23",
+      "train_538_0",
+      "train_295_7",
+      "train_676_14",
+      "train_839_11",
+      "train_661_8",
+      "train_728_2",
+      "train_809_14",
+      "train_342_6",
+      "train_704_2",
+      "train_466_11",
+      "train_518_1",
+      "train_930_15",
+      "train_598_2",
+      "train_671_15",
+      "train_670_7",
+      "train_126_5",
+      "train_613_10",
+      "train_961_3",
+      "train_497_1",
+      "train_498_7",
+      "train_329_9",
+      "train_913_0",
+      "train_64_11",
+      "train_572_8",
+      "train_936_16",
+      "train_865_3",
+      "train_279_4",
+      "train_495_2",
+      "train_785_1",
+      "train_803_0",
+      "train_907_5",
+      "train_54_23",
+      "train_918_9",
+      "train_761_0",
+      "train_184_16",
+      "train_188_4",
+      "train_153_10",
+      "train_596_19",
+      "train_513_3",
+      "train_867_7",
+      "train_300_9",
+      "train_864_4",
+      "train_463_1",
+      "train_527_0",
+      "train_876_0",
+      "train_248_5",
+      "train_607_2",
+      "train_328_4",
+      "train_78_1",
+      "train_595_3",
+      "train_997_3",
+      "train_312_2",
+      "train_963_0",
+      "train_530_12",
+      "train_696_5",
+      "train_38_0",
+      "train_200_1",
+      "train_207_18",
+      "train_84_2"
+    ],
+    "happiness": [
+      "train_1009_17",
+      "train_791_18",
+      "train_20_1",
+      "train_548_4",
+      "train_288_20",
+      "train_382_0",
+      "train_739_11",
+      "train_159_5",
+      "train_18_3",
+      "train_4_9",
+      "train_80_1",
+      "train_690_3",
+      "train_423_9",
+      "train_250_3",
+      "train_587_1",
+      "train_900_7",
+      "train_245_7",
+      "train_271_2",
+      "train_81_3",
+      "train_137_6",
+      "train_345_2",
+      "train_468_4",
+      "train_806_3",
+      "train_652_5",
+      "train_950_9",
+      "train_623_17",
+      "train_502_0",
+      "train_30_1",
+      "train_811_8",
+      "train_902_16",
+      "train_782_3",
+      "train_1026_0",
+      "train_501_2",
+      "train_629_6",
+      "train_372_8",
+      "train_694_0",
+      "train_909_0",
+      "train_1015_2",
+      "train_448_7",
+      "train_991_11",
+      "train_354_8",
+      "train_910_13",
+      "train_849_6",
+      "train_551_1",
+      "train_435_8",
+      "train_205_6",
+      "train_601_4",
+      "train_306_6",
+      "train_689_7",
+      "train_233_0",
+      "train_986_16",
+      "train_656_0",
+      "train_658_2",
+      "train_630_0",
+      "train_368_1",
+      "train_638_8",
+      "train_933_0",
+      "train_560_4",
+      "train_99_3",
+      "train_499_17",
+      "train_389_6",
+      "train_393_5",
+      "train_976_0",
+      "train_1004_1",
+      "train_812_9",
+      "train_892_14",
+      "train_252_17",
+      "train_307_1",
+      "train_534_2",
+      "train_777_10",
+      "train_459_2",
+      "train_224_5",
+      "train_517_4",
+      "train_208_9",
+      "train_618_0",
+      "train_110_5",
+      "train_679_3",
+      "train_1008_2",
+      "train_28_5",
+      "train_723_1",
+      "train_645_1",
+      "train_514_0",
+      "train_222_12",
+      "train_992_3",
+      "train_949_3",
+      "train_503_12",
+      "train_565_4",
+      "train_46_0",
+      "train_772_7",
+      "train_546_13",
+      "train_603_2",
+      "train_330_2",
+      "train_604_1",
+      "train_959_4",
+      "train_121_1",
+      "train_308_1",
+      "train_850_0",
+      "train_108_2",
+      "train_272_7",
+      "train_443_0"
+    ],
+    "sadness": [
+      "train_945_1",
+      "train_119_4",
+      "train_923_12",
+      "train_151_11",
+      "train_733_10",
+      "train_192_0",
+      "train_358_18",
+      "train_590_8",
+      "train_132_6",
+      "train_702_1",
+      "train_146_11",
+      "train_619_7",
+      "train_199_0",
+      "train_334_2",
+      "train_938_2",
+      "train_794_7",
+      "train_593_7",
+      "train_316_2",
+      "train_249_5",
+      "train_767_3",
+      "train_700_6",
+      "train_506_7",
+      "train_972_7",
+      "train_219_8",
+      "train_220_3",
+      "train_41_0",
+      "train_1027_2",
+      "train_67_6",
+      "train_1017_0",
+      "train_541_4",
+      "train_476_0",
+      "train_326_0",
+      "train_2_3",
+      "train_441_7",
+      "train_872_0",
+      "train_988_6",
+      "train_632_17",
+      "train_977_10",
+      "train_1006_2",
+      "train_398_6",
+      "train_49_12",
+      "train_1_1",
+      "train_964_10",
+      "train_124_4",
+      "train_129_2",
+      "train_540_5",
+      "train_681_2",
+      "train_698_7",
+      "train_410_10",
+      "train_659_6",
+      "train_921_8",
+      "train_380_2",
+      "train_763_2",
+      "train_654_0",
+      "train_818_6",
+      "train_347_9",
+      "train_148_20",
+      "train_716_1",
+      "train_360_1",
+      "train_521_2",
+      "train_585_2",
+      "train_170_10",
+      "train_45_0",
+      "train_87_2",
+      "train_842_4",
+      "train_486_14",
+      "train_225_9",
+      "train_983_3",
+      "train_449_3",
+      "train_594_7",
+      "train_980_3",
+      "train_939_11",
+      "train_237_8",
+      "train_177_8",
+      "train_682_0",
+      "train_218_4",
+      "train_477_6",
+      "train_686_6",
+      "train_545_1",
+      "train_156_0",
+      "train_428_8",
+      "train_464_18",
+      "train_445_20",
+      "train_916_13",
+      "train_985_3",
+      "train_63_7",
+      "train_841_10",
+      "train_901_17",
+      "train_491_1",
+      "train_1036_1",
+      "train_407_1",
+      "train_769_0",
+      "train_387_0",
+      "train_160_5",
+      "train_524_2",
+      "train_511_0",
+      "train_426_1",
+      "train_516_5",
+      "train_1007_5",
+      "train_434_0"
+    ]
+  }
+}

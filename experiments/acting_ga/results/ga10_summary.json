@@ -1,0 +1,3483 @@
+{
+  "experiment": "GA10, 2026-11-29",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "speaker": "Ryan",
+  "seed": 2027,
+  "search": {
+    "anger": {
+      "generations": 10,
+      "screen_ids": [
+        "train_328_4",
+        "train_342_6",
+        "train_955_1",
+        "train_1025_7",
+        "train_833_2",
+        "train_918_9",
+        "train_207_18",
+        "train_38_0"
+      ],
+      "full_train_candidates": [
+        "strong",
+        "gepa",
+        "g6_c3",
+        "g5_c2",
+        "g3_c2",
+        "g10_c2",
+        "g9_c2"
+      ],
+      "dev_finalists": [
+        "strong",
+        "g5_c2",
+        "g10_c2",
+        "g9_c2",
+        "g3_c2"
+      ],
+      "winner": "g9_c2",
+      "winner_text": "Make anger unmistakably audible. Give the key complaint a firm edge. Speak every word clearly and completely at a normal pace.",
+      "population": [
+        {
+          "name": "strong",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Keep the expression natural and clear",
+            "Say every word completely"
+          ],
+          "text": "Make the anger and frustration unmistakably audible. Give the key complaint a firm, emphatic edge while keeping the voice believable and the words clear.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.393875125,
+            "emotion_prob": 0.6234689675729399,
+            "wer": 0.1780625,
+            "wpm": 166.87249999999997,
+            "quality_pass": 5
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.26878270833333334,
+            "emotion_prob": 0.6315076047290162,
+            "wer": 0.25803333333333334,
+            "wpm": 162.25458333333333,
+            "quality_pass": 17
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.29713266666666666,
+            "emotion_prob": 0.38864522259642725,
+            "wer": 0.08184166666666666,
+            "wpm": 172.49916666666664,
+            "quality_pass": 8
+          }
+        },
+        {
+          "name": "gepa",
+          "genes": [
+            "Convey believable anger",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the words clear"
+          ],
+          "text": "Emphasize the anger with a strong, clear tone and deliberate pace—let each word land with weight, especially in the complaint. Keep the voice natural and grounded so the emotion feels real, not forced.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.652020625,
+            "emotion_prob": 0.7543769635884701,
+            "wer": 0.0869875,
+            "wpm": 166.42625,
+            "quality_pass": 6
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.397575,
+            "emotion_prob": 0.5122060031241479,
+            "wer": 0.09032083333333334,
+            "wpm": 160.3225,
+            "quality_pass": 17
+          }
+        },
+        {
+          "name": "variant_1",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Give the key complaint a firm edge",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound genuinely angry about the situation. Give the key complaint a firm edge. Speak every word clearly and completely at a normal pace.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.09912800000000002,
+            "emotion_prob": 0.25060931094107275,
+            "wer": 0.1197375,
+            "wpm": 171.285,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "variant_2",
+          "genes": [
+            "Let clear frustration come through",
+            "Put sharp emphasis on the disputed words",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Let clear frustration come through. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.19075037500000003,
+            "emotion_prob": 0.32035033079046116,
+            "wer": 0.0989,
+            "wpm": 162.39375,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "variant_3",
+          "genes": [
+            "Convey an unmistakably irritated complaint",
+            "Keep the delivery grounded and direct",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey an unmistakably irritated complaint. Keep the delivery grounded and direct. Avoid stretched syllables and keep words crisp.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.209108625,
+            "emotion_prob": 0.39182730522952625,
+            "wer": 0.1405625,
+            "wpm": 169.8825,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "variant_4",
+          "genes": [
+            "Sound sharply upset but believable",
+            "Use a firm natural rhythm",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound sharply upset but believable. Use a firm natural rhythm. Preserve natural pronunciation and the same voice.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.19170775,
+            "emotion_prob": 0.29451412110607955,
+            "wer": 0.0810375,
+            "wpm": 152.18249999999998,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g1_c0",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make anger unmistakably audible. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.272960625,
+            "emotion_prob": 0.37576683687639906,
+            "wer": 0.0810375,
+            "wpm": 156.46625,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g1_c1",
+          "genes": [
+            "Sound sharply upset but believable",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound sharply upset but believable. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.006716374999999999,
+            "emotion_prob": 0.16264135029301663,
+            "wer": 0.1227,
+            "wpm": 157.66125,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g1_c2",
+          "genes": [
+            "Convey believable anger",
+            "Keep the expression natural and clear",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey believable anger. Keep the expression natural and clear. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.092770375,
+            "emotion_prob": 0.03682962316805464,
+            "wer": 0.0989,
+            "wpm": 158.1025,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g1_c3",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Make anger unmistakably audible. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.26614075,
+            "emotion_prob": 0.39574083889949774,
+            "wer": 0.0989,
+            "wpm": 158.13375000000002,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g2_c0",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Let the strongest words land with weight",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Make anger unmistakably audible. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.0960225,
+            "emotion_prob": 0.37129126556220604,
+            "wer": 0.2085125,
+            "wpm": 161.355,
+            "quality_pass": 4
+          }
+        },
+        {
+          "name": "g2_c1",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Put sharp emphasis on the disputed words",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.18998374999999998,
+            "emotion_prob": 0.37583374228427946,
+            "wer": 0.1489,
+            "wpm": 162.96125,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g2_c2",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Let the strongest words land with weight",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Make anger unmistakably audible. Let the strongest words land with weight. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.26474862499999996,
+            "emotion_prob": 0.3675548084556702,
+            "wer": 0.0810375,
+            "wpm": 159.52874999999997,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g2_c3",
+          "genes": [
+            "Convey believable anger",
+            "Let the strongest words land with weight",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Convey believable anger. Let the strongest words land with weight. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "g2_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.355235125,
+            "emotion_prob": 0.48483520026199756,
+            "wer": 0.0989,
+            "wpm": 176.39000000000001,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g3_c0",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "g1_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.294656625,
+            "emotion_prob": 0.4773752874282172,
+            "wer": 0.1405625,
+            "wpm": 175.06875,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g3_c1",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Put sharp emphasis on the disputed words",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c0",
+            "variant_4"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.004520374999999999,
+            "emotion_prob": 0.12507970223516024,
+            "wer": 0.0989,
+            "wpm": 151.0325,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g3_c2",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Let the feeling emerge through natural tone and pacing",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.47382175000000004,
+            "emotion_prob": 0.6253030894857687,
+            "wer": 0.1197375,
+            "wpm": 149.50875,
+            "quality_pass": 6
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.43873775000000004,
+            "emotion_prob": 0.543020112166206,
+            "wer": 0.08338333333333332,
+            "wpm": 155.92291666666668,
+            "quality_pass": 18
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.07392583333333332,
+            "emotion_prob": 0.17822520427492491,
+            "wer": 0.07233333333333333,
+            "wpm": 166.19583333333333,
+            "quality_pass": 8
+          }
+        },
+        {
+          "name": "g3_c3",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Use a firm natural rhythm",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make anger unmistakably audible. Use a firm natural rhythm. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "variant_4"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.3583405,
+            "emotion_prob": 0.4879404825978612,
+            "wer": 0.0989,
+            "wpm": 166.61999999999998,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g4_c0",
+          "genes": [
+            "Convey an unmistakably irritated complaint",
+            "Use a firm natural rhythm",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey an unmistakably irritated complaint. Use a firm natural rhythm. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.022522,
+            "emotion_prob": 0.1253283765473312,
+            "wer": 0.0810375,
+            "wpm": 160.785,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g4_c1",
+          "genes": [
+            "Convey believable anger",
+            "Use a firm natural rhythm",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Convey believable anger. Use a firm natural rhythm. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c3",
+            "g2_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.34621162499999997,
+            "emotion_prob": 0.4914304469746211,
+            "wer": 0.11556250000000001,
+            "wpm": 171.6925,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g4_c2",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Make anger unmistakably audible. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c2",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.40809225,
+            "emotion_prob": 0.5104485227958584,
+            "wer": 0.0869875,
+            "wpm": 153.03625,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g4_c3",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Let the strongest words land with weight",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Make anger unmistakably audible. Let the strongest words land with weight. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c2",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.256368125,
+            "emotion_prob": 0.4390870133873013,
+            "wer": 0.1405625,
+            "wpm": 175.96874999999997,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g5_c0",
+          "genes": [
+            "Convey believable anger",
+            "Use a firm natural rhythm",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey believable anger. Use a firm natural rhythm. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c1",
+            "g4_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.120861875,
+            "emotion_prob": 0.2504619268198707,
+            "wer": 0.0989,
+            "wpm": 171.3425,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g5_c1",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Put sharp emphasis on the disputed words",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.08833975,
+            "emotion_prob": 0.06758536025657066,
+            "wer": 0.1227,
+            "wpm": 163.0325,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g5_c2",
+          "genes": [
+            "Convey believable anger",
+            "Give the key complaint a firm edge",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Convey believable anger. Give the key complaint a firm edge. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c1",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.49391375,
+            "emotion_prob": 0.6251637943912485,
+            "wer": 0.10625,
+            "wpm": 166.22,
+            "quality_pass": 7
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.5642175000000001,
+            "emotion_prob": 0.6700187105354871,
+            "wer": 0.08513749999999999,
+            "wpm": 162.85458333333335,
+            "quality_pass": 18
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.18595216666666667,
+            "emotion_prob": 0.26475980647024927,
+            "wer": 0.07233333333333333,
+            "wpm": 166.9175,
+            "quality_pass": 9
+          }
+        },
+        {
+          "name": "g5_c3",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Keep the expression natural and clear",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound genuinely angry about the situation. Keep the expression natural and clear. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.250993625,
+            "emotion_prob": 0.38372501848811397,
+            "wer": 0.10723750000000001,
+            "wpm": 175.11624999999998,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g6_c0",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Use a firm natural rhythm",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make anger unmistakably audible. Use a firm natural rhythm. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.10652637499999999,
+            "emotion_prob": 0.26245137954025455,
+            "wer": 0.1227,
+            "wpm": 168.60125000000002,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g6_c1",
+          "genes": [
+            "Let clear frustration come through",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Let clear frustration come through. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c2",
+            "g1_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.124241125,
+            "emotion_prob": 0.09597756748368508,
+            "wer": 0.17181249999999998,
+            "wpm": 165.76375000000002,
+            "quality_pass": 5
+          }
+        },
+        {
+          "name": "g6_c2",
+          "genes": [
+            "Let controlled impatience be audible",
+            "Keep the expression natural and clear",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Let controlled impatience be audible. Keep the expression natural and clear. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c3",
+            "g5_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.123706625,
+            "emotion_prob": 0.25330656880442964,
+            "wer": 0.0989,
+            "wpm": 163.99874999999997,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g6_c3",
+          "genes": [
+            "Let controlled impatience be audible",
+            "Give the key complaint a firm edge",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Let controlled impatience be audible. Give the key complaint a firm edge. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c2",
+            "g5_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.521874125,
+            "emotion_prob": 0.5979053754655297,
+            "wer": 0.0631875,
+            "wpm": 165.4875,
+            "quality_pass": 7
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.4328167916666667,
+            "emotion_prob": 0.5217399258350152,
+            "wer": 0.06780833333333332,
+            "wpm": 159.46291666666664,
+            "quality_pass": 17
+          }
+        },
+        {
+          "name": "g7_c0",
+          "genes": [
+            "Let controlled impatience be audible",
+            "Give the key complaint a firm edge",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Let controlled impatience be audible. Give the key complaint a firm edge. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c3",
+            "g6_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.327547,
+            "emotion_prob": 0.37678454644969606,
+            "wer": 0.045325000000000004,
+            "wpm": 175.44625000000002,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g7_c1",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c3",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.31349575,
+            "emotion_prob": 0.44309569549022854,
+            "wer": 0.0989,
+            "wpm": 169.9375,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g7_c2",
+          "genes": [
+            "Convey believable anger",
+            "Keep the delivery grounded and direct",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey believable anger. Keep the delivery grounded and direct. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c2",
+            "g1_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.35507475,
+            "emotion_prob": 0.5011559680590505,
+            "wer": 0.1098875,
+            "wpm": 166.58875,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g7_c3",
+          "genes": [
+            "Convey an unmistakably irritated complaint",
+            "Give the key complaint a firm edge",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey an unmistakably irritated complaint. Give the key complaint a firm edge. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "g5_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.19176537500000002,
+            "emotion_prob": 0.37448418379608944,
+            "wer": 0.1405625,
+            "wpm": 170.25375,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g8_c0",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Keep the expression natural and clear",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound genuinely angry about the situation. Keep the expression natural and clear. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c3",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.22618412499999999,
+            "emotion_prob": 0.3776654117798336,
+            "wer": 0.1197375,
+            "wpm": 162.79500000000002,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g8_c1",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Keep the expression natural and clear",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Make anger unmistakably audible. Keep the expression natural and clear. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c1",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.03015225,
+            "emotion_prob": 0.12577271483874247,
+            "wer": 0.1227,
+            "wpm": 170.84875,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g8_c2",
+          "genes": [
+            "Let controlled impatience be audible",
+            "Use a firm natural rhythm",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Let controlled impatience be audible. Use a firm natural rhythm. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g6_c3",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.059192875,
+            "emotion_prob": 0.250855399106402,
+            "wer": 0.146525,
+            "wpm": 177.92000000000002,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g8_c3",
+          "genes": [
+            "Sound sharply upset but believable",
+            "Let the strongest words land with weight",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Sound sharply upset but believable. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_4",
+            "g2_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.224565125,
+            "emotion_prob": 0.2738026251119361,
+            "wer": 0.045325000000000004,
+            "wpm": 151.85,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g9_c0",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Keep the expression natural and clear",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make anger unmistakably audible. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c2",
+            "g8_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.237921,
+            "emotion_prob": 0.370652300549023,
+            "wer": 0.10723750000000001,
+            "wpm": 160.80374999999998,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g9_c1",
+          "genes": [
+            "Let controlled impatience be audible",
+            "Keep the delivery grounded and direct",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Let controlled impatience be audible. Keep the delivery grounded and direct. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g6_c3",
+            "g6_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.153987625,
+            "emotion_prob": 0.2567938384431132,
+            "wer": 0.0810375,
+            "wpm": 160.80625,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g9_c2",
+          "genes": [
+            "Make anger unmistakably audible",
+            "Give the key complaint a firm edge",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make anger unmistakably audible. Give the key complaint a firm edge. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c2",
+            "g5_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.417261875,
+            "emotion_prob": 0.6089243642701518,
+            "wer": 0.146525,
+            "wpm": 168.6875,
+            "quality_pass": 6
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.45195333333333343,
+            "emotion_prob": 0.5780056887530015,
+            "wer": 0.10472916666666666,
+            "wpm": 167.11208333333332,
+            "quality_pass": 16
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.36277575,
+            "emotion_prob": 0.4405599809053348,
+            "wer": 0.07233333333333333,
+            "wpm": 173.1241666666667,
+            "quality_pass": 8
+          }
+        },
+        {
+          "name": "g9_c3",
+          "genes": [
+            "Convey believable anger",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey believable anger. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c2",
+            "g7_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.1229925,
+            "emotion_prob": 0.25259255895987276,
+            "wer": 0.0989,
+            "wpm": 158.5925,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g10_c0",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Let the feeling emerge through natural tone and pacing",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c2",
+            "g7_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.1086375,
+            "emotion_prob": 0.2913561856580382,
+            "wer": 0.1405625,
+            "wpm": 155.83374999999998,
+            "quality_pass": 6
+          }
+        },
+        {
+          "name": "g10_c1",
+          "genes": [
+            "Sound sharply upset but believable",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound sharply upset but believable. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g9_c2",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.0625905,
+            "emotion_prob": 0.1921906908800799,
+            "wer": 0.0989,
+            "wpm": 156.89375,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g10_c2",
+          "genes": [
+            "Convey believable anger",
+            "Put sharp emphasis on the disputed words",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey believable anger. Put sharp emphasis on the disputed words. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "g2_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.43636612499999994,
+            "emotion_prob": 0.48873503970387544,
+            "wer": 0.0536625,
+            "wpm": 165.70125000000002,
+            "quality_pass": 7
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.5511337499999999,
+            "emotion_prob": 0.6119853719443921,
+            "wer": 0.058679166666666664,
+            "wpm": 163.3529166666667,
+            "quality_pass": 20
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.2518755833333333,
+            "emotion_prob": 0.34338812836391713,
+            "wer": 0.08184166666666666,
+            "wpm": 168.66083333333333,
+            "quality_pass": 8
+          }
+        },
+        {
+          "name": "g10_c3",
+          "genes": [
+            "Sound genuinely angry about the situation",
+            "Give the key complaint a firm edge",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound genuinely angry about the situation. Give the key complaint a firm edge. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c2",
+            "g6_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.245764125,
+            "emotion_prob": 0.37536425879255486,
+            "wer": 0.0989,
+            "wpm": 166.15625,
+            "quality_pass": 7
+          }
+        }
+      ]
+    },
+    "happiness": {
+      "generations": 10,
+      "screen_ids": [
+        "train_224_5",
+        "train_782_3",
+        "train_910_13",
+        "train_393_5",
+        "train_330_2",
+        "train_652_5",
+        "train_679_3",
+        "train_601_4"
+      ],
+      "full_train_candidates": [
+        "strong",
+        "g10_c3",
+        "g3_c3",
+        "g5_c0",
+        "variant_1",
+        "g2_c0",
+        "g4_c3"
+      ],
+      "dev_finalists": [
+        "strong",
+        "g10_c3",
+        "variant_1",
+        "g4_c3",
+        "g2_c0"
+      ],
+      "winner": "variant_1",
+      "winner_text": "Sound genuinely delighted and pleased. Lift the good-news words with natural pitch movement. Speak every word clearly and completely at a normal pace.",
+      "population": [
+        {
+          "name": "strong",
+          "genes": [
+            "Make happiness unmistakably audible",
+            "Keep the expression natural and clear",
+            "Say every word completely"
+          ],
+          "text": "Make the joy and excitement unmistakably audible. Brighten the tone and lift the energy on the good news while keeping the voice believable and the words clear.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": -0.49589962499999996,
+            "emotion_prob": 0.3956965051369252,
+            "wer": 0.5285875,
+            "wpm": 111.465,
+            "quality_pass": 2
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.23664429166666667,
+            "emotion_prob": 0.6331696236412654,
+            "wer": 0.2512041666666667,
+            "wpm": 143.28041666666667,
+            "quality_pass": 13
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.8081663333333333,
+            "emotion_prob": 0.9102442388733228,
+            "wer": 0.05786666666666667,
+            "wpm": 147.63333333333335,
+            "quality_pass": 9
+          }
+        },
+        {
+          "name": "gepa",
+          "genes": [
+            "Convey believable happiness",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the words clear"
+          ],
+          "text": "Make the voice sound warm, lively, and genuinely excited—use a bright, natural tone with clear pacing and full expression, without rushing or slowing down, so the happiness feels real and the words stay perfectly clear.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.23759249999999998,
+            "emotion_prob": 0.4729750628385432,
+            "wer": 0.13573749999999998,
+            "wpm": 122.90875000000001,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "variant_1",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Lift the good-news words with natural pitch movement",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound genuinely delighted and pleased. Lift the good-news words with natural pitch movement. Speak every word clearly and completely at a normal pace.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.6221375,
+            "emotion_prob": 0.8412205698809885,
+            "wer": 0.1535875,
+            "wpm": 135.31125,
+            "quality_pass": 5
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.6231285,
+            "emotion_prob": 0.7676339450834826,
+            "wer": 0.10289999999999999,
+            "wpm": 145.86333333333332,
+            "quality_pass": 15
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.8680396666666668,
+            "emotion_prob": 0.9640653332074484,
+            "wer": 0.04629166666666667,
+            "wpm": 149.32333333333335,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "variant_2",
+          "genes": [
+            "Let warm excitement be unmistakable",
+            "Keep the tone lively and conversational",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Let warm excitement be unmistakable. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.545119375,
+            "emotion_prob": 0.8139260006137192,
+            "wer": 0.174425,
+            "wpm": 117.07875000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "variant_3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Avoid stretched syllables and keep words crisp.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.559611125,
+            "emotion_prob": 0.8303361912257969,
+            "wer": 0.19715,
+            "wpm": 126.515,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "variant_4",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Use a bright tone and relaxed rhythmic flow",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Express bright happiness with lively energy. Use a bright tone and relaxed rhythmic flow. Preserve natural pronunciation and the same voice.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5836910000000001,
+            "emotion_prob": 0.8301925323903561,
+            "wer": 0.1469625,
+            "wpm": 130.00625000000002,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g1_c0",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Keep the tone lively and conversational",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_1",
+            "variant_2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.192935375,
+            "emotion_prob": 0.47562820024157304,
+            "wer": 0.1760375,
+            "wpm": 115.7625,
+            "quality_pass": 1
+          }
+        },
+        {
+          "name": "g1_c1",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Keep the tone lively and conversational",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Express bright happiness with lively energy. Keep the tone lively and conversational. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_4",
+            "variant_2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -3.36016,
+            "emotion_prob": 0.8698137644678354,
+            "wer": 2.8410875,
+            "wpm": 122.905,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g1_c2",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Express bright happiness with lively energy. Let excitement rise on the key phrase, then settle naturally. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_4",
+            "variant_3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.17799399999999999,
+            "emotion_prob": 0.4391850804316846,
+            "wer": 0.174425,
+            "wpm": 122.13250000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g1_c3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Let the feeling emerge through natural tone and pacing",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.46682775,
+            "emotion_prob": 0.6746623766375706,
+            "wer": 0.130875,
+            "wpm": 116.115,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g2_c0",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Put a clear happy emphasis on the main point",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c3",
+            "g1_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.598823,
+            "emotion_prob": 0.9564791470766068,
+            "wer": 0.213125,
+            "wpm": 109.05125,
+            "quality_pass": 2
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.5843041666666667,
+            "emotion_prob": 0.810989755690874,
+            "wer": 0.14001666666666665,
+            "wpm": 135.5275,
+            "quality_pass": 12
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.5767290833333333,
+            "emotion_prob": 0.7136406165497649,
+            "wer": 0.04860833333333333,
+            "wpm": 137.88333333333333,
+            "quality_pass": 8
+          }
+        },
+        {
+          "name": "g2_c1",
+          "genes": [
+            "Let warm excitement be unmistakable",
+            "Keep the tone lively and conversational",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Let warm excitement be unmistakable. Keep the tone lively and conversational. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_2",
+            "variant_4"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.478064875,
+            "emotion_prob": 0.6597082071006071,
+            "wer": 0.13573749999999998,
+            "wpm": 132.87625,
+            "quality_pass": 5
+          }
+        },
+        {
+          "name": "g2_c2",
+          "genes": [
+            "Let warm excitement be unmistakable",
+            "Put a clear happy emphasis on the main point",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Let warm excitement be unmistakable. Put a clear happy emphasis on the main point. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c1",
+            "variant_1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.12491737500000005,
+            "emotion_prob": 0.7083372731062746,
+            "wer": 0.5285875,
+            "wpm": 120.55000000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g2_c3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c0",
+            "variant_3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.22849562499999998,
+            "emotion_prob": 0.6534180593444034,
+            "wer": 0.2785875,
+            "wpm": 117.19125,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g3_c0",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Use a bright tone and relaxed rhythmic flow",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound genuinely delighted and pleased. Use a bright tone and relaxed rhythmic flow. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c0",
+            "variant_4"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.4478065,
+            "emotion_prob": 0.78498729551211,
+            "wer": 0.23991249999999997,
+            "wpm": 116.25375,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g3_c1",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Keep the tone lively and conversational",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c0",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5531468749999999,
+            "emotion_prob": 0.7611476837646478,
+            "wer": 0.156575,
+            "wpm": 126.71000000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g3_c2",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Put a clear happy emphasis on the main point",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c1",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.591630125,
+            "emotion_prob": 0.8753953659906983,
+            "wer": 0.174425,
+            "wpm": 126.11874999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g3_c3",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Put a clear happy emphasis on the main point",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.6559200000000001,
+            "emotion_prob": 0.8750032597556583,
+            "wer": 0.1535875,
+            "wpm": 125.00125,
+            "quality_pass": 4
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.4514173333333335,
+            "emotion_prob": 0.6564492732575218,
+            "wer": 0.1377958333333333,
+            "wpm": 144.78958333333335,
+            "quality_pass": 14
+          }
+        },
+        {
+          "name": "g4_c0",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Use a bright tone and relaxed rhythmic flow",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Express bright happiness with lively energy. Use a bright tone and relaxed rhythmic flow. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_4",
+            "variant_3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.41098925,
+            "emotion_prob": 0.7204736931821749,
+            "wer": 0.1893,
+            "wpm": 131.58625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g4_c1",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.06723537500000001,
+            "emotion_prob": 0.2666097506358821,
+            "wer": 0.127725,
+            "wpm": 124.34875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g4_c2",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Put a clear happy emphasis on the main point",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c3",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.44127687499999996,
+            "emotion_prob": 0.5292941118232193,
+            "wer": 0.5801000000000001,
+            "wpm": 97.42375,
+            "quality_pass": 1
+          }
+        },
+        {
+          "name": "g4_c3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.59539725,
+            "emotion_prob": 0.8594602335670061,
+            "wer": 0.1922875,
+            "wpm": 140.14,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.6010506666666665,
+            "emotion_prob": 0.807657810830392,
+            "wer": 0.12190833333333334,
+            "wpm": 141.27208333333334,
+            "quality_pass": 12
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.25810724999999995,
+            "emotion_prob": 0.6855454090917495,
+            "wer": 0.215275,
+            "wpm": 128.51000000000002,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g5_c0",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Use a bright tone and relaxed rhythmic flow",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Use a bright tone and relaxed rhythmic flow. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "g2_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.6407910000000001,
+            "emotion_prob": 0.974703349173069,
+            "wer": 0.2160875,
+            "wpm": 122.82124999999999,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.5750402499999999,
+            "emotion_prob": 0.8122643834293323,
+            "wer": 0.14122500000000002,
+            "wpm": 132.26624999999999,
+            "quality_pass": 13
+          }
+        },
+        {
+          "name": "g5_c1",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Lift the good-news words with natural pitch movement",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_4",
+            "variant_4"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -3.57904175,
+            "emotion_prob": 0.6950115792424185,
+            "wer": 2.82025,
+            "wpm": 124.61875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g5_c2",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Use a bright tone and relaxed rhythmic flow",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound genuinely delighted and pleased. Use a bright tone and relaxed rhythmic flow. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.16990999999999998,
+            "emotion_prob": 0.6150466013641562,
+            "wer": 0.2719625,
+            "wpm": 114.95124999999999,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g5_c3",
+          "genes": [
+            "Let warm excitement be unmistakable",
+            "Keep the tone lively and conversational",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Let warm excitement be unmistakable. Keep the tone lively and conversational. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_2",
+            "g1_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.497527625,
+            "emotion_prob": 0.7940213691908866,
+            "wer": 0.22891250000000002,
+            "wpm": 135.2275,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g6_c0",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Keep the tone lively and conversational",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c0",
+            "variant_2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.569650375,
+            "emotion_prob": 0.8812499633058906,
+            "wer": 0.2209625,
+            "wpm": 131.6225,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g6_c1",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Put a clear happy emphasis on the main point",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c0",
+            "g3_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.27517250000000004,
+            "emotion_prob": 0.628594320587581,
+            "wer": 0.1952625,
+            "wpm": 115.14375000000001,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g6_c2",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Use a bright tone and relaxed rhythmic flow",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Use a bright tone and relaxed rhythmic flow. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c0",
+            "g5_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.48533975000000007,
+            "emotion_prob": 0.6792367301968625,
+            "wer": 0.1068875,
+            "wpm": 111.41999999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g6_c3",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound genuinely delighted and pleased. Let excitement rise on the key phrase, then settle naturally. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c1",
+            "variant_3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.320066375,
+            "emotion_prob": 0.832074411213398,
+            "wer": 0.3172875,
+            "wpm": 116.31375,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g7_c0",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Lift the good-news words with natural pitch movement",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Lift the good-news words with natural pitch movement. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c3",
+            "g5_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.07854075000000005,
+            "emotion_prob": 0.8675725774278362,
+            "wer": 0.44915,
+            "wpm": 98.86875,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g7_c1",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Lift the good-news words with natural pitch movement",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_4",
+            "g5_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.25974525,
+            "emotion_prob": 0.6088766596795274,
+            "wer": 0.2160875,
+            "wpm": 117.315,
+            "quality_pass": 4
+          }
+        },
+        {
+          "name": "g7_c2",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Keep the tone lively and conversational",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c0",
+            "g2_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.482286875,
+            "emotion_prob": 0.7435280664358288,
+            "wer": 0.1774125,
+            "wpm": 117.19625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g7_c3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g7_c2",
+            "variant_1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5269446249999999,
+            "emotion_prob": 0.7625341469392879,
+            "wer": 0.1535875,
+            "wpm": 131.95749999999998,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g8_c0",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Put a clear happy emphasis on the main point",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_1",
+            "g6_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.293781875,
+            "emotion_prob": 0.5971614613663405,
+            "wer": 0.174425,
+            "wpm": 108.2775,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g8_c1",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound genuinely delighted and pleased. Let excitement rise on the key phrase, then settle naturally. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g7_c3",
+            "g7_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.047001125000000005,
+            "emotion_prob": 0.32308668918896366,
+            "wer": 0.174425,
+            "wpm": 127.83,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g8_c2",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Keep the tone lively and conversational",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g6_c3",
+            "g5_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.428277,
+            "emotion_prob": 0.6829585821249111,
+            "wer": 0.17145,
+            "wpm": 116.6075,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g8_c3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Lift the good-news words with natural pitch movement",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Lift the good-news words with natural pitch movement. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c2",
+            "g2_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -2.8038837500000002,
+            "emotion_prob": 0.9582479745149612,
+            "wer": 2.4637124999999997,
+            "wpm": 109.27375,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g9_c0",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Lift the good-news words with natural pitch movement",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound genuinely delighted and pleased. Lift the good-news words with natural pitch movement. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c2",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.408853125,
+            "emotion_prob": 0.7575013386868177,
+            "wer": 0.2577625,
+            "wpm": 120.08125000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g9_c1",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Put a clear happy emphasis on the main point",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c3",
+            "g5_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.4083385,
+            "emotion_prob": 0.6247516656583689,
+            "wer": 0.561325,
+            "wpm": 92.57124999999999,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g9_c2",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Put a clear happy emphasis on the main point",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_1",
+            "g8_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.28479325,
+            "emotion_prob": 0.7521807146328987,
+            "wer": 0.2547875,
+            "wpm": 114.1575,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g9_c3",
+          "genes": [
+            "Let warm excitement be unmistakable",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Let warm excitement be unmistakable. Let excitement rise on the key phrase, then settle naturally. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c1",
+            "g2_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.40913262499999997,
+            "emotion_prob": 0.6134749009834195,
+            "wer": 0.145575,
+            "wpm": 118.21124999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c0",
+          "genes": [
+            "Convey believable happiness",
+            "Lift the good-news words with natural pitch movement",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Convey believable happiness. Lift the good-news words with natural pitch movement. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "g4_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.270081875,
+            "emotion_prob": 0.7447975133925475,
+            "wer": 0.281575,
+            "wpm": 107.33,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c1",
+          "genes": [
+            "Sound genuinely delighted and pleased",
+            "Let excitement rise on the key phrase, then settle naturally",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound genuinely delighted and pleased. Let excitement rise on the key phrase, then settle naturally. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c1",
+            "g4_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.3033135,
+            "emotion_prob": 0.6259954483560932,
+            "wer": 0.2160875,
+            "wpm": 117.2225,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c2",
+          "genes": [
+            "Express bright happiness with lively energy",
+            "Put a clear happy emphasis on the main point",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c0",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.45882762500000007,
+            "emotion_prob": 0.8278066888451576,
+            "wer": 0.2458625,
+            "wpm": 122.46875,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g10_c3",
+          "genes": [
+            "Convey spontaneous joy with an easy smile in the voice",
+            "Keep the tone lively and conversational",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g8_c0",
+            "g6_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.7654235,
+            "emotion_prob": 0.9654581695795059,
+            "wer": 0.13573749999999998,
+            "wpm": 128.20875,
+            "quality_pass": 4
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.6435755,
+            "emotion_prob": 0.7938757628896079,
+            "wer": 0.1121375,
+            "wpm": 140.25333333333333,
+            "quality_pass": 14
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.8155065833333334,
+            "emotion_prob": 0.9165512709684359,
+            "wer": 0.06018333333333333,
+            "wpm": 155.13666666666668,
+            "quality_pass": 7
+          }
+        }
+      ]
+    },
+    "sadness": {
+      "generations": 10,
+      "screen_ids": [
+        "train_980_3",
+        "train_220_3",
+        "train_1027_2",
+        "train_698_7",
+        "train_524_2",
+        "train_506_7",
+        "train_654_0",
+        "train_41_0"
+      ],
+      "full_train_candidates": [
+        "strong",
+        "g7_c0",
+        "g1_c2",
+        "g8_c0",
+        "g9_c2",
+        "g3_c0",
+        "g6_c2"
+      ],
+      "dev_finalists": [
+        "strong",
+        "g7_c0",
+        "g3_c0",
+        "g9_c2",
+        "g1_c2"
+      ],
+      "winner": "g3_c0",
+      "winner_text": "Sound quietly sad and vulnerable. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+      "population": [
+        {
+          "name": "strong",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Keep the expression natural and clear",
+            "Say every word completely"
+          ],
+          "text": "Make the sadness unmistakably audible. Let the loss or disappointment carry restrained emotional weight while keeping the voice believable and the words clear.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.48979325,
+            "emotion_prob": 0.7621848252383643,
+            "wer": 0.1768375,
+            "wpm": 114.4575,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.47843062499999994,
+            "emotion_prob": 0.6479415288108695,
+            "wer": 0.09377083333333334,
+            "wpm": 121.94583333333334,
+            "quality_pass": 11
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.4702664999999999,
+            "emotion_prob": 0.6706619629398191,
+            "wer": 0.10925833333333333,
+            "wpm": 128.86,
+            "quality_pass": 8
+          }
+        },
+        {
+          "name": "gepa",
+          "genes": [
+            "Convey believable sadness",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the words clear"
+          ],
+          "text": "Let the sadness show naturally through tone and pacing—soft, quiet, and weighted with genuine sorrow, without forcing it or slowing down.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5662347499999999,
+            "emotion_prob": 0.8649511618423276,
+            "wer": 0.1363125,
+            "wpm": 94.8975,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "variant_1",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Give the final phrase a little emotional weight",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound quietly sad and vulnerable. Give the final phrase a little emotional weight. Speak every word clearly and completely at a normal pace.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.409763125,
+            "emotion_prob": 0.8187079802155495,
+            "wer": 0.16892500000000002,
+            "wpm": 95.72625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "variant_2",
+          "genes": [
+            "Convey sincere disappointment",
+            "Keep the tone soft but the pace natural",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Convey sincere disappointment. Keep the tone soft but the pace natural. Keep the sentence fluent and every word intact.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.17927312500000003,
+            "emotion_prob": 0.3752974173356165,
+            "wer": 0.14718750000000003,
+            "wpm": 128.4475,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "variant_3",
+          "genes": [
+            "Let restrained grief be audible",
+            "Use a reflective tone without dragging the words",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Let restrained grief be audible. Use a reflective tone without dragging the words. Avoid stretched syllables and keep words crisp.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": 0.58863075,
+            "emotion_prob": 0.8425677071791142,
+            "wer": 0.16983750000000003,
+            "wpm": 115.86625000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "variant_4",
+          "genes": [
+            "Express gentle regret and sorrow",
+            "Let the vulnerable words carry the feeling",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Express gentle regret and sorrow. Let the vulnerable words carry the feeling. Preserve natural pronunciation and the same voice.",
+          "origin": "initial",
+          "parents": [],
+          "screen": {
+            "n": 8,
+            "fitness": -0.020121000000000076,
+            "emotion_prob": 0.7493064511818375,
+            "wer": 0.44050000000000006,
+            "wpm": 94.94875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g1_c0",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make sadness unmistakably audible. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.623076875,
+            "emotion_prob": 0.8814833890646696,
+            "wer": 0.1650375,
+            "wpm": 107.8225,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g1_c1",
+          "genes": [
+            "Express gentle regret and sorrow",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Express gentle regret and sorrow. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "gepa",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.430749625,
+            "emotion_prob": 0.6336748990070191,
+            "wer": 0.1393125,
+            "wpm": 116.74000000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g1_c2",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Make sadness unmistakably audible. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c0",
+            "g1_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.6911033750000001,
+            "emotion_prob": 0.8745566892903298,
+            "wer": 0.1315,
+            "wpm": 115.01125,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.4919595833333334,
+            "emotion_prob": 0.6998407965815518,
+            "wer": 0.12425416666666667,
+            "wpm": 120.30166666666666,
+            "quality_pass": 12
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.57060825,
+            "emotion_prob": 0.7570387400133685,
+            "wer": 0.10808333333333332,
+            "wpm": 126.60250000000002,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g1_c3",
+          "genes": [
+            "Let restrained grief be audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Let restrained grief be audible. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.390433625,
+            "emotion_prob": 0.6304998906630577,
+            "wer": 0.11907500000000001,
+            "wpm": 107.86,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g2_c0",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Deliver the thought gently and conversationally",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c0",
+            "g1_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.342653,
+            "emotion_prob": 0.5561962792344275,
+            "wer": 0.14718750000000003,
+            "wpm": 118.85625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g2_c1",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Keep the tone soft but the pace natural",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.341427875,
+            "emotion_prob": 0.7703275954318087,
+            "wer": 0.24128750000000002,
+            "wpm": 124.225,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g2_c2",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Deliver the thought gently and conversationally",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "g1_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.46768512500000003,
+            "emotion_prob": 0.7050218643617399,
+            "wer": 0.14391250000000003,
+            "wpm": 104.57875000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g2_c3",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Use a reflective tone without dragging the words",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make sadness unmistakably audible. Use a reflective tone without dragging the words. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c0",
+            "variant_3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.372869625,
+            "emotion_prob": 0.6459302925054224,
+            "wer": 0.14935,
+            "wpm": 110.29875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g3_c0",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound quietly sad and vulnerable. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "g1_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.6629125,
+            "emotion_prob": 0.8749375004408648,
+            "wer": 0.1363125,
+            "wpm": 109.79625,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.618892125,
+            "emotion_prob": 0.7508851408242206,
+            "wer": 0.08245416666666668,
+            "wpm": 119.79041666666667,
+            "quality_pass": 11
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.6012771666666668,
+            "emotion_prob": 0.7459437821470658,
+            "wer": 0.08465,
+            "wpm": 123.63333333333337,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g3_c1",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Keep the tone soft but the pace natural",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c2",
+            "g1_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5345265,
+            "emotion_prob": 0.7472497479700888,
+            "wer": 0.1393125,
+            "wpm": 115.10249999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g3_c2",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Let the feeling emerge through natural tone and pacing",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound quietly sad and vulnerable. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.357340625,
+            "emotion_prob": 0.8794725253246725,
+            "wer": 0.2613125,
+            "wpm": 98.3675,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g3_c3",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Deliver the thought gently and conversationally",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g2_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.53294375,
+            "emotion_prob": 0.7476484432796942,
+            "wer": 0.1363125,
+            "wpm": 109.72625,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g4_c0",
+          "genes": [
+            "Let restrained grief be audible",
+            "Deliver the thought gently and conversationally",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Let restrained grief be audible. Deliver the thought gently and conversationally. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.4960795,
+            "emotion_prob": 0.7656244856024443,
+            "wer": 0.1715875,
+            "wpm": 137.74625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g4_c1",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Make sadness unmistakably audible. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c1",
+            "g3_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.4643315,
+            "emotion_prob": 0.7377324757399037,
+            "wer": 0.1650375,
+            "wpm": 108.59375,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g4_c2",
+          "genes": [
+            "Express gentle regret and sorrow",
+            "Let the feeling emerge through natural tone and pacing",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Express gentle regret and sorrow. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c1",
+            "g1_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.40524912500000004,
+            "emotion_prob": 0.7033130370546132,
+            "wer": 0.1541625,
+            "wpm": 121.87500000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g4_c3",
+          "genes": [
+            "Let restrained grief be audible",
+            "Keep the tone soft but the pace natural",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Let restrained grief be audible. Keep the tone soft but the pace natural. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "g3_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.486393,
+            "emotion_prob": 0.7610237974647589,
+            "wer": 0.16565000000000002,
+            "wpm": 111.50625,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g5_c0",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Let the vulnerable words carry the feeling",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Make sadness unmistakably audible. Let the vulnerable words carry the feeling. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c2",
+            "g4_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.29158524999999996,
+            "emotion_prob": 0.6486245579951628,
+            "wer": 0.2065,
+            "wpm": 108.46624999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g5_c1",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Give the final phrase a little emotional weight",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make sadness unmistakably audible. Give the final phrase a little emotional weight. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g2_c2",
+            "strong"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.49235037500000006,
+            "emotion_prob": 0.7522936550667509,
+            "wer": 0.1589625,
+            "wpm": 110.26625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g5_c2",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Keep the tone soft but the pace natural",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g3_c1"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5186565,
+            "emotion_prob": 0.7506459418835902,
+            "wer": 0.14872500000000002,
+            "wpm": 101.16875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g5_c3",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Let the vulnerable words carry the feeling",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound quietly sad and vulnerable. Let the vulnerable words carry the feeling. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g3_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.4544715,
+            "emotion_prob": 0.718174270761665,
+            "wer": 0.14718750000000003,
+            "wpm": 96.39250000000001,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g6_c0",
+          "genes": [
+            "Convey sincere disappointment",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Convey sincere disappointment. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c2",
+            "g1_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -2.9124999999990964e-05,
+            "emotion_prob": 0.29586487688453766,
+            "wer": 0.13086250000000002,
+            "wpm": 100.9075,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g6_c1",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make sadness unmistakably audible. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c2",
+            "g3_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.3320265,
+            "emotion_prob": 0.6295087808308243,
+            "wer": 0.1411125,
+            "wpm": 103.1425,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g6_c2",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Deliver the thought gently and conversationally",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "strong",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.6574274999999999,
+            "emotion_prob": 0.8832089575007558,
+            "wer": 0.1315,
+            "wpm": 127.91624999999999,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.45991758333333327,
+            "emotion_prob": 0.6494963837972739,
+            "wer": 0.11586666666666667,
+            "wpm": 122.47583333333334,
+            "quality_pass": 11
+          }
+        },
+        {
+          "name": "g6_c3",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Keep the tone soft but the pace natural",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g4_c1",
+            "g2_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.48818762499999996,
+            "emotion_prob": 0.7796255499124527,
+            "wer": 0.1422375,
+            "wpm": 93.4375,
+            "quality_pass": 2
+          }
+        },
+        {
+          "name": "g7_c0",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Use a reflective tone without dragging the words",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g5_c3",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.75564475,
+            "emotion_prob": 0.9670598059892654,
+            "wer": 0.1260625,
+            "wpm": 105.39625,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.6272012083333334,
+            "emotion_prob": 0.7806968083077533,
+            "wer": 0.08868749999999999,
+            "wpm": 118.72125000000001,
+            "quality_pass": 13
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.32554533333333335,
+            "emotion_prob": 0.5077549356351372,
+            "wer": 0.0916,
+            "wpm": 130.75916666666666,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g7_c1",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Keep the tone soft but the pace natural",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g7_c0",
+            "g5_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.445055875,
+            "emotion_prob": 0.7780925929546356,
+            "wer": 0.18351250000000002,
+            "wpm": 99.18624999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g7_c2",
+          "genes": [
+            "Let restrained grief be audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Let restrained grief be audible. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "variant_3",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.51921375,
+            "emotion_prob": 0.7501557890791446,
+            "wer": 0.144125,
+            "wpm": 111.10375,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g7_c3",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Use a reflective tone without dragging the words",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Make sadness unmistakably audible. Use a reflective tone without dragging the words. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g6_c2",
+            "g6_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.501112625,
+            "emotion_prob": 0.732488027261752,
+            "wer": 0.14718750000000003,
+            "wpm": 107.43875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g8_c0",
+          "genes": [
+            "Let restrained grief be audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Let restrained grief be audible. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c2",
+            "g3_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.681426875,
+            "emotion_prob": 0.952173188328743,
+            "wer": 0.1136375,
+            "wpm": 99.67374999999998,
+            "quality_pass": 3
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.41532691666666666,
+            "emotion_prob": 0.7267097101454253,
+            "wer": 0.15702083333333333,
+            "wpm": 111.37916666666668,
+            "quality_pass": 10
+          }
+        },
+        {
+          "name": "g8_c1",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Use a reflective tone without dragging the words",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g7_c0",
+            "g3_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.37310025,
+            "emotion_prob": 0.6246920347057312,
+            "wer": 0.1260625,
+            "wpm": 99.83375000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g8_c2",
+          "genes": [
+            "Express gentle regret and sorrow",
+            "Let the feeling emerge through natural tone and pacing",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Express gentle regret and sorrow. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c1",
+            "g7_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.27184537499999994,
+            "emotion_prob": 0.499152894175495,
+            "wer": 0.13693750000000002,
+            "wpm": 113.50875,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g8_c3",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Deliver the thought gently and conversationally",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g7_c1",
+            "g7_c3"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5370455,
+            "emotion_prob": 0.8865555319935083,
+            "wer": 0.16721250000000001,
+            "wpm": 94.85125000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g9_c0",
+          "genes": [
+            "Convey sincere disappointment",
+            "Let the feeling emerge through natural tone and pacing",
+            "Preserve natural pronunciation and the same voice"
+          ],
+          "text": "Convey sincere disappointment. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c0",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": -0.17080012499999997,
+            "emotion_prob": 0.05779297548934892,
+            "wer": 0.130875,
+            "wpm": 125.61000000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g9_c1",
+          "genes": [
+            "Let restrained grief be audible",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Let restrained grief be audible. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c2",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.351410875,
+            "emotion_prob": 0.5820155824789963,
+            "wer": 0.130875,
+            "wpm": 114.365,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g9_c2",
+          "genes": [
+            "Let restrained grief be audible",
+            "Use a reflective tone without dragging the words",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Let restrained grief be audible. Use a reflective tone without dragging the words. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c3",
+            "g7_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.672455375,
+            "emotion_prob": 0.8939253557473421,
+            "wer": 0.12451250000000001,
+            "wpm": 108.375,
+            "quality_pass": 2
+          },
+          "train_full": {
+            "n": 24,
+            "fitness": 0.5863318750000001,
+            "emotion_prob": 0.7192715257604441,
+            "wer": 0.08227916666666667,
+            "wpm": 122.34541666666665,
+            "quality_pass": 13
+          },
+          "dev": {
+            "n": 12,
+            "fitness": 0.48921649999999994,
+            "emotion_prob": 0.6544878625465268,
+            "wer": 0.09200000000000001,
+            "wpm": 131.3091666666667,
+            "quality_pass": 7
+          }
+        },
+        {
+          "name": "g9_c3",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Deliver the thought gently and conversationally",
+            "Speak every word clearly and completely at a normal pace"
+          ],
+          "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Speak every word clearly and completely at a normal pace.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "gepa"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.46081087500000006,
+            "emotion_prob": 0.7403665101155639,
+            "wer": 0.1650375,
+            "wpm": 104.14625,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c0",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Use a reflective tone without dragging the words",
+            "Keep the sentence fluent and every word intact"
+          ],
+          "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Keep the sentence fluent and every word intact.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c3",
+            "g4_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.492069625,
+            "emotion_prob": 0.745170934130966,
+            "wer": 0.14935,
+            "wpm": 112.71,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c1",
+          "genes": [
+            "Make sadness unmistakably audible",
+            "Give the final phrase a little emotional weight",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Make sadness unmistakably audible. Give the final phrase a little emotional weight. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g6_c3",
+            "g7_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.5135501250000001,
+            "emotion_prob": 0.7465133606210657,
+            "wer": 0.15805000000000002,
+            "wpm": 116.30125000000001,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c2",
+          "genes": [
+            "Sound moved by the loss without forcing it",
+            "Let the feeling emerge through natural tone and pacing",
+            "Avoid stretched syllables and keep words crisp"
+          ],
+          "text": "Sound moved by the loss without forcing it. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g1_c2",
+            "g1_c0"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.32040775,
+            "emotion_prob": 0.5948436189137895,
+            "wer": 0.1541625,
+            "wpm": 124.57374999999999,
+            "quality_pass": 3
+          }
+        },
+        {
+          "name": "g10_c3",
+          "genes": [
+            "Sound quietly sad and vulnerable",
+            "Let the feeling emerge through natural tone and pacing",
+            "Speak fluidly without adding or dropping words"
+          ],
+          "text": "Sound quietly sad and vulnerable. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+          "origin": "crossover+mutation",
+          "parents": [
+            "g3_c0",
+            "g1_c2"
+          ],
+          "screen": {
+            "n": 8,
+            "fitness": 0.582265375,
+            "emotion_prob": 0.8929277174174786,
+            "wer": 0.1607125,
+            "wpm": 121.59124999999999,
+            "quality_pass": 3
+          }
+        }
+      ]
+    }
+  },
+  "independent_dev": {
+    "n": 36,
+    "selection_rule": "acting_delta>=.03; WER_delta<=.02; speaker_delta>=-.02",
+    "baseline": {
+      "acting_score": 0.4890482740141533,
+      "emotion2vec_target_prob": 0.6565171414698564,
+      "rav_target_prob": 0.3895859627971529,
+      "superb_target_prob": 0.42104171777545063,
+      "wer": 0.08298888888888889,
+      "speaker_cosine": 0.8299083163340887,
+      "wpm": 149.6641666666667,
+      "by_emotion": {
+        "anger": {
+          "acting_score": 0.5019901691158531,
+          "emotion2vec_target_prob": 0.38864522259642725,
+          "rav_target_prob": 0.48538460217726725,
+          "superb_target_prob": 0.6319406825738648,
+          "wer": 0.08184166666666666,
+          "speaker_cosine": 0.8611347327629725,
+          "wpm": 172.49916666666664
+        },
+        "happiness": {
+          "acting_score": 0.5554523092804527,
+          "emotion2vec_target_prob": 0.9102442388733228,
+          "rav_target_prob": 0.21842289388102168,
+          "superb_target_prob": 0.537689795087014,
+          "wer": 0.05786666666666667,
+          "speaker_cosine": 0.8376294523477554,
+          "wpm": 147.63333333333335
+        },
+        "sadness": {
+          "acting_score": 0.40970234364615393,
+          "emotion2vec_target_prob": 0.6706619629398191,
+          "rav_target_prob": 0.46495039233316976,
+          "superb_target_prob": 0.09349467566547294,
+          "wer": 0.10925833333333333,
+          "speaker_cosine": 0.790960763891538,
+          "wpm": 128.86
+        }
+      },
+      "quality_pass": 25,
+      "delta": {
+        "acting_score": 0.0,
+        "emotion2vec_target_prob": 0.0,
+        "rav_target_prob": 0.0,
+        "superb_target_prob": 0.0,
+        "wer": 0.0,
+        "speaker_cosine": 0.0,
+        "wpm": 0.0
+      },
+      "qualified": false
+    },
+    "genetic": {
+      "acting_score": 0.5153892911878817,
+      "emotion2vec_target_prob": 0.7168563654199497,
+      "rav_target_prob": 0.3994990629920115,
+      "superb_target_prob": 0.42981244515168426,
+      "wer": 0.06775833333333332,
+      "speaker_cosine": 0.8176270905468199,
+      "wpm": 148.69361111111107,
+      "by_emotion": {
+        "anger": {
+          "acting_score": 0.5324400704184442,
+          "emotion2vec_target_prob": 0.4405599809053348,
+          "rav_target_prob": 0.5421070459609231,
+          "superb_target_prob": 0.6146531843890747,
+          "wer": 0.07233333333333333,
+          "speaker_cosine": 0.8395642389853796,
+          "wpm": 173.1241666666667
+        },
+        "happiness": {
+          "acting_score": 0.5601083286261807,
+          "emotion2vec_target_prob": 0.9640653332074484,
+          "rav_target_prob": 0.13698645192198455,
+          "superb_target_prob": 0.5792732007491092,
+          "wer": 0.04629166666666667,
+          "speaker_cosine": 0.835978368918101,
+          "wpm": 149.32333333333335
+        },
+        "sadness": {
+          "acting_score": 0.45361947451902057,
+          "emotion2vec_target_prob": 0.7459437821470658,
+          "rav_target_prob": 0.5194036910931269,
+          "superb_target_prob": 0.09551095031686903,
+          "wer": 0.08465,
+          "speaker_cosine": 0.7773386637369791,
+          "wpm": 123.63333333333337
+        }
+      },
+      "quality_pass": 22,
+      "delta": {
+        "acting_score": 0.026341017173728387,
+        "emotion2vec_target_prob": 0.06033922395009328,
+        "rav_target_prob": 0.009913100194858582,
+        "superb_target_prob": 0.008770727376233634,
+        "wer": -0.015230555555555567,
+        "speaker_cosine": -0.012281225787268757,
+        "wpm": -0.9705555555556202
+      },
+      "acting_delta_ci95": [
+        -0.026620573519698473,
+        0.07972780172914039
+      ],
+      "qualified": false
+    }
+  }
+}

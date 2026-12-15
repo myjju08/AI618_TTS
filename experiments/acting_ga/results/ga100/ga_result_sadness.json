@@ -1,0 +1,2032 @@
+{
+  "emotion": "sadness",
+  "generations": 20,
+  "screen_n": 100,
+  "population": [
+    {
+      "name": "strong",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Say every word completely"
+      ],
+      "text": "Make the sadness unmistakably audible. Let the loss or disappointment carry restrained emotional weight while keeping the voice believable and the words clear.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6651099700000002,
+        "emotion_prob": 0.7972130475221771,
+        "wer": 0.07924000000000002,
+        "wpm": 128.03420000000006,
+        "quality_pass": 55
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.4702664999999999,
+        "emotion_prob": 0.6706619629398191,
+        "wer": 0.10925833333333333,
+        "wpm": 128.86,
+        "quality_pass": 8
+      }
+    },
+    {
+      "name": "gepa",
+      "genes": [
+        "Convey believable sadness",
+        "Let the feeling emerge through natural tone and pacing",
+        "Keep the words clear"
+      ],
+      "text": "Let the sadness show naturally through tone and pacing—soft, quiet, and weighted with genuine sorrow, without forcing it or slowing down.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6026986299999997,
+        "emotion_prob": 0.7483463642893899,
+        "wer": 0.081533,
+        "wpm": 121.54070000000003,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "variant_1",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Give the final phrase a little emotional weight",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound quietly sad and vulnerable. Give the final phrase a little emotional weight. Speak every word clearly and completely at a normal pace.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6457892699999997,
+        "emotion_prob": 0.7952579654351425,
+        "wer": 0.077101,
+        "wpm": 121.5696,
+        "quality_pass": 45
+      }
+    },
+    {
+      "name": "variant_2",
+      "genes": [
+        "Convey sincere disappointment",
+        "Keep the tone soft but the pace natural",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey sincere disappointment. Keep the tone soft but the pace natural. Keep the sentence fluent and every word intact.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2548105700000001,
+        "emotion_prob": 0.383164442301216,
+        "wer": 0.082666,
+        "wpm": 134.25630000000004,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "variant_3",
+      "genes": [
+        "Let restrained grief be audible",
+        "Use a reflective tone without dragging the words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Let restrained grief be audible. Use a reflective tone without dragging the words. Avoid stretched syllables and keep words crisp.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5582808600000001,
+        "emotion_prob": 0.6989556660168336,
+        "wer": 0.07851300000000001,
+        "wpm": 122.94570000000002,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "variant_4",
+      "genes": [
+        "Express gentle regret and sorrow",
+        "Let the vulnerable words carry the feeling",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express gentle regret and sorrow. Let the vulnerable words carry the feeling. Preserve natural pronunciation and the same voice.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5343197399999999,
+        "emotion_prob": 0.7266242654311589,
+        "wer": 0.105538,
+        "wpm": 118.6689,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g1_c0",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the expression natural and clear. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6085433299999999,
+        "emotion_prob": 0.7287973582844117,
+        "wer": 0.08147100000000002,
+        "wpm": 130.643,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g1_c1",
+      "genes": [
+        "Express gentle regret and sorrow",
+        "Keep the expression natural and clear",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Express gentle regret and sorrow. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.44034736,
+        "emotion_prob": 0.5769818241768151,
+        "wer": 0.08373,
+        "wpm": 125.3961,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g1_c2",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the expression natural and clear. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5918553599999999,
+        "emotion_prob": 0.7323996868561755,
+        "wer": 0.07913200000000004,
+        "wpm": 125.73489999999998,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g1_c3",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the expression natural and clear. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.61244149,
+        "emotion_prob": 0.735587318342408,
+        "wer": 0.0684,
+        "wpm": 126.28890000000006,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g2_c0",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Deliver the thought gently and conversationally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.56553617,
+        "emotion_prob": 0.6750718009920967,
+        "wer": 0.06610100000000002,
+        "wpm": 125.48700000000001,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g2_c1",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the tone soft but the pace natural",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6290102100000001,
+        "emotion_prob": 0.7655496637499627,
+        "wer": 0.07705000000000004,
+        "wpm": 126.33890000000001,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g2_c2",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Deliver the thought gently and conversationally",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5652436799999998,
+        "emotion_prob": 0.6950381922700224,
+        "wer": 0.07051400000000001,
+        "wpm": 123.67030000000001,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g2_c3",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the tone soft but the pace natural",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.56921769,
+        "emotion_prob": 0.7702986928979005,
+        "wer": 0.11701199999999995,
+        "wpm": 122.08880000000003,
+        "quality_pass": 48
+      }
+    },
+    {
+      "name": "g3_c0",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the tone soft but the pace natural",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.7066216099999998,
+        "emotion_prob": 0.8428980642580391,
+        "wer": 0.07099600000000002,
+        "wpm": 119.49580000000003,
+        "quality_pass": 48
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.3167824166666666,
+        "emotion_prob": 0.49449360464514974,
+        "wer": 0.1037,
+        "wpm": 126.21833333333332,
+        "quality_pass": 7
+      }
+    },
+    {
+      "name": "g3_c1",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the tone soft but the pace natural",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c2",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5578757599999998,
+        "emotion_prob": 0.7611164602854675,
+        "wer": 0.11939300000000001,
+        "wpm": 124.0103,
+        "quality_pass": 48
+      }
+    },
+    {
+      "name": "g3_c2",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the expression natural and clear",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the expression natural and clear. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "g1_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6094394899999999,
+        "emotion_prob": 0.757668443640438,
+        "wer": 0.07932600000000002,
+        "wpm": 120.80189999999999,
+        "quality_pass": 47
+      }
+    },
+    {
+      "name": "g3_c3",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the tone soft but the pace natural",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c1",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6461137100000002,
+        "emotion_prob": 0.7554253048469949,
+        "wer": 0.068289,
+        "wpm": 128.69869999999997,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g4_c0",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the tone soft but the pace natural",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the tone soft but the pace natural. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6201342099999999,
+        "emotion_prob": 0.7437983090136746,
+        "wer": 0.06433200000000001,
+        "wpm": 125.34429999999999,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g4_c1",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Deliver the thought gently and conversationally",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g2_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4913910400000001,
+        "emotion_prob": 0.6169600205349686,
+        "wer": 0.07029300000000004,
+        "wpm": 125.45570000000006,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g4_c2",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Deliver the thought gently and conversationally",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "g4_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6914829799999999,
+        "emotion_prob": 0.8216956511943607,
+        "wer": 0.07030300000000002,
+        "wpm": 122.01929999999999,
+        "quality_pass": 49
+      }
+    },
+    {
+      "name": "g4_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the tone soft but the pace natural",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c2",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.66350797,
+        "emotion_prob": 0.8001346227906676,
+        "wer": 0.074768,
+        "wpm": 121.17980000000001,
+        "quality_pass": 47
+      }
+    },
+    {
+      "name": "g5_c0",
+      "genes": [
+        "Let restrained grief be audible",
+        "Keep the tone soft but the pace natural",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Let restrained grief be audible. Keep the tone soft but the pace natural. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.61124015,
+        "emotion_prob": 0.7364937994648905,
+        "wer": 0.06792300000000001,
+        "wpm": 124.6322,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g5_c1",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Let the vulnerable words carry the feeling",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make sadness unmistakably audible. Let the vulnerable words carry the feeling. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c2",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6499390800000002,
+        "emotion_prob": 0.7923636117919775,
+        "wer": 0.07783200000000001,
+        "wpm": 124.91190000000005,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g5_c2",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Give the final phrase a little emotional weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make sadness unmistakably audible. Give the final phrase a little emotional weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6499188900000002,
+        "emotion_prob": 0.7795415573391931,
+        "wer": 0.07541900000000003,
+        "wpm": 129.0504,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g5_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the expression natural and clear",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the expression natural and clear. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6727813000000001,
+        "emotion_prob": 0.7941011925660245,
+        "wer": 0.06970800000000002,
+        "wpm": 123.40639999999999,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g6_c0",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Let the vulnerable words carry the feeling",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound quietly sad and vulnerable. Let the vulnerable words carry the feeling. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.54205917,
+        "emotion_prob": 0.7773787831930443,
+        "wer": 0.13697599999999993,
+        "wpm": 120.77199999999999,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g6_c1",
+      "genes": [
+        "Convey sincere disappointment",
+        "Keep the expression natural and clear",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey sincere disappointment. Keep the expression natural and clear. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.22168878999999997,
+        "emotion_prob": 0.32672450164350403,
+        "wer": 0.069829,
+        "wpm": 141.78369999999995,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g6_c2",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Keep the expression natural and clear",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound moved by the loss without forcing it. Keep the expression natural and clear. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38619938000000004,
+        "emotion_prob": 0.5308236319044767,
+        "wer": 0.07750700000000002,
+        "wpm": 128.17860000000002,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g6_c3",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Let the vulnerable words carry the feeling",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound moved by the loss without forcing it. Let the vulnerable words carry the feeling. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c3",
+        "g5_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.47065124999999997,
+        "emotion_prob": 0.6553045942314761,
+        "wer": 0.103514,
+        "wpm": 118.14550000000001,
+        "quality_pass": 49
+      }
+    },
+    {
+      "name": "g7_c0",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Use a reflective tone without dragging the words",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound moved by the loss without forcing it. Use a reflective tone without dragging the words. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "variant_3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.39262462,
+        "emotion_prob": 0.51402701330445,
+        "wer": 0.07554500000000001,
+        "wpm": 130.6337,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g7_c1",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the expression natural and clear",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c3",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5320479499999999,
+        "emotion_prob": 0.7691551624103167,
+        "wer": 0.137318,
+        "wpm": 119.84670000000001,
+        "quality_pass": 46
+      }
+    },
+    {
+      "name": "g7_c2",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Use a reflective tone without dragging the words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make sadness unmistakably audible. Use a reflective tone without dragging the words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6054818699999999,
+        "emotion_prob": 0.759399748778462,
+        "wer": 0.08936900000000002,
+        "wpm": 129.6781,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g7_c3",
+      "genes": [
+        "Let restrained grief be audible",
+        "Deliver the thought gently and conversationally",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Let restrained grief be audible. Deliver the thought gently and conversationally. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5923057199999999,
+        "emotion_prob": 0.7086097539662057,
+        "wer": 0.07144100000000003,
+        "wpm": 126.88410000000003,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g8_c0",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the expression natural and clear",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the expression natural and clear. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.62588938,
+        "emotion_prob": 0.7785291823875298,
+        "wer": 0.08314400000000002,
+        "wpm": 122.51620000000001,
+        "quality_pass": 47
+      }
+    },
+    {
+      "name": "g8_c1",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Use a reflective tone without dragging the words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_3",
+        "g7_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.66902524,
+        "emotion_prob": 0.8287257634038894,
+        "wer": 0.081781,
+        "wpm": 118.14150000000004,
+        "quality_pass": 50
+      }
+    },
+    {
+      "name": "g8_c2",
+      "genes": [
+        "Let restrained grief be audible",
+        "Keep the tone soft but the pace natural",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Let restrained grief be audible. Keep the tone soft but the pace natural. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c0",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5872076800000002,
+        "emotion_prob": 0.7314040460320382,
+        "wer": 0.082616,
+        "wpm": 123.277,
+        "quality_pass": 48
+      }
+    },
+    {
+      "name": "g8_c3",
+      "genes": [
+        "Express gentle regret and sorrow",
+        "Deliver the thought gently and conversationally",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Express gentle regret and sorrow. Deliver the thought gently and conversationally. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c1",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.46581728,
+        "emotion_prob": 0.5973411824371547,
+        "wer": 0.07485800000000001,
+        "wpm": 122.70490000000004,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g9_c0",
+      "genes": [
+        "Convey sincere disappointment",
+        "Let the feeling emerge through natural tone and pacing",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey sincere disappointment. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.02676086999999995,
+        "emotion_prob": 0.32713405287813196,
+        "wer": 0.1845370000000001,
+        "wpm": 140.18089999999998,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g9_c1",
+      "genes": [
+        "Let restrained grief be audible",
+        "Give the final phrase a little emotional weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Let restrained grief be audible. Give the final phrase a little emotional weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c1",
+        "g5_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.60052286,
+        "emotion_prob": 0.7219083400716214,
+        "wer": 0.07167300000000004,
+        "wpm": 124.08570000000005,
+        "quality_pass": 48
+      }
+    },
+    {
+      "name": "g9_c2",
+      "genes": [
+        "Let restrained grief be audible",
+        "Keep the tone soft but the pace natural",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let restrained grief be audible. Keep the tone soft but the pace natural. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.59835661,
+        "emotion_prob": 0.7260574995034044,
+        "wer": 0.06863500000000003,
+        "wpm": 123.30630000000001,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g9_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Deliver the thought gently and conversationally",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.61300207,
+        "emotion_prob": 0.7495570117577607,
+        "wer": 0.06786800000000003,
+        "wpm": 121.24370000000003,
+        "quality_pass": 51
+      }
+    },
+    {
+      "name": "g10_c0",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Use a reflective tone without dragging the words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make sadness unmistakably audible. Use a reflective tone without dragging the words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "g4_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.69537766,
+        "emotion_prob": 0.8143376870593164,
+        "wer": 0.07065400000000002,
+        "wpm": 128.1458,
+        "quality_pass": 52
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.2718673333333333,
+        "emotion_prob": 0.4557316423937057,
+        "wer": 0.09259166666666667,
+        "wpm": 122.43583333333333,
+        "quality_pass": 8
+      }
+    },
+    {
+      "name": "g10_c1",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Give the final phrase a little emotional weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make sadness unmistakably audible. Give the final phrase a little emotional weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6611526300000001,
+        "emotion_prob": 0.7787633876767001,
+        "wer": 0.07118200000000004,
+        "wpm": 131.50359999999998,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g10_c2",
+      "genes": [
+        "Let restrained grief be audible",
+        "Let the vulnerable words carry the feeling",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Let restrained grief be audible. Let the vulnerable words carry the feeling. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c1",
+        "g5_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5274863400000002,
+        "emotion_prob": 0.7089901008801947,
+        "wer": 0.10012,
+        "wpm": 121.64489999999999,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g10_c3",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Deliver the thought gently and conversationally",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound moved by the loss without forcing it. Deliver the thought gently and conversationally. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c2",
+        "g9_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.36506352,
+        "emotion_prob": 0.5190900585650429,
+        "wer": 0.088579,
+        "wpm": 123.12400000000005,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g11_c0",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Use a reflective tone without dragging the words",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5728441900000001,
+        "emotion_prob": 0.735089593646262,
+        "wer": 0.08593,
+        "wpm": 118.30959999999999,
+        "quality_pass": 47
+      }
+    },
+    {
+      "name": "g11_c1",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Keep the tone soft but the pace natural",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound moved by the loss without forcing it. Keep the tone soft but the pace natural. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c3",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4999791299999998,
+        "emotion_prob": 0.649712086533095,
+        "wer": 0.09288,
+        "wpm": 127.64759999999998,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g11_c2",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Give the final phrase a little emotional weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make sadness unmistakably audible. Give the final phrase a little emotional weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g9_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5453607700000002,
+        "emotion_prob": 0.6727036432311131,
+        "wer": 0.07786200000000001,
+        "wpm": 129.66620000000003,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g11_c3",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the expression natural and clear. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.57529939,
+        "emotion_prob": 0.7255230236572615,
+        "wer": 0.079485,
+        "wpm": 125.21940000000002,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g12_c0",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Give the final phrase a little emotional weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make sadness unmistakably audible. Give the final phrase a little emotional weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c1",
+        "g10_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5267404899999999,
+        "emotion_prob": 0.7272265437972902,
+        "wer": 0.11509999999999992,
+        "wpm": 129.58570000000003,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g12_c1",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Let the feeling emerge through natural tone and pacing",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make sadness unmistakably audible. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c0",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.41503166,
+        "emotion_prob": 0.7570153434220487,
+        "wer": 0.22169500000000006,
+        "wpm": 129.65859999999992,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g12_c2",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Let the vulnerable words carry the feeling",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound moved by the loss without forcing it. Let the vulnerable words carry the feeling. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c2",
+        "g10_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.45059704999999994,
+        "emotion_prob": 0.5938630634420603,
+        "wer": 0.07809000000000002,
+        "wpm": 120.10759999999999,
+        "quality_pass": 51
+      }
+    },
+    {
+      "name": "g12_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Deliver the thought gently and conversationally",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c0",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6966789900000001,
+        "emotion_prob": 0.8199841810866964,
+        "wer": 0.07213000000000001,
+        "wpm": 123.1979,
+        "quality_pass": 53
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.40524491666666673,
+        "emotion_prob": 0.6263070127947685,
+        "wer": 0.08565,
+        "wpm": 111.59833333333331,
+        "quality_pass": 5
+      }
+    },
+    {
+      "name": "g13_c0",
+      "genes": [
+        "Let restrained grief be audible",
+        "Keep the expression natural and clear",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Let restrained grief be audible. Keep the expression natural and clear. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c0",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4362676000000001,
+        "emotion_prob": 0.6475087241169214,
+        "wer": 0.12863299999999991,
+        "wpm": 126.82180000000002,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g13_c1",
+      "genes": [
+        "Express gentle regret and sorrow",
+        "Use a reflective tone without dragging the words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express gentle regret and sorrow. Use a reflective tone without dragging the words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_4",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.47361437,
+        "emotion_prob": 0.6297421514658241,
+        "wer": 0.08086499999999999,
+        "wpm": 124.53769999999999,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g13_c2",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Use a reflective tone without dragging the words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound moved by the loss without forcing it. Use a reflective tone without dragging the words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4299572200000001,
+        "emotion_prob": 0.5833470228134925,
+        "wer": 0.09778500000000001,
+        "wpm": 128.24710000000005,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g13_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the tone soft but the pace natural",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c3",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6227609100000001,
+        "emotion_prob": 0.7528911705618745,
+        "wer": 0.060805000000000026,
+        "wpm": 119.45970000000003,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g14_c0",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make sadness unmistakably audible. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c1",
+        "g1_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6230227400000001,
+        "emotion_prob": 0.7573116181914866,
+        "wer": 0.08417800000000002,
+        "wpm": 127.98020000000005,
+        "quality_pass": 50
+      }
+    },
+    {
+      "name": "g14_c1",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Use a reflective tone without dragging the words",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c3",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.68675866,
+        "emotion_prob": 0.8157633932087305,
+        "wer": 0.05975600000000004,
+        "wpm": 122.79770000000002,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g14_c2",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the tone soft but the pace natural",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c0",
+        "g13_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.61695112,
+        "emotion_prob": 0.771933250870714,
+        "wer": 0.083571,
+        "wpm": 120.0925,
+        "quality_pass": 48
+      }
+    },
+    {
+      "name": "g14_c3",
+      "genes": [
+        "Convey believable sadness",
+        "Give the final phrase a little emotional weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey believable sadness. Give the final phrase a little emotional weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g5_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5209842199999998,
+        "emotion_prob": 0.6763050318141787,
+        "wer": 0.08383500000000002,
+        "wpm": 119.92999999999998,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g15_c0",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Let the vulnerable words carry the feeling",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound moved by the loss without forcing it. Let the vulnerable words carry the feeling. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c3",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5777030700000001,
+        "emotion_prob": 0.7232233709612913,
+        "wer": 0.07498200000000001,
+        "wpm": 120.24680000000001,
+        "quality_pass": 50
+      }
+    },
+    {
+      "name": "g15_c1",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Deliver the thought gently and conversationally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound quietly sad and vulnerable. Deliver the thought gently and conversationally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c1",
+        "g5_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6406698400000002,
+        "emotion_prob": 0.778038157290828,
+        "wer": 0.07216800000000002,
+        "wpm": 119.59519999999993,
+        "quality_pass": 49
+      }
+    },
+    {
+      "name": "g15_c2",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Give the final phrase a little emotional weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound quietly sad and vulnerable. Give the final phrase a little emotional weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c3",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.7176951800000002,
+        "emotion_prob": 0.8534188558129273,
+        "wer": 0.069202,
+        "wpm": 122.44899999999998,
+        "quality_pass": 51
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.5175625833333334,
+        "emotion_prob": 0.6846629111178117,
+        "wer": 0.08842499999999999,
+        "wpm": 123.41083333333331,
+        "quality_pass": 9
+      }
+    },
+    {
+      "name": "g15_c3",
+      "genes": [
+        "Let restrained grief be audible",
+        "Use a reflective tone without dragging the words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let restrained grief be audible. Use a reflective tone without dragging the words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c1",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6398071500000002,
+        "emotion_prob": 0.7807418648538761,
+        "wer": 0.083536,
+        "wpm": 124.92160000000001,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g16_c0",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Deliver the thought gently and conversationally",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound moved by the loss without forcing it. Deliver the thought gently and conversationally. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g12_c3",
+        "g12_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3424990699999999,
+        "emotion_prob": 0.48327626270909674,
+        "wer": 0.08499900000000002,
+        "wpm": 130.81640000000002,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g16_c1",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Let the vulnerable words carry the feeling",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound quietly sad and vulnerable. Let the vulnerable words carry the feeling. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c2",
+        "g3_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5944872199999999,
+        "emotion_prob": 0.8368254421533997,
+        "wer": 0.14162099999999997,
+        "wpm": 118.49419999999995,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g16_c2",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Deliver the thought gently and conversationally",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound moved by the loss without forcing it. Deliver the thought gently and conversationally. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c2",
+        "g12_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.28864293,
+        "emotion_prob": 0.4111599555345073,
+        "wer": 0.07125500000000003,
+        "wpm": 125.7440000000001,
+        "quality_pass": 50
+      }
+    },
+    {
+      "name": "g16_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Give the final phrase a little emotional weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound quietly sad and vulnerable. Give the final phrase a little emotional weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6394935100000003,
+        "emotion_prob": 0.8373877033578166,
+        "wer": 0.10561099999999998,
+        "wpm": 120.22019999999999,
+        "quality_pass": 44
+      }
+    },
+    {
+      "name": "g17_c0",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Deliver the thought gently and conversationally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound moved by the loss without forcing it. Deliver the thought gently and conversationally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c1",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2913588899999999,
+        "emotion_prob": 0.4515889262353007,
+        "wer": 0.09475799999999998,
+        "wpm": 122.97220000000004,
+        "quality_pass": 51
+      }
+    },
+    {
+      "name": "g17_c1",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Keep the expression natural and clear",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound moved by the loss without forcing it. Keep the expression natural and clear. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g15_c3",
+        "g1_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2743952100000001,
+        "emotion_prob": 0.39276262191895145,
+        "wer": 0.0714,
+        "wpm": 128.8835,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g17_c2",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Let the vulnerable words carry the feeling",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make sadness unmistakably audible. Let the vulnerable words carry the feeling. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c3",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6478908199999998,
+        "emotion_prob": 0.7836691645122795,
+        "wer": 0.07445200000000002,
+        "wpm": 125.19289999999997,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g17_c3",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Deliver the thought gently and conversationally",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make sadness unmistakably audible. Deliver the thought gently and conversationally. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c0",
+        "g14_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5676886400000002,
+        "emotion_prob": 0.7089039006557922,
+        "wer": 0.07782900000000001,
+        "wpm": 123.80890000000001,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g18_c0",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Use a reflective tone without dragging the words",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound moved by the loss without forcing it. Use a reflective tone without dragging the words. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c2",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.42462004000000014,
+        "emotion_prob": 0.5608292286165251,
+        "wer": 0.079799,
+        "wpm": 128.6421,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g18_c1",
+      "genes": [
+        "Let restrained grief be audible",
+        "Keep the expression natural and clear",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let restrained grief be audible. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c0",
+        "g11_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5112748,
+        "emotion_prob": 0.6865729504254751,
+        "wer": 0.10550100000000001,
+        "wpm": 122.94079999999998,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g18_c2",
+      "genes": [
+        "Convey sincere disappointment",
+        "Give the final phrase a little emotional weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey sincere disappointment. Give the final phrase a little emotional weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g18_c1",
+        "g10_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.28493224000000006,
+        "emotion_prob": 0.40939486864832914,
+        "wer": 0.07989100000000002,
+        "wpm": 128.3402,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g18_c3",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Keep the tone soft but the pace natural",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound quietly sad and vulnerable. Keep the tone soft but the pace natural. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g15_c2",
+        "g8_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6393225900000001,
+        "emotion_prob": 0.8236646373675228,
+        "wer": 0.10215600000000002,
+        "wpm": 121.41290000000002,
+        "quality_pass": 47
+      }
+    },
+    {
+      "name": "g19_c0",
+      "genes": [
+        "Sound quietly sad and vulnerable",
+        "Use a reflective tone without dragging the words",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound quietly sad and vulnerable. Use a reflective tone without dragging the words. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g15_c2",
+        "g15_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6779752400000001,
+        "emotion_prob": 0.8258319708739758,
+        "wer": 0.07650600000000003,
+        "wpm": 122.3698,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g19_c1",
+      "genes": [
+        "Let restrained grief be audible",
+        "Use a reflective tone without dragging the words",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let restrained grief be audible. Use a reflective tone without dragging the words. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g7_c3",
+        "g14_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38199723999999996,
+        "emotion_prob": 0.7464042505894113,
+        "wer": 0.227848,
+        "wpm": 124.59300000000002,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g19_c2",
+      "genes": [
+        "Sound moved by the loss without forcing it",
+        "Give the final phrase a little emotional weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound moved by the loss without forcing it. Give the final phrase a little emotional weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c3",
+        "g10_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5930670800000002,
+        "emotion_prob": 0.7291486448151445,
+        "wer": 0.068845,
+        "wpm": 118.40899999999996,
+        "quality_pass": 49
+      }
+    },
+    {
+      "name": "g19_c3",
+      "genes": [
+        "Make sadness unmistakably audible",
+        "Use a reflective tone without dragging the words",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make sadness unmistakably audible. Use a reflective tone without dragging the words. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "g14_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5461826499999999,
+        "emotion_prob": 0.710031606621794,
+        "wer": 0.087591,
+        "wpm": 126.72150000000005,
+        "quality_pass": 50
+      }
+    },
+    {
+      "name": "g20_c0",
+      "genes": [
+        "Express gentle regret and sorrow",
+        "Let the vulnerable words carry the feeling",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Express gentle regret and sorrow. Let the vulnerable words carry the feeling. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c3",
+        "g5_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.52377964,
+        "emotion_prob": 0.6618839193269903,
+        "wer": 0.07405100000000002,
+        "wpm": 121.84359999999997,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g20_c1",
+      "genes": [
+        "Let restrained grief be audible",
+        "Let the vulnerable words carry the feeling",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let restrained grief be audible. Let the vulnerable words carry the feeling. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g15_c3",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.49633385,
+        "emotion_prob": 0.7416805967573616,
+        "wer": 0.14328899999999997,
+        "wpm": 122.32359999999998,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g20_c2",
+      "genes": [
+        "Let restrained grief be audible",
+        "Give the final phrase a little emotional weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Let restrained grief be audible. Give the final phrase a little emotional weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c2",
+        "g5_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5651857100000001,
+        "emotion_prob": 0.7125786415037965,
+        "wer": 0.080889,
+        "wpm": 123.78400000000005,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g20_c3",
+      "genes": [
+        "Convey sincere disappointment",
+        "Give the final phrase a little emotional weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey sincere disappointment. Give the final phrase a little emotional weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c3",
+        "g10_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.27362871,
+        "emotion_prob": 0.3929336803769198,
+        "wer": 0.081732,
+        "wpm": 132.82180000000005,
+        "quality_pass": 54
+      }
+    }
+  ],
+  "screen_ids": [
+    "train_945_1",
+    "train_119_4",
+    "train_923_12",
+    "train_151_11",
+    "train_733_10",
+    "train_192_0",
+    "train_358_18",
+    "train_590_8",
+    "train_132_6",
+    "train_702_1",
+    "train_146_11",
+    "train_619_7",
+    "train_199_0",
+    "train_334_2",
+    "train_938_2",
+    "train_794_7",
+    "train_593_7",
+    "train_316_2",
+    "train_249_5",
+    "train_767_3",
+    "train_700_6",
+    "train_506_7",
+    "train_972_7",
+    "train_219_8",
+    "train_220_3",
+    "train_41_0",
+    "train_1027_2",
+    "train_67_6",
+    "train_1017_0",
+    "train_541_4",
+    "train_476_0",
+    "train_326_0",
+    "train_2_3",
+    "train_441_7",
+    "train_872_0",
+    "train_988_6",
+    "train_632_17",
+    "train_977_10",
+    "train_1006_2",
+    "train_398_6",
+    "train_49_12",
+    "train_1_1",
+    "train_964_10",
+    "train_124_4",
+    "train_129_2",
+    "train_540_5",
+    "train_681_2",
+    "train_698_7",
+    "train_410_10",
+    "train_659_6",
+    "train_921_8",
+    "train_380_2",
+    "train_763_2",
+    "train_654_0",
+    "train_818_6",
+    "train_347_9",
+    "train_148_20",
+    "train_716_1",
+    "train_360_1",
+    "train_521_2",
+    "train_585_2",
+    "train_170_10",
+    "train_45_0",
+    "train_87_2",
+    "train_842_4",
+    "train_486_14",
+    "train_225_9",
+    "train_983_3",
+    "train_449_3",
+    "train_594_7",
+    "train_980_3",
+    "train_939_11",
+    "train_237_8",
+    "train_177_8",
+    "train_682_0",
+    "train_218_4",
+    "train_477_6",
+    "train_686_6",
+    "train_545_1",
+    "train_156_0",
+    "train_428_8",
+    "train_464_18",
+    "train_445_20",
+    "train_916_13",
+    "train_985_3",
+    "train_63_7",
+    "train_841_10",
+    "train_901_17",
+    "train_491_1",
+    "train_1036_1",
+    "train_407_1",
+    "train_769_0",
+    "train_387_0",
+    "train_160_5",
+    "train_524_2",
+    "train_511_0",
+    "train_426_1",
+    "train_516_5",
+    "train_1007_5",
+    "train_434_0"
+  ],
+  "dev_finalists": [
+    "strong",
+    "g15_c2",
+    "g3_c0",
+    "g12_c3",
+    "g10_c0"
+  ],
+  "winner": "strong",
+  "winner_text": "Make the sadness unmistakably audible. Let the loss or disappointment carry restrained emotional weight while keeping the voice believable and the words clear."
+}

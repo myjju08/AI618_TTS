@@ -1,0 +1,2032 @@
+{
+  "emotion": "happiness",
+  "generations": 20,
+  "screen_n": 100,
+  "population": [
+    {
+      "name": "strong",
+      "genes": [
+        "Make happiness unmistakably audible",
+        "Keep the expression natural and clear",
+        "Say every word completely"
+      ],
+      "text": "Make the joy and excitement unmistakably audible. Brighten the tone and lift the energy on the good news while keeping the voice believable and the words clear.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.31541328999999996,
+        "emotion_prob": 0.6884950743525212,
+        "wer": 0.238095,
+        "wpm": 145.57799999999995,
+        "quality_pass": 60
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.8081663333333333,
+        "emotion_prob": 0.9102442388733228,
+        "wer": 0.05786666666666667,
+        "wpm": 147.63333333333335,
+        "quality_pass": 9
+      }
+    },
+    {
+      "name": "gepa",
+      "genes": [
+        "Convey believable happiness",
+        "Let the feeling emerge through natural tone and pacing",
+        "Keep the words clear"
+      ],
+      "text": "Make the voice sound warm, lively, and genuinely excited—use a bright, natural tone with clear pacing and full expression, without rushing or slowing down, so the happiness feels real and the words stay perfectly clear.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5175092800000001,
+        "emotion_prob": 0.6586944513221178,
+        "wer": 0.08624499999999999,
+        "wpm": 146.09230000000005,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "variant_1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Lift the good-news words with natural pitch movement",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound genuinely delighted and pleased. Lift the good-news words with natural pitch movement. Speak every word clearly and completely at a normal pace.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.54689382,
+        "emotion_prob": 0.6704177543366189,
+        "wer": 0.08284400000000001,
+        "wpm": 148.79210000000003,
+        "quality_pass": 67
+      }
+    },
+    {
+      "name": "variant_2",
+      "genes": [
+        "Let warm excitement be unmistakable",
+        "Keep the tone lively and conversational",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let warm excitement be unmistakable. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4722855399999999,
+        "emotion_prob": 0.6155006382510838,
+        "wer": 0.09448400000000001,
+        "wpm": 149.05160000000004,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "variant_3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Avoid stretched syllables and keep words crisp.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5011236799999998,
+        "emotion_prob": 0.6972899274292792,
+        "wer": 0.11937000000000002,
+        "wpm": 140.29,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "variant_4",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express bright happiness with lively energy. Use a bright tone and relaxed rhythmic flow. Preserve natural pronunciation and the same voice.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.28533822,
+        "emotion_prob": 0.6972516900445949,
+        "wer": 0.26922,
+        "wpm": 147.5609,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g1_c0",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Let the feeling emerge through natural tone and pacing",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely delighted and pleased. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_1",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.49197540000000006,
+        "emotion_prob": 0.6596711577033184,
+        "wer": 0.10609100000000002,
+        "wpm": 141.7499,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g1_c1",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Let the feeling emerge through natural tone and pacing",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Express bright happiness with lively energy. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.51372208,
+        "emotion_prob": 0.7136050258460164,
+        "wer": 0.13518000000000002,
+        "wpm": 145.96479999999997,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g1_c2",
+      "genes": [
+        "Convey believable happiness",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey believable happiness. Let excitement rise on the key phrase, then settle naturally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "variant_3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.47322653000000003,
+        "emotion_prob": 0.6317973481491873,
+        "wer": 0.100536,
+        "wpm": 141.74170000000004,
+        "quality_pass": 64
+      }
+    },
+    {
+      "name": "g1_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let the feeling emerge through natural tone and pacing",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_3",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.58662873,
+        "emotion_prob": 0.7417108556603353,
+        "wer": 0.08465900000000001,
+        "wpm": 144.07949999999997,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g2_c0",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Put a clear happy emphasis on the main point",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g1_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.59037661,
+        "emotion_prob": 0.7698300912957667,
+        "wer": 0.10351,
+        "wpm": 141.651,
+        "quality_pass": 59
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.5767290833333333,
+        "emotion_prob": 0.7136406165497649,
+        "wer": 0.04860833333333333,
+        "wpm": 137.88333333333333,
+        "quality_pass": 8
+      }
+    },
+    {
+      "name": "g2_c1",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Keep the tone lively and conversational",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g1_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.39523846999999984,
+        "emotion_prob": 0.698225837554409,
+        "wer": 0.192231,
+        "wpm": 143.21620000000001,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "g2_c2",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Put a clear happy emphasis on the main point",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4246497599999999,
+        "emotion_prob": 0.6481851168796959,
+        "wer": 0.13442299999999996,
+        "wpm": 142.24280000000007,
+        "quality_pass": 54
+      }
+    },
+    {
+      "name": "g2_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "variant_3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5225590999999998,
+        "emotion_prob": 0.709801623715351,
+        "wer": 0.09772200000000003,
+        "wpm": 142.7533,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g3_c0",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Keep the tone lively and conversational",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5325793200000001,
+        "emotion_prob": 0.7141453918517436,
+        "wer": 0.11147299999999999,
+        "wpm": 144.44269999999997,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g3_c1",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Put a clear happy emphasis on the main point",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.52790172,
+        "emotion_prob": 0.7039422068888096,
+        "wer": 0.10219499999999995,
+        "wpm": 142.02370000000002,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g3_c2",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Put a clear happy emphasis on the main point",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.34176774000000004,
+        "emotion_prob": 0.7129683103372355,
+        "wer": 0.22314400000000004,
+        "wpm": 139.5681,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g3_c3",
+      "genes": [
+        "Convey believable happiness",
+        "Put a clear happy emphasis on the main point",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey believable happiness. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.41671243999999985,
+        "emotion_prob": 0.6989142813993954,
+        "wer": 0.17304000000000003,
+        "wpm": 139.4329,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g4_c0",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Keep the tone lively and conversational",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5631868099999998,
+        "emotion_prob": 0.7549228155508098,
+        "wer": 0.11909700000000002,
+        "wpm": 141.7023,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g4_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Put a clear happy emphasis on the main point",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.46604848,
+        "emotion_prob": 0.6943205544951048,
+        "wer": 0.14689100000000002,
+        "wpm": 144.93529999999998,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g4_c2",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c0",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5052192999999998,
+        "emotion_prob": 0.7081488571973774,
+        "wer": 0.12924600000000003,
+        "wpm": 144.2802,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g4_c3",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Let the feeling emerge through natural tone and pacing",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express bright happiness with lively energy. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g1_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4527577600000001,
+        "emotion_prob": 0.6548503812862162,
+        "wer": 0.12834,
+        "wpm": 143.2312,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g5_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Put a clear happy emphasis on the main point",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c0",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4897353300000002,
+        "emotion_prob": 0.6621304810216799,
+        "wer": 0.11106900000000003,
+        "wpm": 147.3011,
+        "quality_pass": 52
+      }
+    },
+    {
+      "name": "g5_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Let the feeling emerge through natural tone and pacing",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely delighted and pleased. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c1",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38682624000000004,
+        "emotion_prob": 0.5735191612702407,
+        "wer": 0.11857600000000001,
+        "wpm": 140.2749,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g5_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Keep the tone lively and conversational",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Express bright happiness with lively energy. Keep the tone lively and conversational. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c1",
+        "g1_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5894791099999999,
+        "emotion_prob": 0.7464989877145496,
+        "wer": 0.09950499999999998,
+        "wpm": 144.7663,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g5_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let the feeling emerge through natural tone and pacing",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let the feeling emerge through natural tone and pacing. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "g1_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.47021006000000015,
+        "emotion_prob": 0.7193446138192243,
+        "wer": 0.153384,
+        "wpm": 138.5146,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g6_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Express bright happiness with lively energy. Use a bright tone and relaxed rhythmic flow. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.1345925599999998,
+        "emotion_prob": 0.634730435886414,
+        "wer": 0.32295500000000005,
+        "wpm": 139.73959999999997,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g6_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Put a clear happy emphasis on the main point",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_1",
+        "g5_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32570399,
+        "emotion_prob": 0.5396033191321784,
+        "wer": 0.13513300000000003,
+        "wpm": 139.5667,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g6_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Put a clear happy emphasis on the main point",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c0",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4789348300000001,
+        "emotion_prob": 0.6743918484261243,
+        "wer": 0.12483600000000004,
+        "wpm": 145.8024999999999,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g6_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Keep the tone lively and conversational",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c2",
+        "g4_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.63907164,
+        "emotion_prob": 0.778354515686326,
+        "wer": 0.08918299999999998,
+        "wpm": 141.0722000000001,
+        "quality_pass": 58
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.8119880833333332,
+        "emotion_prob": 0.9083472392424786,
+        "wer": 0.055549999999999995,
+        "wpm": 145.6183333333333,
+        "quality_pass": 8
+      }
+    },
+    {
+      "name": "g7_c0",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6005274999999999,
+        "emotion_prob": 0.7446251384918102,
+        "wer": 0.09743299999999998,
+        "wpm": 145.0357,
+        "quality_pass": 61
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.37724725,
+        "emotion_prob": 0.6670154119228755,
+        "wer": 0.16435,
+        "wpm": 147.07750000000001,
+        "quality_pass": 7
+      }
+    },
+    {
+      "name": "g7_c1",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Keep the tone lively and conversational",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Keep the tone lively and conversational. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g7_c0",
+        "g5_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.40944722999999994,
+        "emotion_prob": 0.6782736053304842,
+        "wer": 0.17433500000000002,
+        "wpm": 143.96990000000002,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g7_c2",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely delighted and pleased. Let excitement rise on the key phrase, then settle naturally. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c0",
+        "g7_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.19911001999999997,
+        "emotion_prob": 0.6218947587105516,
+        "wer": 0.25796700000000006,
+        "wpm": 136.5171,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "g7_c3",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Put a clear happy emphasis on the main point",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely delighted and pleased. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c1",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3811243599999999,
+        "emotion_prob": 0.6558040931407736,
+        "wer": 0.16780700000000007,
+        "wpm": 144.557,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g8_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Let the feeling emerge through natural tone and pacing",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express bright happiness with lively energy. Let the feeling emerge through natural tone and pacing. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c0",
+        "g1_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.43426674000000004,
+        "emotion_prob": 0.6903972591492171,
+        "wer": 0.164329,
+        "wpm": 141.5168,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g8_c1",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Put a clear happy emphasis on the main point",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c0",
+        "g2_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.49527494000000005,
+        "emotion_prob": 0.6732902295271894,
+        "wer": 0.12365500000000003,
+        "wpm": 146.06220000000002,
+        "quality_pass": 51
+      }
+    },
+    {
+      "name": "g8_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express bright happiness with lively energy. Let excitement rise on the key phrase, then settle naturally. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.45902907999999987,
+        "emotion_prob": 0.728513415834213,
+        "wer": 0.181068,
+        "wpm": 148.30079999999998,
+        "quality_pass": 55
+      }
+    },
+    {
+      "name": "g8_c3",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Keep the tone lively and conversational",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g5_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.49959528000000014,
+        "emotion_prob": 0.6362734854289408,
+        "wer": 0.08482500000000001,
+        "wpm": 138.63500000000002,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "g9_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Keep the tone lively and conversational",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express bright happiness with lively energy. Keep the tone lively and conversational. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c1",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5208936000000002,
+        "emotion_prob": 0.673946667228337,
+        "wer": 0.09331600000000001,
+        "wpm": 147.333,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g9_c1",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Use a bright tone and relaxed rhythmic flow. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c0",
+        "g1_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5845772500000002,
+        "emotion_prob": 0.7197522253493644,
+        "wer": 0.08049100000000001,
+        "wpm": 140.0003,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g9_c2",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Lift the good-news words with natural pitch movement",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Lift the good-news words with natural pitch movement. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.22562027,
+        "emotion_prob": 0.7299453523370174,
+        "wer": 0.3255969999999999,
+        "wpm": 140.0002,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g9_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Put a clear happy emphasis on the main point",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Put a clear happy emphasis on the main point. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c3",
+        "g6_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.6003236000000001,
+        "emotion_prob": 0.7609013136542458,
+        "wer": 0.09547799999999997,
+        "wpm": 142.55639999999997,
+        "quality_pass": 61
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.54315375,
+        "emotion_prob": 0.7492123344694344,
+        "wer": 0.08333333333333333,
+        "wpm": 130.87333333333336,
+        "quality_pass": 6
+      }
+    },
+    {
+      "name": "g10_c0",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Keep the tone lively and conversational",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.47795804000000003,
+        "emotion_prob": 0.6307104771545115,
+        "wer": 0.08707400000000001,
+        "wpm": 139.8659,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g10_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Keep the tone lively and conversational",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_1",
+        "g8_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.35995628000000013,
+        "emotion_prob": 0.5294186339591205,
+        "wer": 0.10381399999999999,
+        "wpm": 143.1299,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g10_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express bright happiness with lively energy. Use a bright tone and relaxed rhythmic flow. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c3",
+        "g6_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4754384500000002,
+        "emotion_prob": 0.6884174108012441,
+        "wer": 0.13311900000000002,
+        "wpm": 145.32300000000006,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g10_c3",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Lift the good-news words with natural pitch movement",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5443617300000001,
+        "emotion_prob": 0.7287093255832235,
+        "wer": 0.11951099999999996,
+        "wpm": 142.54380000000003,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g11_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Put a clear happy emphasis on the main point",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c3",
+        "g9_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5288960200000002,
+        "emotion_prob": 0.7274697044804107,
+        "wer": 0.12730500000000003,
+        "wpm": 145.43920000000003,
+        "quality_pass": 50
+      }
+    },
+    {
+      "name": "g11_c1",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Put a clear happy emphasis on the main point",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound warmly thrilled by the good news. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c1",
+        "g9_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4251908999999998,
+        "emotion_prob": 0.5873810555245453,
+        "wer": 0.09996000000000001,
+        "wpm": 150.82139999999998,
+        "quality_pass": 63
+      }
+    },
+    {
+      "name": "g11_c2",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Put a clear happy emphasis on the main point",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound warmly thrilled by the good news. Put a clear happy emphasis on the main point. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c3",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.42829236000000004,
+        "emotion_prob": 0.6784173847683141,
+        "wer": 0.15376900000000002,
+        "wpm": 144.16049999999996,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g11_c3",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Lift the good-news words with natural pitch movement",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c0",
+        "g8_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4704516000000001,
+        "emotion_prob": 0.7100772043187962,
+        "wer": 0.149087,
+        "wpm": 145.9725,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g12_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Lift the good-news words with natural pitch movement",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c0",
+        "g10_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4794887700000001,
+        "emotion_prob": 0.7115377175791852,
+        "wer": 0.149016,
+        "wpm": 144.25199999999998,
+        "quality_pass": 51
+      }
+    },
+    {
+      "name": "g12_c1",
+      "genes": [
+        "Convey believable happiness",
+        "Lift the good-news words with natural pitch movement",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey believable happiness. Lift the good-news words with natural pitch movement. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c2",
+        "g1_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4466200300000001,
+        "emotion_prob": 0.6434753919908539,
+        "wer": 0.12883200000000003,
+        "wpm": 146.12330000000003,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g12_c2",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Put a clear happy emphasis on the main point",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound warmly thrilled by the good news. Put a clear happy emphasis on the main point. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4323606499999999,
+        "emotion_prob": 0.6208675980261245,
+        "wer": 0.12635600000000002,
+        "wpm": 150.60349999999994,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g12_c3",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Keep the tone lively and conversational",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_1",
+        "g6_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2404499300000001,
+        "emotion_prob": 0.6446003616813448,
+        "wer": 0.26304700000000003,
+        "wpm": 144.4584,
+        "quality_pass": 65
+      }
+    },
+    {
+      "name": "g13_c0",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely delighted and pleased. Use a bright tone and relaxed rhythmic flow. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c1",
+        "g11_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.42501230999999995,
+        "emotion_prob": 0.6127305724794361,
+        "wer": 0.11694800000000002,
+        "wpm": 141.7356,
+        "quality_pass": 63
+      }
+    },
+    {
+      "name": "g13_c1",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Let excitement rise on the key phrase, then settle naturally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "g8_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5746663900000002,
+        "emotion_prob": 0.7606291928345904,
+        "wer": 0.11104300000000004,
+        "wpm": 141.53640000000004,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g13_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Put a clear happy emphasis on the main point",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express bright happiness with lively energy. Put a clear happy emphasis on the main point. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c0",
+        "g8_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4962015499999999,
+        "emotion_prob": 0.7277906997687353,
+        "wer": 0.143874,
+        "wpm": 146.21569999999997,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g13_c3",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Lift the good-news words with natural pitch movement",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound warmly thrilled by the good news. Lift the good-news words with natural pitch movement. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c0",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.53549916,
+        "emotion_prob": 0.6663894127805498,
+        "wer": 0.08594200000000002,
+        "wpm": 148.0099,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "g14_c0",
+      "genes": [
+        "Let warm excitement be unmistakable",
+        "Keep the tone lively and conversational",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Let warm excitement be unmistakable. Keep the tone lively and conversational. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_1",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.56284708,
+        "emotion_prob": 0.6838649073039713,
+        "wer": 0.087882,
+        "wpm": 149.3961,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g14_c1",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Use a bright tone and relaxed rhythmic flow. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c1",
+        "g11_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.42095400999999993,
+        "emotion_prob": 0.6595977047216767,
+        "wer": 0.13644399999999998,
+        "wpm": 135.87599999999998,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g14_c2",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Keep the tone lively and conversational",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound warmly thrilled by the good news. Keep the tone lively and conversational. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g8_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4825560600000001,
+        "emotion_prob": 0.6461669400386111,
+        "wer": 0.10533300000000001,
+        "wpm": 147.1185,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g14_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Lift the good-news words with natural pitch movement",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Lift the good-news words with natural pitch movement. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g9_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.51221556,
+        "emotion_prob": 0.6520788468589253,
+        "wer": 0.085145,
+        "wpm": 143.43999999999997,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g15_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express bright happiness with lively energy. Let excitement rise on the key phrase, then settle naturally. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "variant_3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5883444200000002,
+        "emotion_prob": 0.72955061931496,
+        "wer": 0.09704499999999998,
+        "wpm": 146.05819999999994,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g15_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Keep the tone lively and conversational",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely delighted and pleased. Keep the tone lively and conversational. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c3",
+        "g8_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4906121399999999,
+        "emotion_prob": 0.678202286423266,
+        "wer": 0.117958,
+        "wpm": 144.75169999999997,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g15_c2",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Lift the good-news words with natural pitch movement",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely delighted and pleased. Lift the good-news words with natural pitch movement. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "variant_1",
+        "g10_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.51554825,
+        "emotion_prob": 0.6429453989462636,
+        "wer": 0.09261400000000002,
+        "wpm": 146.16629999999998,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g15_c3",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Lift the good-news words with natural pitch movement",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Lift the good-news words with natural pitch movement. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g12_c0",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.47691736999999995,
+        "emotion_prob": 0.7571174083203803,
+        "wer": 0.16741600000000006,
+        "wpm": 139.20790000000005,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g16_c0",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Use a bright tone and relaxed rhythmic flow. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g14_c1",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.58754102,
+        "emotion_prob": 0.7263305955911428,
+        "wer": 0.07484099999999999,
+        "wpm": 140.33290000000002,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g16_c1",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Let the feeling emerge through natural tone and pacing",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound warmly thrilled by the good news. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c2",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.56252941,
+        "emotion_prob": 0.6737369736615599,
+        "wer": 0.078697,
+        "wpm": 147.95240000000004,
+        "quality_pass": 68
+      }
+    },
+    {
+      "name": "g16_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Lift the good-news words with natural pitch movement",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c3",
+        "g14_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.14802391,
+        "emotion_prob": 0.6521826307688248,
+        "wer": 0.31500600000000006,
+        "wpm": 142.58429999999996,
+        "quality_pass": 61
+      }
+    },
+    {
+      "name": "g16_c3",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Put a clear happy emphasis on the main point",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound warmly thrilled by the good news. Put a clear happy emphasis on the main point. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c2",
+        "g14_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5459388700000001,
+        "emotion_prob": 0.6677183896473443,
+        "wer": 0.081607,
+        "wpm": 149.2007,
+        "quality_pass": 66
+      }
+    },
+    {
+      "name": "g17_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Lift the good-news words with natural pitch movement",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Express bright happiness with lively energy. Lift the good-news words with natural pitch movement. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c0",
+        "g16_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4711421999999999,
+        "emotion_prob": 0.7026243127801617,
+        "wer": 0.13285600000000003,
+        "wpm": 139.63160000000002,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g17_c1",
+      "genes": [
+        "Let warm excitement be unmistakable",
+        "Lift the good-news words with natural pitch movement",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let warm excitement be unmistakable. Lift the good-news words with natural pitch movement. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g14_c0",
+        "g15_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.42867637000000003,
+        "emotion_prob": 0.5794320754694031,
+        "wer": 0.10984700000000001,
+        "wpm": 150.62920000000003,
+        "quality_pass": 62
+      }
+    },
+    {
+      "name": "g17_c2",
+      "genes": [
+        "Convey spontaneous joy with an easy smile in the voice",
+        "Lift the good-news words with natural pitch movement",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey spontaneous joy with an easy smile in the voice. Lift the good-news words with natural pitch movement. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g13_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.23695316999999994,
+        "emotion_prob": 0.6940530592840395,
+        "wer": 0.291033,
+        "wpm": 141.0632,
+        "quality_pass": 57
+      }
+    },
+    {
+      "name": "g17_c3",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Keep the tone lively and conversational",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound warmly thrilled by the good news. Keep the tone lively and conversational. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c0",
+        "variant_2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5689831399999999,
+        "emotion_prob": 0.712358116379167,
+        "wer": 0.09431399999999998,
+        "wpm": 149.23860000000005,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g18_c0",
+      "genes": [
+        "Convey believable happiness",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey believable happiness. Use a bright tone and relaxed rhythmic flow. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5637574900000001,
+        "emotion_prob": 0.6780296815414475,
+        "wer": 0.06829,
+        "wpm": 142.59840000000003,
+        "quality_pass": 69
+      }
+    },
+    {
+      "name": "g18_c1",
+      "genes": [
+        "Let warm excitement be unmistakable",
+        "Put a clear happy emphasis on the main point",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let warm excitement be unmistakable. Put a clear happy emphasis on the main point. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c3",
+        "g16_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.45098660000000007,
+        "emotion_prob": 0.6640390727916681,
+        "wer": 0.13107300000000005,
+        "wpm": 143.4254,
+        "quality_pass": 60
+      }
+    },
+    {
+      "name": "g18_c2",
+      "genes": [
+        "Let warm excitement be unmistakable",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let warm excitement be unmistakable. Let excitement rise on the key phrase, then settle naturally. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g2_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.51206187,
+        "emotion_prob": 0.6213795050935181,
+        "wer": 0.07955099999999998,
+        "wpm": 148.93,
+        "quality_pass": 70
+      }
+    },
+    {
+      "name": "g18_c3",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Keep the tone lively and conversational",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Express bright happiness with lively energy. Keep the tone lively and conversational. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c2",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32328488,
+        "emotion_prob": 0.7168658133882699,
+        "wer": 0.24149400000000004,
+        "wpm": 145.18589999999998,
+        "quality_pass": 56
+      }
+    },
+    {
+      "name": "g19_c0",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Express bright happiness with lively energy. Let excitement rise on the key phrase, then settle naturally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c0",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.53271186,
+        "emotion_prob": 0.6679800327956761,
+        "wer": 0.08902800000000001,
+        "wpm": 146.764,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g19_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound genuinely delighted and pleased. Use a bright tone and relaxed rhythmic flow. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c1",
+        "g16_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.06749782000000006,
+        "emotion_prob": 0.5938625869592736,
+        "wer": 0.33865900000000004,
+        "wpm": 139.25839999999997,
+        "quality_pass": 53
+      }
+    },
+    {
+      "name": "g19_c2",
+      "genes": [
+        "Express bright happiness with lively energy",
+        "Keep the tone lively and conversational",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Express bright happiness with lively energy. Keep the tone lively and conversational. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c1",
+        "g2_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.23909161999999998,
+        "emotion_prob": 0.6818455928714064,
+        "wer": 0.295136,
+        "wpm": 147.05180000000001,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g19_c3",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound warmly thrilled by the good news. Use a bright tone and relaxed rhythmic flow. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g17_c3",
+        "g3_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3942261299999999,
+        "emotion_prob": 0.6399538477623546,
+        "wer": 0.15435400000000002,
+        "wpm": 142.5255,
+        "quality_pass": 59
+      }
+    },
+    {
+      "name": "g20_c0",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound genuinely delighted and pleased. Let excitement rise on the key phrase, then settle naturally. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g14_c1",
+        "g19_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5235195899999998,
+        "emotion_prob": 0.6488480354924403,
+        "wer": 0.08236300000000002,
+        "wpm": 143.6566,
+        "quality_pass": 63
+      }
+    },
+    {
+      "name": "g20_c1",
+      "genes": [
+        "Sound genuinely delighted and pleased",
+        "Use a bright tone and relaxed rhythmic flow",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely delighted and pleased. Use a bright tone and relaxed rhythmic flow. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g16_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5123801399999999,
+        "emotion_prob": 0.6687262396943797,
+        "wer": 0.09284700000000001,
+        "wpm": 144.22950000000003,
+        "quality_pass": 58
+      }
+    },
+    {
+      "name": "g20_c2",
+      "genes": [
+        "Sound warmly thrilled by the good news",
+        "Let excitement rise on the key phrase, then settle naturally",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound warmly thrilled by the good news. Let excitement rise on the key phrase, then settle naturally. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g16_c3",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.5640943599999999,
+        "emotion_prob": 0.7193649713598327,
+        "wer": 0.099546,
+        "wpm": 149.4774,
+        "quality_pass": 67
+      }
+    },
+    {
+      "name": "g20_c3",
+      "genes": [
+        "Let warm excitement be unmistakable",
+        "Put a clear happy emphasis on the main point",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Let warm excitement be unmistakable. Put a clear happy emphasis on the main point. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g18_c2",
+        "g16_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4809583,
+        "emotion_prob": 0.7200823492330747,
+        "wer": 0.15309300000000003,
+        "wpm": 143.07300000000004,
+        "quality_pass": 61
+      }
+    }
+  ],
+  "screen_ids": [
+    "train_1009_17",
+    "train_791_18",
+    "train_20_1",
+    "train_548_4",
+    "train_288_20",
+    "train_382_0",
+    "train_739_11",
+    "train_159_5",
+    "train_18_3",
+    "train_4_9",
+    "train_80_1",
+    "train_690_3",
+    "train_423_9",
+    "train_250_3",
+    "train_587_1",
+    "train_900_7",
+    "train_245_7",
+    "train_271_2",
+    "train_81_3",
+    "train_137_6",
+    "train_345_2",
+    "train_468_4",
+    "train_806_3",
+    "train_652_5",
+    "train_950_9",
+    "train_623_17",
+    "train_502_0",
+    "train_30_1",
+    "train_811_8",
+    "train_902_16",
+    "train_782_3",
+    "train_1026_0",
+    "train_501_2",
+    "train_629_6",
+    "train_372_8",
+    "train_694_0",
+    "train_909_0",
+    "train_1015_2",
+    "train_448_7",
+    "train_991_11",
+    "train_354_8",
+    "train_910_13",
+    "train_849_6",
+    "train_551_1",
+    "train_435_8",
+    "train_205_6",
+    "train_601_4",
+    "train_306_6",
+    "train_689_7",
+    "train_233_0",
+    "train_986_16",
+    "train_656_0",
+    "train_658_2",
+    "train_630_0",
+    "train_368_1",
+    "train_638_8",
+    "train_933_0",
+    "train_560_4",
+    "train_99_3",
+    "train_499_17",
+    "train_389_6",
+    "train_393_5",
+    "train_976_0",
+    "train_1004_1",
+    "train_812_9",
+    "train_892_14",
+    "train_252_17",
+    "train_307_1",
+    "train_534_2",
+    "train_777_10",
+    "train_459_2",
+    "train_224_5",
+    "train_517_4",
+    "train_208_9",
+    "train_618_0",
+    "train_110_5",
+    "train_679_3",
+    "train_1008_2",
+    "train_28_5",
+    "train_723_1",
+    "train_645_1",
+    "train_514_0",
+    "train_222_12",
+    "train_992_3",
+    "train_949_3",
+    "train_503_12",
+    "train_565_4",
+    "train_46_0",
+    "train_772_7",
+    "train_546_13",
+    "train_603_2",
+    "train_330_2",
+    "train_604_1",
+    "train_959_4",
+    "train_121_1",
+    "train_308_1",
+    "train_850_0",
+    "train_108_2",
+    "train_272_7",
+    "train_443_0"
+  ],
+  "dev_finalists": [
+    "strong",
+    "g6_c3",
+    "g7_c0",
+    "g9_c3",
+    "g2_c0"
+  ],
+  "winner": "strong",
+  "winner_text": "Make the joy and excitement unmistakably audible. Brighten the tone and lift the energy on the good news while keeping the voice believable and the words clear."
+}

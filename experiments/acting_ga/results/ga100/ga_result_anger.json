@@ -1,0 +1,2032 @@
+{
+  "emotion": "anger",
+  "generations": 20,
+  "screen_n": 100,
+  "population": [
+    {
+      "name": "strong",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the expression natural and clear",
+        "Say every word completely"
+      ],
+      "text": "Make the anger and frustration unmistakably audible. Give the key complaint a firm, emphatic edge while keeping the voice believable and the words clear.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3463333,
+        "emotion_prob": 0.4648870420080246,
+        "wer": 0.09097799999999999,
+        "wpm": 172.08920000000006,
+        "quality_pass": 78
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.29713266666666666,
+        "emotion_prob": 0.38864522259642725,
+        "wer": 0.08184166666666666,
+        "wpm": 172.49916666666664,
+        "quality_pass": 8
+      }
+    },
+    {
+      "name": "gepa",
+      "genes": [
+        "Convey believable anger",
+        "Let the feeling emerge through natural tone and pacing",
+        "Keep the words clear"
+      ],
+      "text": "Emphasize the anger with a strong, clear tone and deliberate pace—let each word land with weight, especially in the complaint. Keep the voice natural and grounded so the emotion feels real, not forced.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.33412396,
+        "emotion_prob": 0.42586348105090466,
+        "wer": 0.07613700000000001,
+        "wpm": 169.01750000000007,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "variant_1",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Give the key complaint a firm edge",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound genuinely angry about the situation. Give the key complaint a firm edge. Speak every word clearly and completely at a normal pace.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.26944216,
+        "emotion_prob": 0.35079004489487686,
+        "wer": 0.06488600000000001,
+        "wpm": 172.40949999999998,
+        "quality_pass": 75
+      }
+    },
+    {
+      "name": "variant_2",
+      "genes": [
+        "Let clear frustration come through",
+        "Put sharp emphasis on the disputed words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let clear frustration come through. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.19846893999999993,
+        "emotion_prob": 0.30907023247777354,
+        "wer": 0.07813,
+        "wpm": 165.91,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "variant_3",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Keep the delivery grounded and direct",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Keep the delivery grounded and direct. Avoid stretched syllables and keep words crisp.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.24592230000000015,
+        "emotion_prob": 0.3388119575010184,
+        "wer": 0.073448,
+        "wpm": 167.7418,
+        "quality_pass": 75
+      }
+    },
+    {
+      "name": "variant_4",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Use a firm natural rhythm",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound sharply upset but believable. Use a firm natural rhythm. Preserve natural pronunciation and the same voice.",
+      "origin": "initial",
+      "parents": [],
+      "screen": {
+        "n": 100,
+        "fitness": 0.19340276000000003,
+        "emotion_prob": 0.2785957911232239,
+        "wer": 0.06185500000000002,
+        "wpm": 167.49809999999997,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g1_c0",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the expression natural and clear",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make anger unmistakably audible. Keep the expression natural and clear. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38168510000000005,
+        "emotion_prob": 0.44480852885515715,
+        "wer": 0.053501000000000014,
+        "wpm": 167.8262,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g1_c1",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Keep the expression natural and clear",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound sharply upset but believable. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.10131200000000005,
+        "emotion_prob": 0.31140910316104564,
+        "wer": 0.14222100000000004,
+        "wpm": 169.3569,
+        "quality_pass": 70
+      }
+    },
+    {
+      "name": "g1_c2",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the expression natural and clear",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make anger unmistakably audible. Keep the expression natural and clear. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.27777348,
+        "emotion_prob": 0.4231613552191209,
+        "wer": 0.10506700000000001,
+        "wpm": 171.379,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g1_c3",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the expression natural and clear",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make anger unmistakably audible. Keep the expression natural and clear. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2683629300000001,
+        "emotion_prob": 0.3874998083880298,
+        "wer": 0.08883000000000002,
+        "wpm": 174.56460000000004,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g2_c0",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the strongest words land with weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make anger unmistakably audible. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30548010000000014,
+        "emotion_prob": 0.4369247406311038,
+        "wer": 0.09592200000000002,
+        "wpm": 166.56050000000002,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g2_c1",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Put sharp emphasis on the disputed words",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.35125795000000004,
+        "emotion_prob": 0.4289410714945658,
+        "wer": 0.05952700000000001,
+        "wpm": 167.20259999999996,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g2_c2",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the strongest words land with weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make anger unmistakably audible. Let the strongest words land with weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c1",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.36436952000000006,
+        "emotion_prob": 0.5039095664581761,
+        "wer": 0.10293700000000001,
+        "wpm": 168.76570000000007,
+        "quality_pass": 83
+      }
+    },
+    {
+      "name": "g2_c3",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the strongest words land with weight",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make anger unmistakably audible. Let the strongest words land with weight. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g2_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.34159930000000016,
+        "emotion_prob": 0.40401594671976826,
+        "wer": 0.051515,
+        "wpm": 171.79050000000004,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g3_c0",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Put sharp emphasis on the disputed words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely angry about the situation. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.25671516999999994,
+        "emotion_prob": 0.3394275339570109,
+        "wer": 0.066122,
+        "wpm": 167.42720000000006,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g3_c1",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Put sharp emphasis on the disputed words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32812937000000003,
+        "emotion_prob": 0.42051814359000905,
+        "wer": 0.07208600000000001,
+        "wpm": 168.03330000000005,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g3_c2",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the feeling emerge through natural tone and pacing",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make anger unmistakably audible. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c1",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.24639015000000009,
+        "emotion_prob": 0.3719979336375965,
+        "wer": 0.09268199999999999,
+        "wpm": 169.87080000000006,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g3_c3",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the strongest words land with weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make anger unmistakably audible. Let the strongest words land with weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c1",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.45207113,
+        "emotion_prob": 0.5248420859103794,
+        "wer": 0.061349000000000015,
+        "wpm": 170.69539999999998,
+        "quality_pass": 75
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.1613258333333333,
+        "emotion_prob": 0.23825080966256398,
+        "wer": 0.06795,
+        "wpm": 167.4,
+        "quality_pass": 9
+      }
+    },
+    {
+      "name": "g4_c0",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Put sharp emphasis on the disputed words",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g2_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.26007549,
+        "emotion_prob": 0.42508793438605047,
+        "wer": 0.11852400000000002,
+        "wpm": 170.03250000000003,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g4_c1",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the strongest words land with weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c2",
+        "g2_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32344902000000014,
+        "emotion_prob": 0.37039427686841464,
+        "wer": 0.040583,
+        "wpm": 163.81950000000003,
+        "quality_pass": 82
+      }
+    },
+    {
+      "name": "g4_c2",
+      "genes": [
+        "Convey believable anger",
+        "Keep the delivery grounded and direct",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey believable anger. Keep the delivery grounded and direct. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g4_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3513823600000001,
+        "emotion_prob": 0.47295244677363285,
+        "wer": 0.09329400000000002,
+        "wpm": 172.68529999999998,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g4_c3",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Let the strongest words land with weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound sharply upset but believable. Let the strongest words land with weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g4_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.14507962,
+        "emotion_prob": 0.4366038074662747,
+        "wer": 0.19405000000000008,
+        "wpm": 169.5735,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g5_c0",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Keep the delivery grounded and direct",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound sharply upset but believable. Keep the delivery grounded and direct. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g4_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.23413374999999992,
+        "emotion_prob": 0.32203841259988514,
+        "wer": 0.07010000000000001,
+        "wpm": 174.46720000000005,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g5_c1",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the strongest words land with weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the strongest words land with weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2703977,
+        "emotion_prob": 0.37584070309567463,
+        "wer": 0.08121,
+        "wpm": 168.89149999999998,
+        "quality_pass": 83
+      }
+    },
+    {
+      "name": "g5_c2",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Let the strongest words land with weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound sharply upset but believable. Let the strongest words land with weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.23618464,
+        "emotion_prob": 0.3206987376470203,
+        "wer": 0.06409600000000001,
+        "wpm": 170.1361,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g5_c3",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the feeling emerge through natural tone and pacing",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "gepa"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30235259,
+        "emotion_prob": 0.4132157010678342,
+        "wer": 0.07649900000000001,
+        "wpm": 170.24019999999996,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g6_c0",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Let the strongest words land with weight",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound sharply upset but believable. Let the strongest words land with weight. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g2_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.31710004,
+        "emotion_prob": 0.45044168908913707,
+        "wer": 0.0907,
+        "wpm": 166.24580000000003,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g6_c1",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Let the strongest words land with weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Let the strongest words land with weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g2_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.34903552,
+        "emotion_prob": 0.42130913388397745,
+        "wer": 0.055386000000000005,
+        "wpm": 169.65410000000003,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g6_c2",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the delivery grounded and direct",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Make anger unmistakably audible. Keep the delivery grounded and direct. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g5_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30116246,
+        "emotion_prob": 0.4146305996917517,
+        "wer": 0.08639299999999998,
+        "wpm": 172.0325,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g6_c3",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Use a firm natural rhythm",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely angry about the situation. Use a firm natural rhythm. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c1",
+        "g4_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2808377700000001,
+        "emotion_prob": 0.3723810764089061,
+        "wer": 0.06495000000000002,
+        "wpm": 174.14480000000006,
+        "quality_pass": 73
+      }
+    },
+    {
+      "name": "g7_c0",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Keep the delivery grounded and direct",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Keep the delivery grounded and direct. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c1",
+        "g6_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.373033,
+        "emotion_prob": 0.4440982028542497,
+        "wer": 0.058405000000000006,
+        "wpm": 171.0349,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g7_c1",
+      "genes": [
+        "Convey believable anger",
+        "Put sharp emphasis on the disputed words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey believable anger. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32264393999999996,
+        "emotion_prob": 0.4476280453382568,
+        "wer": 0.093358,
+        "wpm": 168.84290000000004,
+        "quality_pass": 75
+      }
+    },
+    {
+      "name": "g7_c2",
+      "genes": [
+        "Convey believable anger",
+        "Put sharp emphasis on the disputed words",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey believable anger. Put sharp emphasis on the disputed words. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c2",
+        "g7_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.26540719999999995,
+        "emotion_prob": 0.399539053917816,
+        "wer": 0.10098900000000001,
+        "wpm": 167.42599999999996,
+        "quality_pass": 83
+      }
+    },
+    {
+      "name": "g7_c3",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Keep the delivery grounded and direct",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely angry about the situation. Keep the delivery grounded and direct. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c3",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.19577986,
+        "emotion_prob": 0.31963222479329345,
+        "wer": 0.087806,
+        "wpm": 174.8064,
+        "quality_pass": 68
+      }
+    },
+    {
+      "name": "g8_c0",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Keep the expression natural and clear",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Keep the expression natural and clear. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c1",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.23290621999999989,
+        "emotion_prob": 0.32956205008171335,
+        "wer": 0.066965,
+        "wpm": 171.65990000000005,
+        "quality_pass": 73
+      }
+    },
+    {
+      "name": "g8_c1",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Put sharp emphasis on the disputed words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g7_c0",
+        "g7_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.33054820999999984,
+        "emotion_prob": 0.46010246913006436,
+        "wer": 0.10356799999999998,
+        "wpm": 167.9284,
+        "quality_pass": 73
+      }
+    },
+    {
+      "name": "g8_c2",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Keep the expression natural and clear",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely angry about the situation. Keep the expression natural and clear. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c2",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30340039,
+        "emotion_prob": 0.4377061167384744,
+        "wer": 0.09516000000000002,
+        "wpm": 171.02109999999996,
+        "quality_pass": 83
+      }
+    },
+    {
+      "name": "g8_c3",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Put sharp emphasis on the disputed words",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Put sharp emphasis on the disputed words. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c1",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2843968500000001,
+        "emotion_prob": 0.40368179134242693,
+        "wer": 0.081353,
+        "wpm": 170.9832,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g9_c0",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Give the key complaint a firm edge",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make anger unmistakably audible. Give the key complaint a firm edge. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.35608039999999996,
+        "emotion_prob": 0.43533657025724104,
+        "wer": 0.06635,
+        "wpm": 173.144,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g9_c1",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the feeling emerge through natural tone and pacing",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c3",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.29296797999999996,
+        "emotion_prob": 0.38861860583802427,
+        "wer": 0.07388800000000001,
+        "wpm": 168.5312,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g9_c2",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Keep the expression natural and clear",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound sharply upset but believable. Keep the expression natural and clear. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g7_c1",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2231186300000001,
+        "emotion_prob": 0.38487139884735944,
+        "wer": 0.11218300000000003,
+        "wpm": 170.49640000000002,
+        "quality_pass": 68
+      }
+    },
+    {
+      "name": "g9_c3",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the delivery grounded and direct",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make anger unmistakably audible. Keep the delivery grounded and direct. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c2",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.33998598999999996,
+        "emotion_prob": 0.4785774314961563,
+        "wer": 0.09546099999999998,
+        "wpm": 169.07189999999994,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g10_c0",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Let the strongest words land with weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Sound sharply upset but believable. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g9_c2",
+        "g4_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30360351999999996,
+        "emotion_prob": 0.3679293947866775,
+        "wer": 0.05223600000000001,
+        "wpm": 170.07550000000003,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g10_c1",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Give the key complaint a firm edge",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make anger unmistakably audible. Give the key complaint a firm edge. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "strong",
+        "g6_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3411270699999999,
+        "emotion_prob": 0.41219925864041573,
+        "wer": 0.05619200000000001,
+        "wpm": 171.18040000000005,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g10_c2",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Put sharp emphasis on the disputed words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely angry about the situation. Put sharp emphasis on the disputed words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.29489108,
+        "emotion_prob": 0.36623981041435066,
+        "wer": 0.05895900000000001,
+        "wpm": 172.54600000000002,
+        "quality_pass": 82
+      }
+    },
+    {
+      "name": "g10_c3",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Keep the expression natural and clear",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely angry about the situation. Keep the expression natural and clear. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c1",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.27653615000000004,
+        "emotion_prob": 0.3609468500801588,
+        "wer": 0.06734900000000002,
+        "wpm": 169.0201,
+        "quality_pass": 73
+      }
+    },
+    {
+      "name": "g11_c0",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Put sharp emphasis on the disputed words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Put sharp emphasis on the disputed words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c1",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38101165000000004,
+        "emotion_prob": 0.4468341168874226,
+        "wer": 0.057811000000000015,
+        "wpm": 171.64120000000003,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g11_c1",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the strongest words land with weight",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the strongest words land with weight. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g5_c3",
+        "g4_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.31087295,
+        "emotion_prob": 0.3680981337121375,
+        "wer": 0.050902,
+        "wpm": 170.20319999999995,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g11_c2",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Put sharp emphasis on the disputed words",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let controlled impatience be audible. Put sharp emphasis on the disputed words. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c3",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30037555,
+        "emotion_prob": 0.3593741997691326,
+        "wer": 0.04993200000000002,
+        "wpm": 172.4872000000001,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g11_c3",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Put sharp emphasis on the disputed words",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Put sharp emphasis on the disputed words. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g7_c0",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.17370674,
+        "emotion_prob": 0.3932283008895277,
+        "wer": 0.15368099999999996,
+        "wpm": 166.92280000000002,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g12_c0",
+      "genes": [
+        "Convey believable anger",
+        "Give the key complaint a firm edge",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey believable anger. Give the key complaint a firm edge. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38082539,
+        "emotion_prob": 0.4499234618817449,
+        "wer": 0.053749000000000005,
+        "wpm": 172.24320000000003,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g12_c1",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the strongest words land with weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the strongest words land with weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c1",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32396917000000003,
+        "emotion_prob": 0.3881735574483678,
+        "wer": 0.053350000000000015,
+        "wpm": 170.18599999999998,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g12_c2",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Use a firm natural rhythm",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound sharply upset but believable. Use a firm natural rhythm. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c0",
+        "strong"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.32794161999999993,
+        "emotion_prob": 0.3872201440155555,
+        "wer": 0.04855300000000001,
+        "wpm": 170.1439,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g12_c3",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Let the strongest words land with weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Let the strongest words land with weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c1",
+        "g2_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.41954822999999997,
+        "emotion_prob": 0.47314709326428145,
+        "wer": 0.05101400000000001,
+        "wpm": 169.0058,
+        "quality_pass": 78
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.25764366666666666,
+        "emotion_prob": 0.33456868711819315,
+        "wer": 0.06795,
+        "wpm": 166.8525,
+        "quality_pass": 9
+      }
+    },
+    {
+      "name": "g13_c0",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Give the key complaint a firm edge",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make anger unmistakably audible. Give the key complaint a firm edge. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c1",
+        "g12_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3436393099999999,
+        "emotion_prob": 0.421504169793928,
+        "wer": 0.061293000000000014,
+        "wpm": 173.39340000000004,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g13_c1",
+      "genes": [
+        "Convey believable anger",
+        "Let the strongest words land with weight",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey believable anger. Let the strongest words land with weight. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g12_c0",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30003583,
+        "emotion_prob": 0.3820649591811056,
+        "wer": 0.065638,
+        "wpm": 167.887,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g13_c2",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the delivery grounded and direct",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Make anger unmistakably audible. Keep the delivery grounded and direct. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "g11_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3549697100000001,
+        "emotion_prob": 0.4488930277376884,
+        "wer": 0.07039200000000001,
+        "wpm": 176.1432,
+        "quality_pass": 70
+      }
+    },
+    {
+      "name": "g13_c3",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the feeling emerge through natural tone and pacing",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make anger unmistakably audible. Let the feeling emerge through natural tone and pacing. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g5_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3731620799999999,
+        "emotion_prob": 0.4480524167116568,
+        "wer": 0.06134700000000001,
+        "wpm": 169.78140000000008,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g14_c0",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the feeling emerge through natural tone and pacing",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g8_c2",
+        "g13_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.35692312000000004,
+        "emotion_prob": 0.4353432518222657,
+        "wer": 0.06459800000000002,
+        "wpm": 169.57810000000006,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g14_c1",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Give the key complaint a firm edge",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Give the key complaint a firm edge. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c0",
+        "g6_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2814292,
+        "emotion_prob": 0.3959701550383931,
+        "wer": 0.08838800000000002,
+        "wpm": 167.92010000000005,
+        "quality_pass": 79
+      }
+    },
+    {
+      "name": "g14_c2",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Put sharp emphasis on the disputed words",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Sound genuinely angry about the situation. Put sharp emphasis on the disputed words. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c2",
+        "g8_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.15266667999999994,
+        "emotion_prob": 0.33845211734520947,
+        "wer": 0.128777,
+        "wpm": 166.7530000000001,
+        "quality_pass": 71
+      }
+    },
+    {
+      "name": "g14_c3",
+      "genes": [
+        "Convey believable anger",
+        "Put sharp emphasis on the disputed words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey believable anger. Put sharp emphasis on the disputed words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g13_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.37373998999999997,
+        "emotion_prob": 0.44826891626922477,
+        "wer": 0.060273,
+        "wpm": 164.72780000000006,
+        "quality_pass": 83
+      }
+    },
+    {
+      "name": "g15_c0",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Put sharp emphasis on the disputed words",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound sharply upset but believable. Put sharp emphasis on the disputed words. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g3_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.14702339000000003,
+        "emotion_prob": 0.26975035765845473,
+        "wer": 0.086261,
+        "wpm": 168.37439999999998,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g15_c1",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Let the strongest words land with weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make anger unmistakably audible. Let the strongest words land with weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g1_c0",
+        "g6_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.34404706999999995,
+        "emotion_prob": 0.42749837003614105,
+        "wer": 0.06590700000000001,
+        "wpm": 167.52370000000002,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g15_c2",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Put sharp emphasis on the disputed words",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Let controlled impatience be audible. Put sharp emphasis on the disputed words. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "gepa",
+        "g11_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30719321,
+        "emotion_prob": 0.3868007899338048,
+        "wer": 0.062863,
+        "wpm": 167.17850000000007,
+        "quality_pass": 80
+      }
+    },
+    {
+      "name": "g15_c3",
+      "genes": [
+        "Convey believable anger",
+        "Let the strongest words land with weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Convey believable anger. Let the strongest words land with weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g13_c1",
+        "g7_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.24968597999999992,
+        "emotion_prob": 0.3364438145873497,
+        "wer": 0.067269,
+        "wpm": 167.8656,
+        "quality_pass": 75
+      }
+    },
+    {
+      "name": "g16_c0",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Use a firm natural rhythm",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Use a firm natural rhythm. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g12_c3",
+        "g2_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.1953184399999999,
+        "emotion_prob": 0.4003753937480554,
+        "wer": 0.139931,
+        "wpm": 169.21480000000003,
+        "quality_pass": 75
+      }
+    },
+    {
+      "name": "g16_c1",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Use a firm natural rhythm",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make anger unmistakably audible. Use a firm natural rhythm. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c3",
+        "g13_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.31915483999999994,
+        "emotion_prob": 0.41389980930617054,
+        "wer": 0.07317800000000002,
+        "wpm": 169.4615,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g16_c2",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Let the strongest words land with weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Let controlled impatience be audible. Let the strongest words land with weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g3_c1",
+        "g12_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.4295729200000002,
+        "emotion_prob": 0.5398480527349637,
+        "wer": 0.083643,
+        "wpm": 168.9499,
+        "quality_pass": 82
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.14628233333333332,
+        "emotion_prob": 0.31425316292908473,
+        "wer": 0.13541666666666666,
+        "wpm": 164.6025,
+        "quality_pass": 5
+      }
+    },
+    {
+      "name": "g16_c3",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Let the strongest words land with weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Let controlled impatience be audible. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c2",
+        "g14_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.26857036,
+        "emotion_prob": 0.3635547314373835,
+        "wer": 0.077882,
+        "wpm": 169.8817,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g17_c0",
+      "genes": [
+        "Sound genuinely angry about the situation",
+        "Let the strongest words land with weight",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Sound genuinely angry about the situation. Let the strongest words land with weight. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g6_c3",
+        "g12_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.17967095000000008,
+        "emotion_prob": 0.3280731579493559,
+        "wer": 0.10943700000000002,
+        "wpm": 166.80560000000006,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g17_c1",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Let the strongest words land with weight",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Let the strongest words land with weight. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g12_c3",
+        "g15_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.27332623,
+        "emotion_prob": 0.40299677628163155,
+        "wer": 0.094044,
+        "wpm": 171.52899999999997,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g17_c2",
+      "genes": [
+        "Convey an unmistakably irritated complaint",
+        "Keep the delivery grounded and direct",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey an unmistakably irritated complaint. Keep the delivery grounded and direct. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g12_c3",
+        "g7_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.30560116,
+        "emotion_prob": 0.3798385311721135,
+        "wer": 0.05525500000000001,
+        "wpm": 171.67149999999995,
+        "quality_pass": 74
+      }
+    },
+    {
+      "name": "g17_c3",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Use a firm natural rhythm",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Make anger unmistakably audible. Use a firm natural rhythm. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g13_c0",
+        "g16_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3809810899999999,
+        "emotion_prob": 0.4425240671007337,
+        "wer": 0.049752,
+        "wpm": 170.3127,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g18_c0",
+      "genes": [
+        "Convey believable anger",
+        "Let the feeling emerge through natural tone and pacing",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Convey believable anger. Let the feeling emerge through natural tone and pacing. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g14_c3",
+        "g13_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.31010396,
+        "emotion_prob": 0.3855991007570158,
+        "wer": 0.059152,
+        "wpm": 173.65710000000007,
+        "quality_pass": 78
+      }
+    },
+    {
+      "name": "g18_c1",
+      "genes": [
+        "Convey believable anger",
+        "Keep the delivery grounded and direct",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey believable anger. Keep the delivery grounded and direct. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g4_c2",
+        "g9_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3316369700000001,
+        "emotion_prob": 0.4052220861526034,
+        "wer": 0.05955900000000001,
+        "wpm": 172.98350000000005,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g18_c2",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Keep the delivery grounded and direct",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Let controlled impatience be audible. Keep the delivery grounded and direct. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g2_c0",
+        "g18_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.26995933,
+        "emotion_prob": 0.3408691923822972,
+        "wer": 0.054723000000000015,
+        "wpm": 173.3464,
+        "quality_pass": 75
+      }
+    },
+    {
+      "name": "g18_c3",
+      "genes": [
+        "Convey believable anger",
+        "Put sharp emphasis on the disputed words",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Convey believable anger. Put sharp emphasis on the disputed words. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g18_c1",
+        "g17_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.38282773,
+        "emotion_prob": 0.4631143036603961,
+        "wer": 0.06381500000000001,
+        "wpm": 167.4824,
+        "quality_pass": 80
+      },
+      "dev": {
+        "n": 12,
+        "fitness": 0.2518755833333333,
+        "emotion_prob": 0.34338812836391713,
+        "wer": 0.08184166666666666,
+        "wpm": 168.66083333333333,
+        "quality_pass": 8
+      }
+    },
+    {
+      "name": "g19_c0",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Put sharp emphasis on the disputed words",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make anger unmistakably audible. Put sharp emphasis on the disputed words. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g13_c3",
+        "g13_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.31107338,
+        "emotion_prob": 0.3820529113038828,
+        "wer": 0.05811300000000002,
+        "wpm": 167.62339999999998,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g19_c1",
+      "genes": [
+        "Let clear frustration come through",
+        "Keep the expression natural and clear",
+        "Speak fluidly without adding or dropping words"
+      ],
+      "text": "Let clear frustration come through. Keep the expression natural and clear. Speak fluidly without adding or dropping words.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g11_c0",
+        "g1_c0"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.1962636000000001,
+        "emotion_prob": 0.2862786100846553,
+        "wer": 0.065933,
+        "wpm": 168.72870000000003,
+        "quality_pass": 76
+      }
+    },
+    {
+      "name": "g19_c2",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Use a firm natural rhythm",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Make anger unmistakably audible. Use a firm natural rhythm. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g13_c3",
+        "g12_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.28301545000000006,
+        "emotion_prob": 0.4629715073029228,
+        "wer": 0.126726,
+        "wpm": 168.5946999999999,
+        "quality_pass": 81
+      }
+    },
+    {
+      "name": "g19_c3",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Use a firm natural rhythm",
+        "Preserve natural pronunciation and the same voice"
+      ],
+      "text": "Let controlled impatience be audible. Use a firm natural rhythm. Preserve natural pronunciation and the same voice.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g16_c2",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.3029334999999999,
+        "emotion_prob": 0.3865722651263978,
+        "wer": 0.064351,
+        "wpm": 172.27060000000006,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g20_c0",
+      "genes": [
+        "Sound sharply upset but believable",
+        "Let the strongest words land with weight",
+        "Keep the sentence fluent and every word intact"
+      ],
+      "text": "Sound sharply upset but believable. Let the strongest words land with weight. Keep the sentence fluent and every word intact.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g10_c3",
+        "g11_c1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.2847823400000001,
+        "emotion_prob": 0.3829146929648443,
+        "wer": 0.076837,
+        "wpm": 167.7119,
+        "quality_pass": 68
+      }
+    },
+    {
+      "name": "g20_c1",
+      "genes": [
+        "Make anger unmistakably audible",
+        "Keep the delivery grounded and direct",
+        "Avoid stretched syllables and keep words crisp"
+      ],
+      "text": "Make anger unmistakably audible. Keep the delivery grounded and direct. Avoid stretched syllables and keep words crisp.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g19_c0",
+        "variant_1"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.35328914,
+        "emotion_prob": 0.4136985241443146,
+        "wer": 0.051565000000000014,
+        "wpm": 173.94440000000003,
+        "quality_pass": 77
+      }
+    },
+    {
+      "name": "g20_c2",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Use a firm natural rhythm",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let controlled impatience be audible. Use a firm natural rhythm. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g16_c2",
+        "g3_c3"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.34131863999999995,
+        "emotion_prob": 0.3963052710136024,
+        "wer": 0.04736600000000001,
+        "wpm": 171.25710000000007,
+        "quality_pass": 82
+      }
+    },
+    {
+      "name": "g20_c3",
+      "genes": [
+        "Let controlled impatience be audible",
+        "Let the strongest words land with weight",
+        "Speak every word clearly and completely at a normal pace"
+      ],
+      "text": "Let controlled impatience be audible. Let the strongest words land with weight. Speak every word clearly and completely at a normal pace.",
+      "origin": "crossover+mutation",
+      "parents": [
+        "g16_c2",
+        "g20_c2"
+      ],
+      "screen": {
+        "n": 100,
+        "fitness": 0.27862599000000005,
+        "emotion_prob": 0.3688856618117867,
+        "wer": 0.06758200000000002,
+        "wpm": 169.98210000000006,
+        "quality_pass": 75
+      }
+    }
+  ],
+  "screen_ids": [
+    "train_853_9",
+    "train_317_14",
+    "train_648_3",
+    "train_138_1",
+    "train_12_11",
+    "train_1023_6",
+    "train_6_11",
+    "train_1025_7",
+    "train_996_19",
+    "train_412_14",
+    "train_1016_16",
+    "train_817_7",
+    "train_770_1",
+    "train_351_0",
+    "train_955_1",
+    "train_944_1",
+    "train_39_3",
+    "train_727_6",
+    "train_195_14",
+    "train_637_6",
+    "train_154_7",
+    "train_182_3",
+    "train_254_2",
+    "train_786_1",
+    "train_833_2",
+    "train_150_2",
+    "train_973_5",
+    "train_388_14",
+    "train_51_4",
+    "train_315_4",
+    "train_693_5",
+    "train_558_6",
+    "train_626_4",
+    "train_720_11",
+    "train_304_9",
+    "train_265_2",
+    "train_599_10",
+    "train_29_7",
+    "train_241_5",
+    "train_854_2",
+    "train_649_23",
+    "train_538_0",
+    "train_295_7",
+    "train_676_14",
+    "train_839_11",
+    "train_661_8",
+    "train_728_2",
+    "train_809_14",
+    "train_342_6",
+    "train_704_2",
+    "train_466_11",
+    "train_518_1",
+    "train_930_15",
+    "train_598_2",
+    "train_671_15",
+    "train_670_7",
+    "train_126_5",
+    "train_613_10",
+    "train_961_3",
+    "train_497_1",
+    "train_498_7",
+    "train_329_9",
+    "train_913_0",
+    "train_64_11",
+    "train_572_8",
+    "train_936_16",
+    "train_865_3",
+    "train_279_4",
+    "train_495_2",
+    "train_785_1",
+    "train_803_0",
+    "train_907_5",
+    "train_54_23",
+    "train_918_9",
+    "train_761_0",
+    "train_184_16",
+    "train_188_4",
+    "train_153_10",
+    "train_596_19",
+    "train_513_3",
+    "train_867_7",
+    "train_300_9",
+    "train_864_4",
+    "train_463_1",
+    "train_527_0",
+    "train_876_0",
+    "train_248_5",
+    "train_607_2",
+    "train_328_4",
+    "train_78_1",
+    "train_595_3",
+    "train_997_3",
+    "train_312_2",
+    "train_963_0",
+    "train_530_12",
+    "train_696_5",
+    "train_38_0",
+    "train_200_1",
+    "train_207_18",
+    "train_84_2"
+  ],
+  "dev_finalists": [
+    "strong",
+    "g3_c3",
+    "g16_c2",
+    "g12_c3",
+    "g18_c3"
+  ],
+  "winner": "strong",
+  "winner_text": "Make the anger and frustration unmistakably audible. Give the key complaint a firm, emphatic edge while keeping the voice believable and the words clear."
+}
